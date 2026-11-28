@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T18:14:06.126342+00:00",
+  "updated": "2026-11-28T19:15:57.176743+00:00",
   "items": [
     {
       "category": "Markets",
@@ -262,16 +262,6 @@
       "explanation": "27 November ko share bazaar mein bhari profit booking dekhi gayi jis wajah se Sensex lagbhag 1,000 points gir gaya. Crude oil ki badhti keematein aur Rupee mein kamzori is badi girawat ki mukhya wajah rahe. Zyada details ke liye original report dekhein."
     },
     {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Indian Stock Market Falling Today: Nifty 25,692, Sensex Down 703 - Univest",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ2pyenJvVG9jYUQtdzFnbEtwcHN2dkVsT1BkZHJYeU1TOXBxYWNnVmdudFY4VHJTdG50YjZSaWFEdENzYUg4M1JvYW9pSnB4U1k5RG84eTVRSzdTUGR3azdUZlBhX2FtZ0tkU0x6Z3FVYXM0MVBPb2hjcktrZ2VtSWdEd2hmNlplWVZfU1ctend5a0pNSWVDcGNMeEJTWkRtQ0QwVVZBNzk2ZThweXVOZ1lON0M3VXBmLS1NUUxQU1ZQejVYUFFfaXd3X0VKTGloMVF1NC14ZDVSMVJRQ0tV?oc=5",
-      "published": "2026-11-27T14:49:07+00:00",
-      "rss_summary": "Indian Stock Market Falling Today: Nifty 25,692, Sensex Down 703 &nbsp;&nbsp; Univest",
-      "hinglish_title": "Stock Market Me Girawat: Sensex 703 Points Toota, Nifty 25,692 Par Aaya",
-      "explanation": "Indian stock market me aaj girawat ka daur dekhne ko mila. Sensex lagbhag 703 points niche gir gaya. Is dauran Nifty slip hokar 25,692 ke level par aa gaya. Zyada details ke liye original report dekhein."
-    },
-    {
       "category": "Economy",
       "source": "Business Standard Finance",
       "title": "RBI allows white-label ATM operators to buy cash directly from its offices",
@@ -400,6 +390,16 @@
       "rss_summary": "TVS Motor Company is targeting Africa, Latin America, and Asean markets with its one-tonne cargo tricycle, designed for cargo transportation and first- and last-mile logistics",
       "hinglish_title": "TVS Motor Ne Launch Kiya Cargo Tricycle Armado, Global Market Par Nazar",
       "explanation": "TVS Motor Company ne Armado naam se apna one-tonne cargo tricycle market mein utara hai. Company is product ke zariye Africa, Latin America aur Asean markets par focus kar rahi hai. Ye vehicle cargo transport aur first-and-last mile logistics ke liye khas taur par design kiya gaya hai."
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "Jet Airways case: Can employees lose PF, gratuity if a company goes bust?",
+      "link": "https://www.business-standard.com/finance/personal-finance/jet-airways-case-can-employees-lose-pf-gratuity-if-a-company-goes-bust-126112700922_1.html",
+      "published": "2026-11-27T11:50:44+00:00",
+      "rss_summary": "NCLAT's order directing payment of pending provident fund and gratuity dues to former Jet Airways employees highlights how insolvency law protects workers' retirement benefits when companies collapse",
+      "hinglish_title": "Jet Airways Case: Company Doobne Par Bhi Milenge PF Aur Gratuity Ke Paise",
+      "explanation": "NCLAT ne purane Jet Airways karmachariyon ke baki provident fund aur gratuity dues chukane ka aadesh diya hai. Is faisle se saaf hota hai ki company band hone ya insolvency mein jane par bhi kanoon workers ke retirement benefits ki raksha karta hai. Karmachariyon ke hak ko surakshit rakhne ke liye yeh ek ahem ruling maani ja rahi hai."
     }
   ]
 }
