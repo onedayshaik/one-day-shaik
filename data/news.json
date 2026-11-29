@@ -1,6 +1,36 @@
 {
-  "updated": "2026-11-29T04:11:54.737184+00:00",
+  "updated": "2026-11-29T05:18:09.356599+00:00",
   "items": [
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Share Market News: Nifty 50 Outlook & Prediction - Liquide Blog",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQXzVFNXRuVHI0eWp4NmNldnVrR0hWcmtyaXZhNXNWRFBmZUV4d1o4OXktTHljeFE0NDFYd3pMVnNnanRBdmRjaGE2b2RuUHJZX04yanIwVG90cl9ubkhRdU53MFYwM1pwc1RDZWktRlllVWRnei0xckU4aG5RWW1hUFVMUzFIRGdtcUJBek0zTTRfcUZyYXNDYQ?oc=5",
+      "published": "2026-11-29T04:52:40+00:00",
+      "rss_summary": "Share Market News: Nifty 50 Outlook & Prediction &nbsp;&nbsp; Liquide Blog",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Mrugesh Trading shares surge 285% in 6 months, market cap nears ₹9,670 cr",
+      "link": "https://www.business-standard.com/markets/news/mrugesh-trading-shares-surge-285-in-6-months-market-cap-nears-9-670-cr-126112701256_1.html",
+      "published": "2026-11-29T04:05:25+00:00",
+      "rss_summary": "Shares of Mrugesh Trading Ltd have surged nearly 285 per cent in six months, climbing from Rs 34.78 to Rs 133.85, taking the company's market capitalisation to approximately Rs 9,670 crore even as its latest quarterly financial results show relatively modest earnings. The stock closed at Rs 140.54 on November 27, gaining 5 per cent over its previous close of Rs 133.85 and touching a fresh record high, according to stock exchange data. The rally has been even more pronounced over a longer period: from Rs 3.65 on November 26, 2025, the share price has risen more than 3,560 per cent in a year. The extraordinary market performance comes against the backdrop of an improvement in the company's September-quarter results, with Mrugesh Trading reporting a return to profitability after posting a loss in the corresponding period last year. The scale of the stock-market rally comes company's improved earnings profile. Its net profit for the quarter ended September 2026 was Rs 14.21 lakh, compa",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Options traders turn cautious as Indian stocks lead global gains in Nov",
+      "link": "https://www.business-standard.com/markets/news/options-traders-turn-cautious-as-indian-stocks-lead-global-gains-in-nov-126112900108_1.html",
+      "published": "2026-11-29T03:55:46+00:00",
+      "rss_summary": "After months of underperformance, foreign outflows and chaos introduced by a new closing auction system, Indian shares have jumped more than 11% in November",
+      "hinglish_title": "",
+      "explanation": ""
+    },
     {
       "category": "Markets",
       "source": "Google News India Markets",
@@ -370,36 +400,6 @@
       "rss_summary": "Karnataka's Legal Metrology Department found discrepancies in ethanol and petrol measurements at Indian Oil's Devanagonthi terminal in Bengaluru beyond permissible limits",
       "hinglish_title": "Ethanol Blending Me Gadbadi Par IOC Terminal Ko Show-Cause Notice",
       "explanation": "Karnataka ke Legal Metrology Department ne Indian Oil Corporation ke Devanagonthi terminal ko notice bheja hai. Bengaluru sthit is terminal par ethanol aur petrol ki naap-tol mein tay seema se zyada farq paya gaya. Isi wajah se vibhag ne terminal ko show-cause notice jari kiya hai."
-    },
-    {
-      "category": "Economy",
-      "source": "Business Standard Finance",
-      "title": "Gold loans grow 60% Y-o-Y, women and tier-3 borrowers drive demand: CRIF",
-      "link": "https://www.business-standard.com/industry/banking/gold-loans-grow-60-y-o-y-women-and-tier-3-borrowers-drive-demand-crif-126112701005_1.html",
-      "published": "2026-11-27T12:28:11+00:00",
-      "rss_summary": "Gold loans grew 60 per cent year-on-year, while active loans rose 14 per cent, with women borrowers and those from tier-3 markets emerging among the faster-growing segments",
-      "hinglish_title": "Gold Loans Me 60% Ki Badi Growth, Mahilayein Aur Chhote Shahar Aage: CRIF",
-      "explanation": "CRIF ki report ke anusar saal-dar-saal aadhar par gold loans mein 60 percent ki jabardast badhat dekhi gayi hai. Active loans ki sankhya mein bhi 14 percent ka izaafa hua hai. Is demand ko badhane mein mahila karzdar aur tier-3 markets ke log sabse aage rahe hain."
-    },
-    {
-      "category": "Economy",
-      "source": "Business Standard Finance",
-      "title": "Deepika Padukone, Ranveer's parents ink 2 Bandra lease deals worth ₹10 cr",
-      "link": "https://www.business-standard.com/finance/personal-finance/deepika-padukone-ranveer-s-parents-register-bandra-lease-deals-worth-10-cr-126112700993_1.html",
-      "published": "2026-11-27T12:24:58+00:00",
-      "rss_summary": "Deepika Padukone, Bhavnani Family Register Two 99-Year Bandra Leases at ₹5 Crore Each",
-      "hinglish_title": "Deepika Padukone Aur Bhavnani Family Ne Bandra Me 10 Crore Ki Property Ki Lease",
-      "explanation": "Deepika Padukone aur Ranveer Singh ke parents ne Bandra mein do 99-year lease deals finalize ki hain. Yeh dono leases 5-5 crore rupaye ki hain, jinki kul keemat lagbhag 10 crore rupaye hai. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Economy",
-      "source": "Business Standard Finance",
-      "title": "India's forex reserves fall $4.44 billion to $700.90 billion on gold losses",
-      "link": "https://www.business-standard.com/finance/news/india-s-forex-reserves-fall-4-44-billion-to-700-90-billion-on-gold-losses-126112700994_1.html",
-      "published": "2026-11-27T12:23:36+00:00",
-      "rss_summary": "Gold reserves declined by $4.10 billion during the week ended November 20, while total foreign exchange reserves remained $84.8 billion below their all-time high",
-      "hinglish_title": "India Ka Forex Reserves $4.44 Billion Ghata, Gold Reserves Me Badi Girawat",
-      "explanation": "20 November ko khatam hue hafte mein Bharat ka videshi mudra bhandar 4.44 billion dollar girkar 700.90 billion dollar par aa gaya. Is dauran gold reserves mein 4.10 billion dollar ki kami darj ki gayi. Total foreign exchange reserves apne all-time high level se abhi bhi lagbhag 84.8 billion dollar neeche chal raha hai."
     }
   ]
 }
