@@ -1,6 +1,26 @@
 {
-  "updated": "2026-11-29T11:44:33.013718+00:00",
+  "updated": "2026-11-29T12:40:23.471769+00:00",
   "items": [
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Foreign investors return to FAR bonds, invest ₹9,535 crore in November",
+      "link": "https://www.business-standard.com/markets/news/foreign-investors-return-to-far-bonds-invest-9-535-crore-in-november-126112900514_1.html",
+      "published": "2026-11-29T12:19:35+00:00",
+      "rss_summary": "The rupee is set to log its strongest monthly performance of 2026 with a gain of over 2 per cent in November, while softer domestic bond yields have supported investor sentiment",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "SBI raises December RBI rate hike forecast to 50 bps from 25 bps earlier",
+      "link": "https://www.business-standard.com/finance/news/sbi-raises-december-rbi-rate-hike-forecast-to-50-bps-from-25-bps-earlier-126112900501_1.html",
+      "published": "2026-11-29T12:01:05+00:00",
+      "rss_summary": "SBI joins Nomura in forecasting a 50 bps rate hike in December amid rising inflationary pressures, while Bank of Baroda continues to expect a 25 bps increase in the repo rate",
+      "hinglish_title": "",
+      "explanation": ""
+    },
     {
       "category": "Companies",
       "source": "Business Standard Companies",
@@ -380,26 +400,6 @@
       "rss_summary": "Rising crude oil prices, rupee weakness and global uncertainties trigger a sharp sell-off in large-cap stocks, while mid- and small-caps remain resilient",
       "hinglish_title": "Crude Oil Mein Teji Aur Rupee Ki Kamzori Se Share Market 1% Gira",
       "explanation": "IT aur banking heavyweight stocks ki wajah se share market mein lagbhag 1% ki girawat dekhi gayi. Crude oil ki badhti keematein, kamzor hota Rupee aur global uncertainties ke chalte large-cap shares mein bhari bikwali aayi. Wahi doosri taraf, mid-cap aur small-cap stocks ne is dauran mazbooti banaye rakhi."
-    },
-    {
-      "category": "Economy",
-      "source": "Business Standard Finance",
-      "title": "Facing a gold loan auction? Know the steps to take before & after the sale",
-      "link": "https://www.business-standard.com/finance/personal-finance/facing-a-gold-loan-auction-know-the-steps-to-take-before-after-the-sale-126112701435_1.html",
-      "published": "2026-11-27T17:02:35+00:00",
-      "rss_summary": "Rising gold loan auctions amid falling gold prices make it important for borrowers to understand auction notices, valuation, repayment options and their rights",
-      "hinglish_title": "Gold Loan Auction Ka Samna? Janein Nilami Se Pehle Aur Baad Ke Zaroori Niyam",
-      "explanation": "Sone ke daam girne se gold loan ki nilami ke cases badh rahe hain. Aise mein borrowers ko auction notices, valuation aur loan chukane ke options ko samajhna behad zaroori hai. Sath hi borrowers ko apne adhikaaro ki jankari hona bhi ahem hai taaki koi nuksan na ho."
-    },
-    {
-      "category": "Economy",
-      "source": "Business Standard Finance",
-      "title": "RBI allows banks to place debit holds on highly suspicious transactions",
-      "link": "https://www.business-standard.com/finance/news/rbi-allows-banks-to-place-debit-holds-on-highly-suspicious-transactions-126112701414_1.html",
-      "published": "2026-11-27T16:43:03+00:00",
-      "rss_summary": "The central bank has prescribed a uniform, time-bound procedure for identifying highly suspicious transactions and accounts while protecting genuine customers from inconvenience",
-      "hinglish_title": "Suspicious Transactions Par Banks Laga Sakenge Debit Hold, RBI Ka Naya Niyam",
-      "explanation": "RBI ne banks ko behad sandigdh ya suspicious transactions par debit hold lagane ki ijaazat de di hai. Central bank ne iske liye ek uniform aur time-bound procedure tay kiya hai jisse aise accounts ki pehchan jaldi ho sake. Is naye niyam ka maqsad aam aur genuine customers ko kisi pareshani se bachana bhi hai."
     }
   ]
 }
