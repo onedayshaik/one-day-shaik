@@ -1,6 +1,26 @@
 {
-  "updated": "2026-11-29T16:21:26.763914+00:00",
+  "updated": "2026-11-29T17:17:24.203459+00:00",
   "items": [
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "Debit cards grow, still below March numbers amid rising UPI adoption",
+      "link": "https://www.business-standard.com/industry/banking/debit-cards-grow-still-below-march-numbers-amid-rising-upi-adoption-126112900477_1.html",
+      "published": "2026-11-29T17:01:40+00:00",
+      "rss_summary": "The figure fell sharply in April to 102.46 million from 104.48 million in March. Since then, the numbers have grown to 104.1 million in October",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "Tata Steel board to meet on December 1 amid concerns over APL Apollo deal",
+      "link": "https://www.business-standard.com/companies/news/tata-steel-board-to-meet-on-december-1-amid-concerns-over-apl-apollo-deal-126112900770_1.html",
+      "published": "2026-11-29T16:09:34+00:00",
+      "rss_summary": "Tata Steel's board will consider stakeholder feedback and evaluate measures to address concerns over corporate governance, valuations and the interests of minority shareholders",
+      "hinglish_title": "",
+      "explanation": ""
+    },
     {
       "category": "Companies",
       "source": "Business Standard Companies",
@@ -44,9 +64,9 @@
     {
       "category": "Markets",
       "source": "Business Standard Markets",
-      "title": "Foreign investors return to FAR bonds, invest ₹9,535 crore in November",
+      "title": "Foreign investors return to FAR bonds, invest ₹9K crore in November",
       "link": "https://www.business-standard.com/markets/news/foreign-investors-return-to-far-bonds-invest-9-535-crore-in-november-126112900514_1.html",
-      "published": "2026-11-29T12:19:46+00:00",
+      "published": "2026-11-29T12:19:16+00:00",
       "rss_summary": "The rupee is set to log its strongest monthly performance of 2026 with a gain of over 2 per cent in November, while softer domestic bond yields have supported investor sentiment",
       "hinglish_title": "",
       "explanation": ""
@@ -56,8 +76,28 @@
       "source": "Business Standard Finance",
       "title": "SBI raises December RBI rate hike forecast to 50 bps from 25 bps earlier",
       "link": "https://www.business-standard.com/finance/news/sbi-raises-december-rbi-rate-hike-forecast-to-50-bps-from-25-bps-earlier-126112900501_1.html",
-      "published": "2026-11-29T12:01:05+00:00",
+      "published": "2026-11-29T12:01:47+00:00",
       "rss_summary": "SBI joins Nomura in forecasting a 50 bps rate hike in December amid rising inflationary pressures, while Bank of Baroda continues to expect a 25 bps increase in the repo rate",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Ahead of market: 10 things that will decide stock market action on Monday - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbXRjSlBFUFVCZHVnVlFkZWJrMmNsbkZKRGxtSU00U3lCVmFUZ1FvV3E2RUFDaE5QdHQyX1QxZlUtMXRaakxrN2h1QUdZOGFJV3ZYZlVld21OWUJkM0RZa0Y2R3lQdTYtTFVYdWRYUWpVQnB5eVBkY2N4N3p0WFYzdlE2R3RwNGh3eHoxQ1g4S2VCZGtUUGRZTllZcHA4MUFVcTgzbW8xYXdKcGZwLUNva3ptRURDTjlnWDhYZVZra29CcHhaQXJGMTJvdVJtT20wdDhYNkxPSUlIOFk2Nm9B0gHkAUFVX3lxTE1QcjY5cUFxTWc2djlQZ2dSSzJQZUxzeml4WTlpOUczQ0NOX2JuNUpma0g2VWZlQkwzeUJKWklMWXBycHRWMUpwVl9zblNZTkRyenk4SEZEbXpEc1gwRi1YaEI3YWlPSFJIOFBwTlNBWHhDQkdoUEZPQW9nZm9TNnVPWTg4Y0U5VlB2elQtaFpjQUJCUHhpUGdISE1CVTNONlNnbFlEWmttU29wOUF3V2lDVXNXM2xYLUJwcGNEUFREVE4zb2tSZTdnWDFXZTd2cnktOFVYbWlBc0ZqT2lsU3AwaXFIUA?oc=5",
+      "published": "2026-11-29T11:13:48+00:00",
+      "rss_summary": "Ahead of market: 10 things that will decide stock market action on Monday &nbsp;&nbsp; The Economic Times",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Stock Markets This Week: Trading Activity Of Foreign Investors, Oil, RBI Policy To Be Key Drivers - NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVUxhdTBUOE1ESURRSDhBbm5SVHBfNXR6bF9EakpPbzZuZ1dSa09SdEZuNkpKTnpweHBwdlZyVXFEQlBZRGc3NERoNmhzamJtZnk2cUJ0dGU5WDNyWkhBRVFnUU9Bb3FXQXp6THhqQlFEcXBOUFo5dHl3U2RMZHpUYmtNVElETUtkT1pfZmV6dHZEOERuLXhlMlFBcVpXLW1yaktKQUFsZnRvWlhYdW5QWXpMTkJKdU9JRnBjNjkyUTJWVjhhS0FiYmV0UzRwb01hLUo5RdIB3AFBVV95cUxPZXlmSmd0cWo5ZUd3X2hWako2ZzVYUHBhNTRjS1RQWVc3QXpRMVRRUmRMWDBMVnRtQ281YlRQZ0ttQ0l6TXhYSmN2VjRROUFqazJ5X0E0WlVoRTlDQWVCOEZlcGtrUmdrR0p3ODdLVWI2YV95M01TbXptUWd5czZqS0hRZXYxdmV4X2w2SFdYT29QMTVzZHlhXzZxNUhKbjRHcTExZURBNjRUQ21yNHJ0Y2p4ejhIUjcwNFgzV3lNTXdKSVlPdDloQzJSOUVFODZ3UG8wUm5jeDJDVjIw?oc=5",
+      "published": "2026-11-29T11:02:29+00:00",
+      "rss_summary": "Stock Markets This Week: Trading Activity Of Foreign Investors, Oil, RBI Policy To Be Key Drivers &nbsp;&nbsp; NDTV Profit",
       "hinglish_title": "",
       "explanation": ""
     },
@@ -242,16 +282,6 @@
       "explanation": "Sebi ek alag trading platform shuru karne par vichar kar raha hai. Yeh platform un companies ke shares ke liye hoga jo IPO lane ki taiyari kar rahi hain. Sebi chairman ke mutabiq, yeh suvidha baaki unlisted companies ke liye extend nahi ki jayegi. Zyada details ke liye original report dekhein."
     },
     {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today’s Trade - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
-      "published": "2026-11-28T11:43:26+00:00",
-      "rss_summary": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today’s Trade &nbsp;&nbsp; Kotak Neo",
-      "hinglish_title": "Equity Benchmarks Me Girawat: Janein Market Down Hone Ki Wajah",
-      "explanation": "Aaj ke trading session mein stock market ke pramukh indices mein badi girawat darj ki gayi. Source mein market girne ke specific reasons vistaar se nahi bataye gaye hain. Zyada details ke liye original report dekhein."
-    },
-    {
       "category": "Companies",
       "source": "Business Standard Companies",
       "title": "BPCL approves ₹1.27 trillion refinery-petrochemical complex in Andhra",
@@ -286,7 +316,7 @@
       "source": "Business Standard Companies",
       "title": "India's AI, startup boom still in early stages, says Peak XV's Anandan",
       "link": "https://www.business-standard.com/companies/start-ups/india-ai-startup-boom-early-stages-rajan-anandan-peak-xv-126112800404_1.html",
-      "published": "2026-11-28T08:56:29+00:00",
+      "published": "2026-11-28T08:56:53+00:00",
       "rss_summary": "The venture investor says active GPUs could reach a million within two years and that a wave of startups is set to join the ₹1 trillion club",
       "hinglish_title": "Bharat ka AI aur startup boom abhi shuruati daur me: Peak XV ke Anandan",
       "explanation": "Peak XV ke Rajan Anandan ke mutabiq, Bharat me AI aur startup boom abhi shuruati stage par hai. Unhone kaha ki agle do saalo me active GPUs ki sankhya 1 million tak pahunch sakti hai. Iske sath hi startups ki ek nayi wave ₹1 trillion club me shamil hone ke liye taiyar hai."
@@ -370,36 +400,6 @@
       "rss_summary": "Tata Sons has filed caveats in the Bombay High Court and the Supreme Court on Saturday, ensuring it will be heard if two Tata trusts file an appeal, according to sources. The Sir Dorabji Tata Trust and RD Tata Trust could not get any relief from the Bombay High Court on Friday, which said it would not pass any order deferring or granting an injunction on the November 30 board meeting of Tata Sons. The trusts had sought for the meeting to be deferred and/or for an order restraining Chandrasekaran from exercising his casting vote. \"Caveats filed by Tata Sons Pvt Ltd in Bombay High Court and Supreme Court in relation to order dated 27 Nov 2026,\" as per a person in the know. The two Tata trusts can move the courts in appeal, and the caveats will help Tata Sons present their side in the matter. A bench of Justice Abhay Ahuja of the Bombay HC on Friday did not grant any immediate relief to the two Tata trusts and said that the meeting can go on as scheduled, but the same would be subjec",
       "hinglish_title": "Tata Trusts ko interim relief na milne par Tata Sons ne daakhil ki caveat",
       "explanation": "Bombay High Court se Sir Dorabji Tata Trust aur RD Tata Trust ko relief na milne ke baad Tata Sons ne Bombay HC aur Supreme Court me caveats file ki hain. Trusts ne 30 November ki board meeting ko rokne ya defer karne ki maang ki thi, jise court ne accept nahi kiya. Ab agar dono Tata trusts higher court me appeal karti hain, toh caveats ki wajah se pehle Tata Sons ka paksh suna jayega."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Sensex, Nifty snap four-week winning streak on profit-booking despite continued foreign buying - https://www.indiagazette.com/",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNDVPM3EyQW9XSUNqVFdEa3F5WG4xR1BnblY4NGdoUW5meVA0S3F2UC1hTmxMaDB3ZFJnVXNCTlRfNk9SN3VSVkdfRVEyWDVHX3JsNHZydER4WTJkaGFmdXp4dGNNU19lRzBsTmlvaHp6WW9PZ0tjSDIzSkszRW5Zc2tqeU9RQXNHNnhGNXpzTUJ3M2pZRVZaQmdCSVRuekItWmVSYUlMbTZBM3h4b05SRVdvdlJ0UWR2YlZabzllNThwaXBidkNNS0pMVkNlWmpLem9n?oc=5",
-      "published": "2026-11-28T05:42:00+00:00",
-      "rss_summary": "Sensex, Nifty snap four-week winning streak on profit-booking despite continued foreign buying &nbsp;&nbsp; https://www.indiagazette.com/",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "Binance gets preliminary approval to establish Asia hub in Bhutan",
-      "link": "https://www.business-standard.com/markets/cryptocurrency/binance-gets-preliminary-approval-to-establish-asia-hub-in-bhutan-126112800208_1.html",
-      "published": "2026-11-28T05:40:16+00:00",
-      "rss_summary": "The approval comes as Binance plans to expand into five Asian markets next year, following a security breach linked to North Korea that reportedly resulted in $6.3 billion being stolen",
-      "hinglish_title": "Binance ko Bhutan me Asia hub banane ke liye mili preliminary approval",
-      "explanation": "Crypto exchange Binance ko Bhutan me apna Asia hub establish karne ke liye shuruati manzoori mil gayi hai. Company agle saal paanch Asian markets me expand karne ka plan bana rahi hai. Yeh approval tab aaya hai jab North Korea se jude ek security breach me $6.3 billion chori hone ki report aayi thi."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally - HDFC Sky",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSjJfVERZQ0Q4eVBUWjFveWF1ZE80eWdmcjR0bnotSWdqZUlYVjh0SWdmS2lBQTdLQ1JwTGxIZDVEbTRxNm9kRFVmYi1Ba3htTFhjWlhDRUE4YlVxUnhXbXY0eHd0SThyd3hucGdTZHoxeUVndl9WOWVVTVRzOTlqUlZqNEhseE0xTm9aV1RtX1liOUJtNHNKbWF2TnN1NnVUek1mNll0OG5IejViVzVMZU1Kc3pYUC1NNnF2TVExTGVKMlA4REx2OXpuaUw3QW95WHFKVVBKLVV2YWlXYnc?oc=5",
-      "published": "2026-11-28T05:08:48+00:00",
-      "rss_summary": "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally &nbsp;&nbsp; HDFC Sky",
-      "hinglish_title": "Crude oil me tezi aur kamzor rupee se Sensex aur Nifty me girawat",
-      "explanation": "HDFC Sky ke anusar poore hafte ke dauran Sensex me 0.69% aur Nifty me 0.75% ki girawat aayi hai. Kachhe tel ki badhti keematon aur rupee ki kamzori ne bazaar ki char hafton ki rally ko rok diya. Zyada details ke liye original report dekhein."
     }
   ]
 }
