@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T02:08:51.511793+00:00",
+  "updated": "2026-11-29T03:00:27.404246+00:00",
   "items": [
     {
       "category": "Markets",
@@ -143,6 +143,16 @@
     },
     {
       "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Sensex, Nifty snap four-week winning streak on profit-booking despite continued foreign buying - https://www.indiagazette.com/",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNDVPM3EyQW9XSUNqVFdEa3F5WG4xR1BnblY4NGdoUW5meVA0S3F2UC1hTmxMaDB3ZFJnVXNCTlRfNk9SN3VSVkdfRVEyWDVHX3JsNHZydER4WTJkaGFmdXp4dGNNU19lRzBsTmlvaHp6WW9PZ0tjSDIzSkszRW5Zc2tqeU9RQXNHNnhGNXpzTUJ3M2pZRVZaQmdCSVRuekItWmVSYUlMbTZBM3h4b05SRVdvdlJ0UWR2YlZabzllNThwaXBidkNNS0pMVkNlWmpLem9n?oc=5",
+      "published": "2026-11-28T05:42:00+00:00",
+      "rss_summary": "Sensex, Nifty snap four-week winning streak on profit-booking despite continued foreign buying &nbsp;&nbsp; https://www.indiagazette.com/",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
       "source": "Business Standard Markets",
       "title": "Binance gets preliminary approval to establish Asia hub in Bhutan",
       "link": "https://www.business-standard.com/markets/cryptocurrency/binance-gets-preliminary-approval-to-establish-asia-hub-in-bhutan-126112800208_1.html",
@@ -270,16 +280,6 @@
       "rss_summary": "Nov. 27: Sensex Sinks Nearly 1,000 Pts as Crude Surge, Rupee Weakness Trigger Profit Booking &nbsp;&nbsp; The Indian Awaaz",
       "hinglish_title": "Crude Me Uchaal Aur Kamzor Rupee Se Sensex Lagbhag 1,000 Points Phisla",
       "explanation": "27 November ko share bazaar mein bhari profit booking dekhi gayi jis wajah se Sensex lagbhag 1,000 points gir gaya. Crude oil ki badhti keematein aur Rupee mein kamzori is badi girawat ki mukhya wajah rahe. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Indian Stock Market Falling Today: Nifty 25,692, Sensex Down 703 - Univest",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ2pyenJvVG9jYUQtdzFnbEtwcHN2dkVsT1BkZHJYeU1TOXBxYWNnVmdudFY4VHJTdG50YjZSaWFEdENzYUg4M1JvYW9pSnB4U1k5RG84eTVRSzdTUGR3azdUZlBhX2FtZ0tkU0x6Z3FVYXM0MVBPb2hjcktrZ2VtSWdEd2hmNlplWVZfU1ctend5a0pNSWVDcGNMeEJTWkRtQ0QwVVZBNzk2ZThweXVOZ1lON0M3VXBmLS1NUUxQU1ZQejVYUFFfaXd3X0VKTGloMVF1NC14ZDVSMVJRQ0tV?oc=5",
-      "published": "2026-11-27T14:49:07+00:00",
-      "rss_summary": "Indian Stock Market Falling Today: Nifty 25,692, Sensex Down 703 &nbsp;&nbsp; Univest",
-      "hinglish_title": "Stock Market Me Girawat: Sensex 703 Points Toota, Nifty 25,692 Par Aaya",
-      "explanation": "Indian stock market me aaj girawat ka daur dekhne ko mila. Sensex lagbhag 703 points niche gir gaya. Is dauran Nifty slip hokar 25,692 ke level par aa gaya. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Economy",
