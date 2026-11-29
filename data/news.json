@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-29T06:21:04.718598+00:00",
+  "updated": "2026-11-29T07:47:43.575610+00:00",
   "items": [
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Mega IPOs sell smaller equity stakes as Jio floats just 2.9% to public",
+      "link": "https://www.business-standard.com/markets/ipo/markets-ipo-mega-ipos-smaller-equity-floats-jio-nse-sbi-funds-public-shareholding-126112900250_1.html",
+      "published": "2026-11-29T07:29:53+00:00",
+      "rss_summary": "India's largest public offerings are selling smaller equity stakes as regulations allow lower dilution, but investors face questions over valuations, liquidity and future share sales",
+      "hinglish_title": "",
+      "explanation": ""
+    },
     {
       "category": "Companies",
       "source": "Business Standard Companies",
@@ -362,6 +372,16 @@
       "explanation": "27 November ko share bazaar mein bhari profit booking dekhi gayi jis wajah se Sensex lagbhag 1,000 points gir gaya. Crude oil ki badhti keematein aur Rupee mein kamzori is badi girawat ki mukhya wajah rahe. Zyada details ke liye original report dekhein."
     },
     {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Indian Stock Market Falling Today: Nifty 25,692, Sensex Down 703 - Univest",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ2pyenJvVG9jYUQtdzFnbEtwcHN2dkVsT1BkZHJYeU1TOXBxYWNnVmdudFY4VHJTdG50YjZSaWFEdENzYUg4M1JvYW9pSnB4U1k5RG84eTVRSzdTUGR3azdUZlBhX2FtZ0tkU0x6Z3FVYXM0MVBPb2hjcktrZ2VtSWdEd2hmNlplWVZfU1ctend5a0pNSWVDcGNMeEJTWkRtQ0QwVVZBNzk2ZThweXVOZ1lON0M3VXBmLS1NUUxQU1ZQejVYUFFfaXd3X0VKTGloMVF1NC14ZDVSMVJRQ0tV?oc=5",
+      "published": "2026-11-27T14:49:07+00:00",
+      "rss_summary": "Indian Stock Market Falling Today: Nifty 25,692, Sensex Down 703 &nbsp;&nbsp; Univest",
+      "hinglish_title": "Stock Market Me Girawat: Sensex 703 Points Toota, Nifty 25,692 Par Aaya",
+      "explanation": "Indian stock market me aaj girawat ka daur dekhne ko mila. Sensex lagbhag 703 points niche gir gaya. Is dauran Nifty slip hokar 25,692 ke level par aa gaya. Zyada details ke liye original report dekhein."
+    },
+    {
       "category": "Economy",
       "source": "Business Standard Finance",
       "title": "RBI allows white-label ATM operators to buy cash directly from its offices",
@@ -380,26 +400,6 @@
       "rss_summary": "The extension comes amid concerns raised by proxy advisers, institutional investors, and other shareholders over the deal; the deadline for filing the draft letter remains unchanged",
       "hinglish_title": "Tata Steel Ko APL Apollo Open Offer Ke Liye 8 December Tak Ka Samay Mila",
       "explanation": "Sebi ne Tata Steel ko APL Apollo Tubes ke open offer ke liye 8 December tak ka extension de diya hai. Ye faisla proxy advisers, institutional investors aur anya shareholders ki chintao ke baad aaya hai. Halanki draft letter file karne ki aakhiri tareekh mein koi badlav nahi kiya gaya hai."
-    },
-    {
-      "category": "Companies",
-      "source": "Business Standard Companies",
-      "title": "No relief for Noel: Bombay High Court allows Tata Sons' board meet",
-      "link": "https://www.business-standard.com/companies/news/bombay-hc-refuses-to-halt-tata-sons-board-meet-amid-tata-trusts-challenge-126112701216_1.html",
-      "published": "2026-11-27T14:29:53+00:00",
-      "rss_summary": "2 Tata trusts' pleas against Chandrasekaran's reappointment",
-      "hinglish_title": "Bombay High Court Se Noel Ko Rahat Nahi, Tata Sons Board Meeting Ko Manzoori",
-      "explanation": "Bombay High Court ne Tata Sons ki board meeting aayojit karne ki manzoori de di hai, jisse Noel ko koi rahat nahi mili. Yeh mamla 2 Tata trusts dwara Chandrasekaran ke reappointment ke khilaf daayar yachika se juda hai. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "HEG lists independently, plans ₹650 crore graphite electrode expansion",
-      "link": "https://www.business-standard.com/markets/news/heg-lists-independently-plans-650-crore-graphite-electrode-expansion-126112701109_1.html",
-      "published": "2026-11-27T13:32:35+00:00",
-      "rss_summary": "HEG plans to increase its annual graphite electrode manufacturing capacity from 100,000 tonnes to 115,000 tonnes, with production targeted to begin in the first quarter of 2028",
-      "hinglish_title": "HEG Hui Independently List, 650 Crore Rupaye Ke Expansion Ka Plan",
-      "explanation": "HEG independent taur par list ho gayi hai aur company ne 650 crore rupaye ke graphite electrode expansion ka ailan kiya hai. Is plan ke tehat manufacturing capacity ko saalana 1,00,000 tonnes se badhakar 1,15,000 tonnes kiya jayega. Nayi capacity se production 2028 ke pehle quarter tak shuru karne ka target rakha gaya hai."
     }
   ]
 }
