@@ -1,12 +1,22 @@
 {
-  "updated": "2026-11-30T18:23:45.088541+00:00",
+  "updated": "2026-11-30T19:36:39.987685+00:00",
   "items": [
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Stock Market Today: Sensex Jumps Over 1,000 Points, Nifty Crosses 25,850 as Indian Markets Rally - theopenpress.in",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zTGZ3bGxWVmxHRHJJeWh1eFlidlBsdjJybHl4a3F1ZFRzbFE1Mi05MklGS0UzT0ItZmJmcTdsQ0VYYnRFMTZwR3hWeXBfdUZWdFREaXFWb0ZYX0E3dTg1WFdiMmNVeW5GMVJMbW1kNjVmR1U?oc=5",
+      "published": "2026-11-30T18:52:39+00:00",
+      "rss_summary": "Stock Market Today: Sensex Jumps Over 1,000 Points, Nifty Crosses 25,850 as Indian Markets Rally &nbsp;&nbsp; theopenpress.in",
+      "hinglish_title": "",
+      "explanation": ""
+    },
     {
       "category": "Markets",
       "source": "Google News India Markets",
       "title": "Sensex, Nifty Reach 11-Month Highs as Indian Markets Record Best November in 21 Years - INDIA New England News",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYkNPSG1SRTl0QkRCUFVmX1NsTW1NdDlSTjRXTU9pZGZ3MENwdGtYTXZSYXhTbHBGT0VkTDVzNjVjM3N5VnV5aEJCOVlmd1o0Y19CSWtrTGhKdVJGbGF2QWR0RHhXQS1jTVlYd1JtVG5HSUd1SzlleWtfMFJwV0JkQUphdkkxb0JhU1o4bVN3bzF4QWQ3N0RaVks1ZHVXYkRia3RYMTdKTFllVUlPNXJ6Rjdkcw?oc=5",
-      "published": "2026-11-30T18:20:33+00:00",
+      "published": "2026-11-30T18:14:36+00:00",
       "rss_summary": "Sensex, Nifty Reach 11-Month Highs as Indian Markets Record Best November in 21 Years &nbsp;&nbsp; INDIA New England News",
       "hinglish_title": "",
       "explanation": ""
@@ -88,16 +98,6 @@
       "link": "https://www.business-standard.com/companies/news/walmart-s-nicholas-visits-flipkart-to-discuss-succession-esop-payouts-126113001342_1.html",
       "published": "2026-11-30T15:42:42+00:00",
       "rss_summary": "Walmart International chief Chris Nicholas is expected to discuss Flipkart's leadership transition and stock-option liquidity for current and former employees amid a delayed IPO",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Stock Market Today: Sensex Jumps Over 1,000 Points, Nifty Crosses 25,850 as Indian Markets Rally - theopenpress.in",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zTGZ3bGxWVmxHRHJJeWh1eFlidlBsdjJybHl4a3F1ZFRzbFE1Mi05MklGS0UzT0ItZmJmcTdsQ0VYYnRFMTZwR3hWeXBfdUZWdFREaXFWb0ZYX0E3dTg1WFdiMmNVeW5GMVJMbW1kNjVmR1U?oc=5",
-      "published": "2026-11-30T15:30:28+00:00",
-      "rss_summary": "Stock Market Today: Sensex Jumps Over 1,000 Points, Nifty Crosses 25,850 as Indian Markets Rally &nbsp;&nbsp; theopenpress.in",
       "hinglish_title": "",
       "explanation": ""
     },
@@ -294,16 +294,6 @@
     {
       "category": "Markets",
       "source": "Google News India Markets",
-      "title": "Sensex soars 1,682 points, Nifty crosses 26,000 as Dalal Street ends November on a high - Indiablooms",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTGRxRlJLZmk4ODR0cFhQWXJjTmo1OVRkd1dQckpRSTJ0bllWVHhfSG1nSEhLR2UyNUpJQkp4MFl1TGRURWhldVdHWG5xQXhVNzhFU1F1bUlmRDRUcDZwY3o2dVpXWGd5OGpoZzVTU2EwdDhiaUZzN3c5T0dmMld0UGRHRHo1c1ZTUnc2WHl3OWlGQ3htZDVheGI2aTdBTGZXaUhGMEdSYzdJTTA0eFk1U1FUQ3o1T3hLWXYyaXNtVTFCbGV2UmVj?oc=5",
-      "published": "2026-11-30T11:01:38+00:00",
-      "rss_summary": "Sensex soars 1,682 points, Nifty crosses 26,000 as Dalal Street ends November on a high &nbsp;&nbsp; Indiablooms",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
       "title": "Stock Market Today: Sensex climbs 1,261 points; Nifty nears 26,000 - Multibagg AI",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ3hULUJMWGJVNEhtVVlzRE43RzRzZXllQnBDYTdSSHVPVE10RmRXckhPMTU2clphTldlUzlxbUFhQk5YUk1OOEdRa0F6RDBqRWtHSXZQamVjTExpWThqc3p5U2RXUkdFdzVobFdrSTdRUTVNRS1jN2RrZ3FXOFNYcTBOY1N6S0JqdHB2NEdCRl9JOGJ1cWI3WWtjNE9waGRKSHc?oc=5",
       "published": "2026-11-30T11:00:24+00:00",
@@ -398,6 +388,16 @@
       "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPOGxPUHZrNTFQWkNsRmpMM3I1QUdTVEFBWUtNaS1tclZaNVlranNJRUlJRG45U3dRU1NMZlg2VFdid2owb05tVVRsc1MtWmZnSjhITnBNbno0Vzk1WHFCSGNLVW9LcE9jTDNnZF9UYk1COEt6SGRkcEV5c0FMOU5ZU3BSN0J2STNjMEdmeUFzWkd3Qm1LR1pYaHVqaXRqTGFDNndYRkduSlBycWhWQnNkR2d6Z2JMSTRBVmVHaHJtWXBhZWoyYV96QkwxWVVkMUo2UEpMTUhXaVR6TEVFYVpTVWVHMERmMlVOYVJfZ2k4VFlTZEtydTZjSzQwSm01cGtId0JmUlZGSlB3NUJjZEZyVWp6ODFUZUc2cEFTMXcyRy0zQ1V6bXNzbG8xZEVfclJ4eURxYjZNdlBIS0FVT21tYXdmeVpLanN0QlhQVVVkaWRSV2PSAdgCQVVfeXFMUHVhNTVPRXV3OThPaVBSZkFwd2JYMV9jMWRlNVUxangta1dsUHFTY0ZGZUNNVXNyaDBPWE9ESlNKc0prNnFhQ3lNZGhMalBESnN5RFZSeDIwQUVZZDZpWjcxQ3IxMUNXRDhFZWo5Vm9raE9PNG9IZk51TmRZVm1uUjdsV015UU45QXRmU2JVM0oyajVCbkJhOVdHZy0tMzRTMVFYbDZ6cDNCMjJ5bEk1YTlKVUZrbXV2ekpmQUw0ZVJ6a1ROQlhOaWVUSTd5YUJ4SWFENWF6bVdVaUNuVHg3bWIza0tzajc1dEhXM1JUWUYyZlY0UEJZSGs4a0dnLUJhQUhfUWx1Q1NOT01wX2N2Rk9aWmx0QVBEOTJGb1V6c1U3LVg2RnFCZENGY0xhajEtOXlTVWR4Njd4VVhrbTJEeDVlQUZURktxWVJhclN2R05peEFlMFFra3I?oc=5",
       "published": "2026-11-30T10:22:59+00:00",
       "rss_summary": "Stock Market Close: Sensex surges 1,682 pts, Nifty settles at 26,151; banks, IT shine &nbsp;&nbsp; Business Standard",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Market wrap, Nov 30: NIFTY50 crosses 26,100, SENSEX jumps 1,681 pts; ICICI Bank top gainer - Upstox",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZHlBOXdiR2s4VEdndFVMQnZaZVRpRnUyR2g0ekhMNktWRTcxdkI0QTlRRkJZTXBPT2ZPNlJhQkFYT3lZa0l5VHMtbHZTazNITjJ0dVVVOG5COWVST0VyYXZnQnJaTlVvNlN0OXVjLTBIRm9xT1BNWlFIaHY5YW5YTUZ2eVZYZlFNVUFvWDl2YkVxeVVqX3R1eHgtY2d6aEJ2eGx4VnNtMExyam9KUF80cTJDWU0wT1hWZ25hQ1hzLXdPNnlrQ3ByZXpRWC1ycU9QNHNmLVBKdDVNZ3dMc2Rz?oc=5",
+      "published": "2026-11-30T10:19:08+00:00",
+      "rss_summary": "Market wrap, Nov 30: NIFTY50 crosses 26,100, SENSEX jumps 1,681 pts; ICICI Bank top gainer &nbsp;&nbsp; Upstox",
       "hinglish_title": "",
       "explanation": ""
     }
