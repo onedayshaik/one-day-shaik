@@ -1,12 +1,102 @@
 {
-  "updated": "2026-12-02T13:57:32.612714+00:00",
+  "updated": "2026-12-02T16:16:35.364760+00:00",
   "items": [
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "RBI proposes up to 4% interest on premature NBFC deposit withdrawals",
+      "link": "https://www.business-standard.com/finance/news/rbi-proposes-up-to-4-interest-on-premature-nbfc-deposit-withdrawals-126120201295_1.html",
+      "published": "2026-12-02T15:35:06+00:00",
+      "rss_summary": "The proposed norms provide for interest on individual deposits withdrawn after three months but before six months and lower deductions for withdrawals after six months",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "Pernod Ricard moves Allahabad HC over customs guarantees for Scotch imports",
+      "link": "https://www.business-standard.com/companies/news/pernod-ricard-moves-allahabad-hc-over-customs-guarantees-for-scotch-imports-126120201285_1.html",
+      "published": "2026-12-02T15:31:07+00:00",
+      "rss_summary": "The liquor company has challenged the demand for Rs 17.36 crore in security to release seized consignments, arguing that the conditions are excessive compared with the disputed customs duty",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "India's agritech funding falls 45% in three years to $323 million: CII",
+      "link": "https://www.business-standard.com/industry/agriculture/india-s-agritech-funding-falls-45-in-three-years-to-323-million-cii-126120201248_1.html",
+      "published": "2026-12-02T15:06:15+00:00",
+      "rss_summary": "Funding declined from $591 million in 2023 to $323 million in 2025, with deal volumes also falling as capital remained concentrated in agricultural production and agri-industry",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Sebi flags risks of unregulated foreign securities after account breaches",
+      "link": "https://www.business-standard.com/markets/news/sebi-flags-risks-of-unregulated-foreign-securities-after-account-breaches-126120201234_1.html",
+      "published": "2026-12-02T15:00:57+00:00",
+      "rss_summary": "The regulator said investors holding overseas securities may not have access to its grievance redressal mechanisms or investor protection benefits in case of disputes",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Dec 02: Sensex, Nifty Extend Losses for Second Day as RBI Rate Concerns, Crude Surge - The Indian Awaaz",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVl8wQU5idXlpMC1jR040WjQtWWZQLXhtUC1lU3BEU3BBRDVsaTBEeDhEeDI2SXVTaU9aYXlaZ2FibHNPQUFXY1J6VjFJZ0g3YTZ5bmhNZTk0VWxrQ01qYWp3TmRtR09rRE0tMnFvX3ItdV93RXlJM2Rfc1VHbTJvTXhTMnlzQThUemRydWtMb3ZjZWtvSk1uQ05fMFBuM2U2Z1M3WkRPMW84VmVoM0E?oc=5",
+      "published": "2026-12-02T14:48:29+00:00",
+      "rss_summary": "Dec 02: Sensex, Nifty Extend Losses for Second Day as RBI Rate Concerns, Crude Surge &nbsp;&nbsp; The Indian Awaaz",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "Bigger bond market does not mean deeper market, says RBI's Rohit Jain",
+      "link": "https://www.business-standard.com/markets/news/bigger-bond-market-does-not-mean-deeper-market-says-rbi-s-rohit-jain-126120201176_1.html",
+      "published": "2026-12-02T14:26:10+00:00",
+      "rss_summary": "RBI Deputy Governor Rohit Jain calls for broader investor participation, stronger market-making and better liquidity across government securities, corporate bonds and repo markets",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "CSM Tech wins $810,000 Malawi contracts to expand e-commerce model",
+      "link": "https://www.business-standard.com/companies/news/csm-tech-wins-810-000-malawi-contracts-to-expand-e-commerce-model-126120201150_1.html",
+      "published": "2026-12-02T14:12:55+00:00",
+      "rss_summary": "The Bhubaneswar-based company will develop a national e-commerce platform and ICT infrastructure for Malawi's postal operator, extending its Ethiopia model into Southern Africa",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "CCI clears ITC Infotech's acquisition of Happiest Minds, merger plan",
+      "link": "https://www.business-standard.com/companies/news/cci-clears-itc-infotech-s-acquisition-of-happiest-minds-merger-plan-126120201149_1.html",
+      "published": "2026-12-02T14:12:34+00:00",
+      "rss_summary": "The competition watchdog also approved KKR-backed Broadway Asia's investment in BookMyShow operator Big Tree Entertainment and Koch group's acquisition of a stake in Jorf Fertilizers",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "HSBC India rolls out Apple Pay for Visa and Mastercard credit card users",
+      "link": "https://www.business-standard.com/finance/news/hsbc-india-rolls-out-apple-pay-for-visa-and-mastercard-credit-card-users-126120201143_1.html",
+      "published": "2026-12-02T14:08:44+00:00",
+      "rss_summary": "The UK-headquartered lender has launched Apple's digital payments service for its credit card customers, following Axis Bank's debut as the platform's first Indian banking partner",
+      "hinglish_title": "",
+      "explanation": ""
+    },
     {
       "category": "Economy",
       "source": "Business Standard Finance",
       "title": "Crop insurance claims set for multi-year high in 2026 as crop losses mount",
       "link": "https://www.business-standard.com/finance/insurance/crop-insurance-claims-set-for-multi-year-high-in-2026-as-crop-losses-mount-126120201095_1.html",
-      "published": "2026-12-02T13:43:08+00:00",
+      "published": "2026-12-02T13:43:02+00:00",
       "rss_summary": "Insurers expect the loss ratio for the kharif 2026 season to exceed 100 per cent as prolonged dry spells, uneven rainfall and cyclonic activity hit agricultural production",
       "hinglish_title": "",
       "explanation": ""
@@ -36,7 +126,7 @@
       "source": "Business Standard Finance",
       "title": "Rupee falls for second straight session as RBI partially eases forex curbs",
       "link": "https://www.business-standard.com/finance/news/rupee-falls-for-second-straight-session-as-rbi-partially-eases-forex-curbs-126120201056_1.html",
-      "published": "2026-12-02T13:23:10+00:00",
+      "published": "2026-12-02T13:23:01+00:00",
       "rss_summary": "The rupee settled at 92.98 per dollar against the previous close of 92.51, weighed down by rising crude oil prices, broad-based dollar demand and weakness in domestic equities",
       "hinglish_title": "",
       "explanation": ""
@@ -56,7 +146,7 @@
       "source": "Business Standard Finance",
       "title": "DCB Bank issues gold auction notices amid rising stress in gold loan market",
       "link": "https://www.business-standard.com/finance/news/dcb-bank-issues-gold-auction-notices-amid-rising-stress-in-gold-loan-market-126120201003_1.html",
-      "published": "2026-12-02T13:05:58+00:00",
+      "published": "2026-12-02T13:05:50+00:00",
       "rss_summary": "DCB Bank has scheduled gold auctions for December 10 and 11, following similar notices by Bajaj Finance and Fedbank Financial Services amid rising repayment stress",
       "hinglish_title": "",
       "explanation": ""
@@ -106,7 +196,7 @@
       "source": "Business Standard Companies",
       "title": "Accenture, Jio Platforms to invest $480 million in enterprise AI venture",
       "link": "https://www.business-standard.com/companies/news/accenture-jio-platforms-to-invest-480-million-in-enterprise-ai-venture-126120200829_1.html",
-      "published": "2026-12-02T11:37:19+00:00",
+      "published": "2026-12-02T11:37:41+00:00",
       "rss_summary": "Accenture and Jio Platforms will invest $240 million each in the new company, which will initially serve customers in the US and Europe and focus on telecom, retail and energy",
       "hinglish_title": "",
       "explanation": ""
@@ -225,9 +315,19 @@
       "category": "Markets",
       "source": "Google News India Markets",
       "title": "Sensex Today Tanks 852 Points | Nifty Below 26,700 | 5 Reasons Why Indian Share Markets Are Falling - Equitymaster",
-      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNMndUbm9zbVEtUmpoeU4yTjhjV0p5NUxaRGI4dFlOekptS3FTTWhfNE1KX1VPTmZnQjhpZXZtQzlRc2xycFpmQzU0aS1YQzh0R2tJTWxwQnd2WHhOU0V3eUxObklBVWx4ZS1rX0RUaWRQc05KbFJxMFMyUFF2d3JZV243UFJlMUVobzFkYTY4NHdDaHo1aXBzMVNmMFQxMS1ZZFU2SVBCYkNZLUN3MEthU2JwZmJNZHJxa09rUFZJQlpSclpsWGNQRXRNa0N0OVpLNUZsMFdmRU1NM1UtSzNYb1hpUnRQczlPcHJzOWc1aGllLXpSWUFzbVpHdTRvMnlobDgyOHhfc1BldXJPZFhfWFRFV3g0R0pTR1BLRXRYanROOXE2eVI4RkxxM05id2V5OVVnSFpnSWlmdGM3RnFVdENJb1NUMVpLYm10WGhtY2VFZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaFhlRTQzV09fQ2lNazhzN2I1N1I0cHlub1ZVWlBEblRpWHlrUmFSSTJ2RjlvZEhvamFRbTdBMUZ1VVl6NE95VGxabklBV2NPNjVva1dna29xMHJINU9rS1F2dmdvX3pUU0o1S0dqUFlVMk1qMWxndWFaOU5HWXNXTXFsMmJkaUIwS1padGExSkxTekFSWmgzNEp5M0wwMGdHY1UzWWk1eFlta19VTU5TSldQcHhJa1RXRENRaDNNUkkweW82cXNvZnhNLVRmRVR1ZDU4YjB3UHlvTk9hcTVMMEdfV2RvUTRVY29VNXR3?oc=5",
       "published": "2026-12-02T10:26:59+00:00",
       "rss_summary": "Sensex Today Tanks 852 Points | Nifty Below 26,700 | 5 Reasons Why Indian Share Markets Are Falling &nbsp;&nbsp; Equitymaster",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Sensex closes 852 points lower as India braces for an RBI rate hike on Friday - MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSnoyUGQ2VFpLN3d3bkZMelBVak5rd2hRLWJGb1JtNnZDb1lFeVZlR1FOMFVoYTRLMUxyR3V6NHZMd2hIdFNQeXBYQTRicjZYN2ZuamZpSm5WNzlRU3gxR1VYZzN0Z215enR6aHh1THBUb0F6OEhJd2VyQk9iWXJ2WkZNdWNQR3BPOXBhVnptRDBJRTI5S1I5M2g2a21OQQ?oc=5",
+      "published": "2026-12-02T10:25:00+00:00",
+      "rss_summary": "Sensex closes 852 points lower as India braces for an RBI rate hike on Friday &nbsp;&nbsp; MLQ.ai",
       "hinglish_title": "",
       "explanation": ""
     },
@@ -263,6 +363,16 @@
     },
     {
       "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Sensex Falls 1,025 Points, Nifty 50 Declines 279 Points as Oil Prices Surge - Dalal Street Investment Journal",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMFZwNmNQOFljN0pZX2tuOXNIYkhuT0U1aWMyOUl0bmpCWVhrSEN3dFlvcHF4eDdXdVpiTVU3enlXVmVEdjNQY2xXcWlTNUh6NDB0N1I4WTJzb19jSW1yb2NFanRidzJWMGFwU241OEhUeUlqSXpvcXdoc2NJZ3hERlY1TEhjN1pXdGlGZk03QUx6dy11QWRyeHhUdHZpWGRIT0FpRjN6UmRERjhVVl9BNlhlOTd2SGlGWFd3Tmc2dw?oc=5",
+      "published": "2026-12-02T08:50:42+00:00",
+      "rss_summary": "Sensex Falls 1,025 Points, Nifty 50 Declines 279 Points as Oil Prices Surge &nbsp;&nbsp; Dalal Street Investment Journal",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
       "source": "Business Standard Markets",
       "title": "Crude-sensitive stocks fall as oil tops $96; BPCL, HPCL top laggards",
       "link": "https://www.business-standard.com/markets/news/crude-sensitive-stocks-fall-as-oil-tops-96-bpcl-hpcl-top-laggards-126120200525_1.html",
@@ -288,116 +398,6 @@
       "link": "https://www.business-standard.com/markets/news/tata-steel-apl-apollo-reworked-deal-brokerages-minority-shareholders-126120200492_1.html",
       "published": "2026-12-02T08:07:59+00:00",
       "rss_summary": "Analysts see the revised structure as cleaner for APL Apollo and its minority shareholders, while Tata Steel still faces questions over acquisition cost and near-term leverage",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "Trent jumps 4% in weak market, hits new high; stock up 32% in two months",
-      "link": "https://www.business-standard.com/markets/news/trent-jumps-4-in-weak-market-hits-new-high-stock-up-32-in-two-months-126120200468_1.html",
-      "published": "2026-12-02T08:03:09+00:00",
-      "rss_summary": "Trent's share price hit a 52-week high of ₹3,406, soaring 4% on the BSE in Wednesday's intraday deals in an otherwise weak market.",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Economy",
-      "source": "Business Standard Finance",
-      "title": "State government bonds remain relatively illiquid, says RBI's Rohit Jain",
-      "link": "https://www.business-standard.com/finance/news/rbi-rohit-jain-state-government-securities-liquidity-debt-markets-126120200473_1.html",
-      "published": "2026-12-02T07:55:09+00:00",
-      "rss_summary": "Deputy Governor Rohit Jain said the next phase of India's debt-market development should focus on liquidity, market-making, funding and hedging rather than size alone",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Sensex Crashes 1,166 Points, Nifty 50 Falls 323 Points as Oil Prices Surge - Dalal Street Investment Journal",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWUM4M3JBa0E3R3I4U0dENDRzOWhqS3RMcmFvUFRSRnUtU3RZVlZBZ01MSUUzMkRHT2ZJcmhjemozMF80aXZrSGZabXZlVjNGN2ZYdWpsbXR5c3JCRTlrTmV4ZjhOcjBiamF2X2lqeVpMSzdPblZNSzdTQWVGYWtSTTlMRUlON1VucDBhR1ZnYm9Gcl9Idk54bDZRb2hPS1JfanY5c3E3MHZ3Yzd6UUFlT29MdFF4dXBTQk5iaWNR?oc=5",
-      "published": "2026-12-02T07:49:38+00:00",
-      "rss_summary": "Sensex Crashes 1,166 Points, Nifty 50 Falls 323 Points as Oil Prices Surge &nbsp;&nbsp; Dalal Street Investment Journal",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Why Is the Stock Market Falling Today? Sensex-Nifty's Winning Streak Hits A Speed Breaker As Investors Turn Cautious, Rs 4 Lakh Crore Wiped Out - Jagran Josh",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOT3FLYWsyeFhqSUVMSEZ5dHRfeThwOFQzeTkzbDBpVkEzWHZGMklrTWhXcVVfUTQxM3VodHg0b2NoSnl4NUI0elcyVkdNVkhtN09xYnFFdVJQYmhhVVlOeHhTQnp4V0VPb01HZGdPRWlkNUdhTW5INUNaTGRiU216N1ZtZEtnaGRSOXJZTktSSUc5WVdiMk1MeWUtVFpHVDAwSVdkMUNSWVZiMTVRMExqRXFqMEcyWVp3R2Nha1RMaUlRS2xUQk94UU03VUY0VFZuMTdiNVhXWEhLYm1sUk96VXVVdW1ibHRBdnBiSnRLQ0VYRjJ5MmRfSkVJQzhWMi10ZmRKQzNWTHh4Nk9oZFZKREJYdl82WEVvbzhxcnA2U25LRGfSAaoCQVVfeXFMT3R2Q3ZmQ0tRZFBwMDcta2pmZUY3NlRFWUZ1cXYxMEo2T3FzMnZEbTFmX3FzS0d1NW1aT0JwRWthbDhyVVBoaTJqdWNOWkE0R0dhS0ItQ3MxOFBla1RCQjk3WVVhRmpQQzRReEl6aU9WUEZ4VFF6cE9meDNPeXZhZWFvcERVVHB5SWtWWVNGMGUxcHJiSWNDTTgtVktqbU9nNU5hVGRuWHF4OHdzeGdmQlZ3NHcwU282cFNVY3FCdzlVN2lsdTdGRjVtRGtzVWl2Y3dmOFhRUkE3VVpNamhJdVFXd1FEUWVBSmF1LVVVdnpYZFNDWFhyX3pwbTM2OHV3ZldGOC1tVDRPUmMtaWFCdnJ3eHk0SnpmTXFEZUNwWnVIOU1aVm1BQVNldw?oc=5",
-      "published": "2026-12-02T07:36:39+00:00",
-      "rss_summary": "Why Is the Stock Market Falling Today? Sensex-Nifty's Winning Streak Hits A Speed Breaker As Investors Turn Cautious, Rs 4 Lakh Crore Wiped Out &nbsp;&nbsp; Jagran Josh",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "Brent rebounds as Hormuz risks revive, $100 back in focus: Kotak Neo",
-      "link": "https://www.business-standard.com/markets/news/brent-rebounds-as-hormuz-risks-revive-100-back-in-focus-kotak-neo-126120200437_1.html",
-      "published": "2026-12-02T07:32:59+00:00",
-      "rss_summary": "Kaynat Chainwala of Kotak Neo said that crude oil's near-term direction will depend on whether attacks in the Strait of Hormuz begin to affect actual flows.",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Indian Stock Market Overview: Sensex and Nifty Decline on December 1 - India News Network",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTmd0QUt2bnplTFNEa1kzVDBMNjNmcU1mOE9uUVA4clpraUxJWGpfZVM3UjBhZDRTSVYzSThkbVVORGlNN0xEV21KTGZDbjZJc3NBT0lucGgtb0FnLTRRbENBdGliR3NqcFpMVEdRLTFwMWxrZUk1RF9zMzBHUTVHVnJ5b2RaejBxQkE3ZGdjeXQ0ZFJWWEJiWDNuVE5lWV9jbkhRTXh3Nks?oc=5",
-      "published": "2026-12-02T07:30:54+00:00",
-      "rss_summary": "Indian Stock Market Overview: Sensex and Nifty Decline on December 1 &nbsp;&nbsp; India News Network",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Companies",
-      "source": "Business Standard Companies",
-      "title": "Chalet Hotels plans 50% boost to workforce by 2030 in India expansion: CEO",
-      "link": "https://www.business-standard.com/companies/news/chalet-hotels-plans-50-boost-to-workforce-by-2030-in-india-expansion-ceo-126120200435_1.html",
-      "published": "2026-12-02T07:30:27+00:00",
-      "rss_summary": "The company expects to add 2,000-2,500 employees and 2,036 rooms to its portfolio by 2030 as it expands its upscale and luxury hotel business in India",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "NIFTY50 falls 2.3% in 2 days as IT, auto, banking, oil-linked stocks tumble; 5 factors impacting equity markets today - Upstox",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWUdSdWx6LTJtYy1oYi0xTUtYSlR5UU1uTE1VYUZOZll5Q3BJS296S2xCOVVtRTh4ak9yN1k3UzZoa2lueG5kS3V1cjMtY2VPVDdGN3NKcEFjODJvX1ZMM2M4QkNXaDBTdnFQNnNucEM5dGZZd3BvT0tnLVdNUllBNlJ1ZmhtUnhKNmhlX1RiMWFJMERpZUVSSnQzVWxZN0tZOHJGMkdyeC0tdjhsU0ZoRzJPRjI1SzJfdzhCUmR6SmpIdjVXMEdhSzlKSGFNTnJVYnBCY0FiX2dIRGctMTU1NTlnVWVsX21aYV9LVHdicWw1VXFOOGNLZVlxcWdpNWNIUEE?oc=5",
-      "published": "2026-12-02T07:30:01+00:00",
-      "rss_summary": "NIFTY50 falls 2.3% in 2 days as IT, auto, banking, oil-linked stocks tumble; 5 factors impacting equity markets today &nbsp;&nbsp; Upstox",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today’s Trade - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
-      "published": "2026-12-02T07:11:07+00:00",
-      "rss_summary": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today’s Trade &nbsp;&nbsp; Kotak Neo",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Companies",
-      "source": "Business Standard Companies",
-      "title": "Accel sells 7 million Swiggy shares, cuts combined stake to 2.23%",
-      "link": "https://www.business-standard.com/companies/news/accel-sells-7-million-swiggy-shares-cuts-combined-stake-to-2-23-126120200398_1.html",
-      "published": "2026-12-02T07:03:04+00:00",
-      "rss_summary": "Investment firm Accel has sold 70 lakh shares of food delivery major Swiggy through open market transactions over two trading sessions, reducing its combined stake along with an associate entity to 2.23 per cent from 2.48 per cent earlier, a regulatory filing showed on Wednesday. According to the filing, Accel Leaders 3 Holdings (Mauritius) Ltd sold 12.71 lakh shares on November 30 and another 57.28 lakh shares on December 1. Following the sale, Accel Leaders 3 Holdings' individual stake in Swiggy declined to 0.26 per cent from 0.51 per cent. Its person acting in concert, Accel India IV (Mauritius) Ltd, continued to hold 1.97 per cent in the company, the filing said. Consequently, the combined shareholding of the two entities declined to 2.23 per cent from 2.48 per cent, it added. The disclosure was made under SEBI's takeover regulations following a change of more than 2 per cent in their aggregate shareholding in Swiggy since the previous disclosure.",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Stock Market Crash: Sensex Falls 1,054 Pts, Rupee at 92.80 - jeevanutsahnews.in",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0dGcUxyMTZNTHBoRGpwWldERUxEdlNRazFvdUxpYmRWWndJeldVRXppTFN4T0NsWnBxcVpnRENUUUFxcmM4ZTluSUUyMUFKVnRGTlB0TjJYMDBBalBBcW5mdzN4NzVVZm9Ya2hPanVzaG4wYmhreHVVdFNPMnlRT1NrNXI0Tm9pQUt5WlFueFY1cXF1dW5XRUN3?oc=5",
-      "published": "2026-12-02T06:59:57+00:00",
-      "rss_summary": "Stock Market Crash: Sensex Falls 1,054 Pts, Rupee at 92.80 &nbsp;&nbsp; jeevanutsahnews.in",
       "hinglish_title": "",
       "explanation": ""
     }
