@@ -1,12 +1,82 @@
 {
-  "updated": "2026-12-02T16:16:35.364760+00:00",
+  "updated": "2026-12-02T18:23:49.223993+00:00",
   "items": [
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Buffett amassed billions with a simple strategy: Do your homework",
+      "link": "https://www.business-standard.com/markets/news/buffett-amassed-billions-with-a-simple-strategy-do-your-homework-126120201477_1.html",
+      "published": "2026-12-02T17:37:24+00:00",
+      "rss_summary": "Buffett gave away at least $66 bn worth of stock and left plans for his children to donate to charity his remaining stock in Berkshire Hathaway",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "Petition floated online over Tata group structure and retirement norms",
+      "link": "https://www.business-standard.com/companies/news/petition-floated-online-over-tata-group-structure-and-retirement-norms-126120201474_1.html",
+      "published": "2026-12-02T17:34:44+00:00",
+      "rss_summary": "An online petition seeking adherence to Tata group's structure and retirement norms has gathered over 1,000 signatures within hours of being launched.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Benchmarks slide nearly 1% amid rising oil prices; Sensex declines 850 pts",
+      "link": "https://www.business-standard.com/markets/news/benchmarks-slide-nearly-1-amid-rising-oil-prices-sensex-declines-850-pts-126120201326_1.html",
+      "published": "2026-12-02T16:58:41+00:00",
+      "rss_summary": "Sensex falls 1.01% and Nifty 50 drops 0.86% as IT, banking and heavyweight stocks lead broad-based selling ahead of the RBI policy decision.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "RBI proposes raising wilful defaulter threshold to ₹50 lakh from ₹25 lakh",
+      "link": "https://www.business-standard.com/finance/news/rbi-proposes-raising-wilful-defaulter-threshold-to-50-lakh-from-25-lakh-126120201399_1.html",
+      "published": "2026-12-02T16:36:30+00:00",
+      "rss_summary": "The framework replaces the two-stage process with a single-stage mechanism, retaining safeguards and credit curbs on wilful defaulters.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "Govt eyes immediate launch of CKYCRR 2.0 to enable 'One Nation, One KYC'",
+      "link": "https://www.business-standard.com/finance/news/govt-eyes-immediate-launch-of-ckycrr-2-0-to-enable-one-nation-one-kyc-126120201379_1.html",
+      "published": "2026-12-02T16:23:28+00:00",
+      "rss_summary": "The finance ministry is prioritising interoperability with KYC Registration Agencies and a roadmap for digital onboarding of NRIs and FPIs to simplify KYC across the financial sector",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "BSE gets Sebi's approval to launch derivatives on MSCI India index",
+      "link": "https://www.business-standard.com/markets/news/bse-gets-sebi-s-approval-to-launch-derivatives-on-msci-india-index-126120201363_1.html",
+      "published": "2026-12-02T16:14:53+00:00",
+      "rss_summary": "The exchange plans to introduce cash-settled monthly futures and options contracts on the index, which comprises 165 stocks and represents about 85 per cent of India's equity universe.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "BSE gets Sebi's approval to launch derivatives on MSCI India index - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX0oxWC1xUkxhM2RDTEg1czVIdFlaT1Z1V1dVTGJTdWI4TUpjLXBiNHBydWdwZ2h4QnQ1cXY3bFJROGk5WFp5OHZBNDhyRHM2RFZFX0JqRDgwZDd6WWwyRi1nV05iTHRxZ1F3QkEwY3RGNzYtSjZtWno0SGdZdlhIWVIzcWg4OF92NjVEYzZTLWNzWVg4eWFFYjlmTU1yR1Zib1A5OFM0aFlEM2Vvb1N6cEFyVE51Uk5CdjdZd21BYjdHaVJRbm53NnltOE4tQdIB0wFBVV95cUxPNlA2NTJtY1FTeGpzRmxDdXNvV1M4MkpLeGhTY3hTQnUyREQ4cVJoTG9XVlVTV1RyY2oyNndnbXZXUkFzWU9fdEJFcURYWjE2QlhjOWJpbS1MdVJleGMzcFc0dVhTb1liYURvNWF6NXJIaDZDQjVFNklILXAtRVZnM0R5RjJMZ1B6YjZyd3V6VDV3dXZXMkhsUTk0WVZWdkxlbHRGeTg3U0c4YzllLTdGOFVnMXhYb2Q0TlE2ZkJfcU1lcGRvbTdaMnNKN2JzZUtNcUZ3?oc=5",
+      "published": "2026-12-02T16:14:53+00:00",
+      "rss_summary": "BSE gets Sebi's approval to launch derivatives on MSCI India index &nbsp;&nbsp; Business Standard",
+      "hinglish_title": "",
+      "explanation": ""
+    },
     {
       "category": "Economy",
       "source": "Business Standard Finance",
       "title": "RBI proposes up to 4% interest on premature NBFC deposit withdrawals",
       "link": "https://www.business-standard.com/finance/news/rbi-proposes-up-to-4-interest-on-premature-nbfc-deposit-withdrawals-126120201295_1.html",
-      "published": "2026-12-02T15:35:06+00:00",
+      "published": "2026-12-02T15:35:59+00:00",
       "rss_summary": "The proposed norms provide for interest on individual deposits withdrawn after three months but before six months and lower deductions for withdrawals after six months",
       "hinglish_title": "",
       "explanation": ""
@@ -54,9 +124,9 @@
     {
       "category": "Economy",
       "source": "Business Standard Finance",
-      "title": "Bigger bond market does not mean deeper market, says RBI's Rohit Jain",
+      "title": "India's growing bond market faces liquidity test: RBI Dy Guv Rohit Jain",
       "link": "https://www.business-standard.com/markets/news/bigger-bond-market-does-not-mean-deeper-market-says-rbi-s-rohit-jain-126120201176_1.html",
-      "published": "2026-12-02T14:26:10+00:00",
+      "published": "2026-12-02T14:26:31+00:00",
       "rss_summary": "RBI Deputy Governor Rohit Jain calls for broader investor participation, stronger market-making and better liquidity across government securities, corporate bonds and repo markets",
       "hinglish_title": "",
       "explanation": ""
@@ -86,18 +156,8 @@
       "source": "Business Standard Finance",
       "title": "HSBC India rolls out Apple Pay for Visa and Mastercard credit card users",
       "link": "https://www.business-standard.com/finance/news/hsbc-india-rolls-out-apple-pay-for-visa-and-mastercard-credit-card-users-126120201143_1.html",
-      "published": "2026-12-02T14:08:44+00:00",
+      "published": "2026-12-02T14:08:21+00:00",
       "rss_summary": "The UK-headquartered lender has launched Apple's digital payments service for its credit card customers, following Axis Bank's debut as the platform's first Indian banking partner",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Economy",
-      "source": "Business Standard Finance",
-      "title": "Crop insurance claims set for multi-year high in 2026 as crop losses mount",
-      "link": "https://www.business-standard.com/finance/insurance/crop-insurance-claims-set-for-multi-year-high-in-2026-as-crop-losses-mount-126120201095_1.html",
-      "published": "2026-12-02T13:43:02+00:00",
-      "rss_summary": "Insurers expect the loss ratio for the kharif 2026 season to exceed 100 per cent as prolonged dry spells, uneven rainfall and cyclonic activity hit agricultural production",
       "hinglish_title": "",
       "explanation": ""
     },
@@ -338,66 +398,6 @@
       "link": "https://www.business-standard.com/companies/news/l-t-bags-5k-cr-10k-cr-order-for-bengaluru-airport-s-terminal-2-expansion-126120200592_1.html",
       "published": "2026-12-02T10:09:06+00:00",
       "rss_summary": "Engineering giant Larsen & Toubro (L&T) on Wednesday said it has bagged a 'major' order -- valued between Rs 5,000 crore and Rs 10,000 crore -- for Phase-II of Terminal 2 at the Kempegowda International Airport in Bengaluru. The Public Spaces, Airports & Health (PAH) business vertical of L&T has secured the engineering, procurement and construction (EPC) order from the Bangalore International Airport Ltd (BIAL), the company said in a statement. The brownfield expansion project seeks to enhance Terminal 2's passenger handling capacity to 45 million passengers per annum (MPPA). Under the contract, L&T will carry out construction work, finish the terminal's interiors, install electrical and mechanical systems, set up airport systems and build supporting facilities in the aircraft parking area. Before this, L&T has delivered Terminal 1 and associated airside infrastructure, as well as Phase-I of Terminal 2 at the airport. Larsen & Toubro is a 32-billion-dollar .",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "Divi's Labs gains 2%, hits record high; Laurus Labs, Sai Life also shine",
-      "link": "https://www.business-standard.com/markets/news/divi-s-labs-gains-2-hits-record-high-laurus-labs-sai-life-also-shine-126120200579_1.html",
-      "published": "2026-12-02T09:19:50+00:00",
-      "rss_summary": "In the past month, the stock price of Divi's Labs (up 25%) and Sai Life (up 22%) outperformed the market, while Laurus Labs (up 9%) moved in tandem with the BSE Sensex.",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "Multibagger stock: Why are Aether Industries shares up 5% in trade?",
-      "link": "https://www.business-standard.com/markets/news/multibagger-stock-why-are-aether-industries-shares-up-5-in-trade-126120200556_1.html",
-      "published": "2026-12-02T08:59:51+00:00",
-      "rss_summary": "Aether Industries share price: Today's move marked the stock's sixth consecutive session of gains. The counter has surged as much as 20 per cent during the period.",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Sensex Falls 1,025 Points, Nifty 50 Declines 279 Points as Oil Prices Surge - Dalal Street Investment Journal",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMFZwNmNQOFljN0pZX2tuOXNIYkhuT0U1aWMyOUl0bmpCWVhrSEN3dFlvcHF4eDdXdVpiTVU3enlXVmVEdjNQY2xXcWlTNUh6NDB0N1I4WTJzb19jSW1yb2NFanRidzJWMGFwU241OEhUeUlqSXpvcXdoc2NJZ3hERlY1TEhjN1pXdGlGZk03QUx6dy11QWRyeHhUdHZpWGRIT0FpRjN6UmRERjhVVl9BNlhlOTd2SGlGWFd3Tmc2dw?oc=5",
-      "published": "2026-12-02T08:50:42+00:00",
-      "rss_summary": "Sensex Falls 1,025 Points, Nifty 50 Declines 279 Points as Oil Prices Surge &nbsp;&nbsp; Dalal Street Investment Journal",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "Crude-sensitive stocks fall as oil tops $96; BPCL, HPCL top laggards",
-      "link": "https://www.business-standard.com/markets/news/crude-sensitive-stocks-fall-as-oil-tops-96-bpcl-hpcl-top-laggards-126120200525_1.html",
-      "published": "2026-12-02T08:35:42+00:00",
-      "rss_summary": "Brent crude, the global oil benchmark, was trading above $95 per barrel despite a dip on Tuesday. It was up 1.45 per cent at $96.16,",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "DEE Development up 5% amid selloff as Equirus initiates coverage with LONG",
-      "link": "https://www.business-standard.com/markets/news/dee-development-up-5-amid-selloff-as-equirus-initiates-coverage-with-long-126120200499_1.html",
-      "published": "2026-12-02T08:24:03+00:00",
-      "rss_summary": "Equirus initiated coverage on DEE Development stock with a LONG rating and a March 2028 target of ₹630, signalling 31 per cent upside from last close.",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "Brokerages turn positive on APL Apollo after Tata Steel recasts deal",
-      "link": "https://www.business-standard.com/markets/news/tata-steel-apl-apollo-reworked-deal-brokerages-minority-shareholders-126120200492_1.html",
-      "published": "2026-12-02T08:07:59+00:00",
-      "rss_summary": "Analysts see the revised structure as cleaner for APL Apollo and its minority shareholders, while Tata Steel still faces questions over acquisition cost and near-term leverage",
       "hinglish_title": "",
       "explanation": ""
     }
