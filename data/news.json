@@ -1,43 +1,283 @@
 {
-  "updated": "2026-12-02T04:42:20.661385+00:00",
+  "updated": "2026-12-02T06:53:43.695611+00:00",
   "items": [
     {
       "category": "Markets",
       "source": "Google News India Markets",
-      "title": "Stock market crash today: BSE Sensex tanks 900 points, Nifty50 below 25,700; top reasons for fall - The Times of India",
+      "title": "Sensex Crashes 1,166 Points, Nifty 50 Falls 323 Points as Oil Prices Surge - Dalal Street Investment Journal",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWUM4M3JBa0E3R3I4U0dENDRzOWhqS3RMcmFvUFRSRnUtU3RZVlZBZ01MSUUzMkRHT2ZJcmhjemozMF80aXZrSGZabXZlVjNGN2ZYdWpsbXR5c3JCRTlrTmV4ZjhOcjBiamF2X2lqeVpMSzdPblZNSzdTQWVGYWtSTTlMRUlON1VucDBhR1ZnYm9Gcl9Idk54bDZRb2hPS1JfanY5c3E3MHZ3Yzd6UUFlT29MdFF4dXBTQk5iaWNR?oc=5",
+      "published": "2026-12-02T06:50:45+00:00",
+      "rss_summary": "Sensex Crashes 1,166 Points, Nifty 50 Falls 323 Points as Oil Prices Surge &nbsp;&nbsp; Dalal Street Investment Journal",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Vodafone Idea: Nomura upgrades stock to 'buy' on these 3 key triggers",
+      "link": "https://www.business-standard.com/markets/news/vodafone-idea-nomura-upgrades-stock-to-buy-on-these-3-key-triggers-126120200368_1.html",
+      "published": "2026-12-02T06:43:00+00:00",
+      "rss_summary": "Nomura's bullish view on Vodafone Idea is supported by three main levers: network capex, which may arrest subscriber loss; tariff hike; and debt raise.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Urban Company up 51% from Oct low, nears new high; what's behind the rally?",
+      "link": "https://www.business-standard.com/markets/news/urban-company-up-51-from-oct-low-nears-new-high-what-s-behind-the-rally-126120200366_1.html",
+      "published": "2026-12-02T06:41:25+00:00",
+      "rss_summary": "Share price of Urban Company hit a 52-week high of ₹190.70 on Wednesday, quoting higher than its QIP issue price of ₹156 per share.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Paytm shares slide 5% as promoter-linked entity likely sells 1.98% stake",
+      "link": "https://www.business-standard.com/markets/news/paytm-shares-slide-5-as-promoter-linked-entity-likely-sells-1-98-stake-126120200351_1.html",
+      "published": "2026-12-02T06:24:44+00:00",
+      "rss_summary": "Paytm had informed that Resilient Asset Management BV was scheduled to undertake a block trade to sell up to 1.98% shareholding in One 97 Communications under its existing OCD agreement with Antfin.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Steamhouse India shares jump 9% on ₹409-crore GIDC order win",
+      "link": "https://www.business-standard.com/markets/news/steamhouse-india-shares-jump-9-on-409-crore-gidc-order-win-126120200324_1.html",
+      "published": "2026-12-02T06:06:07+00:00",
+      "rss_summary": "The contract involves the construction and commissioning of a common steam plant, including a 210-tonne-per-hour steam distribution network and 28 MW turbine power generation facility",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Gold price rises on MCX despite global weakness; silver trades lower",
+      "link": "https://www.business-standard.com/markets/commodities/gold-price-rises-on-mcx-despite-global-weakness-silver-trades-lower-126120200321_1.html",
+      "published": "2026-12-02T06:00:35+00:00",
+      "rss_summary": "In the domestic market, gold futures on the Multi Commodity Exchange (MCX) were trading near ₹1,25,050 per 10 gram, while silver futures were trading near ₹1,53,050 per kg",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "MTAR Technologies share price surges 33% in one week; here's why",
+      "link": "https://www.business-standard.com/markets/news/mtar-technologies-share-price-surges-33-in-1-week-here-s-why-126120200281_1.html",
+      "published": "2026-12-02T05:46:13+00:00",
+      "rss_summary": "In the past two trading days, MTAR's stock price surged 28% amid reports of SpaceX-Bloom Energy deal.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Sensex plunges over 1,200 points, Nifty slips below 25,600; what's behind today's sell-off? - Fortune India",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTzF3Nk5sY2xRaGt0MkpZQ2JtSldIVnBtQzNUaW02eXBidVRLQjBKeEN2OVdYajdjMWo3bXRsUFlKTWhsbHlwUDBUbzZOcDdSN2RHRGNjYWRNNXR4Si14eXZCRVJWdjNudVprYTF3Y19OdFF5U0V4djZpMWVqMWhCd3kxVV9xYzc3YzVhQXpEdGhRWUkzX1RuMm05azE0c3BsbVRuWkNkUXk4Y0JMc0VYemlyLVVweFphWG1WcE15VWgyRTNFLWVR0gHUAUFVX3lxTE40VUxzUW5vdmpKNm1zQkF3Q18wOWhUaVBOaW1FOEUyMy1mMTF3UGRoZ2FWZkZORVZXcVNYNjg0OThjYnloSDFpT2phbHV2RFNMLXVrNmt2OEg5TDBtY0ZWd2VuVXhuaGNrSWhtNXRPX3JkYmpoQklJUnp2ZjJrSlZZeUNtV3pZaUlpU0pRdkZITFdESy1zY0JTTzI1SGJMMGVkM1U1bnNQb18zVVcweGpaa3hMY09LbE0tUks3RHBfX2cyQnlEQ2U1dURoR3FVMmM2UU9p?oc=5",
+      "published": "2026-12-02T05:39:44+00:00",
+      "rss_summary": "Sensex plunges over 1,200 points, Nifty slips below 25,600; what's behind today's sell-off? &nbsp;&nbsp; Fortune India",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Emcure Pharma shares tank 5% as promoters plan stake sales via open market",
+      "link": "https://www.business-standard.com/markets/news/emcure-pharma-shares-tank-5-as-promoters-plan-stake-sales-via-open-market-126120200288_1.html",
+      "published": "2026-12-02T05:34:47+00:00",
+      "rss_summary": "Emcure Pharma promoters plan to sell up to 2.87 per cent of the total issued and paid-up equity share capital, aggregating to 54,36,510 shares.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Stock Market Bloodbath: Sensex Crashes 1,000 Pts, Nifty Slips Below 25,650; Check 5 Key Reasons? - APAC Media",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2dmaW5mT0hLUS00NkY4emh6NHdvTnlxWFNyZ3hHYS10RlpGaHZsLXVGMWM1R3U0YktRbEdRRDM3SUoxcWd6dFhXTzVNbTZHZXFON3RmVURoRE9kbDVvNUJTZlBLR2RVQkgzNTFDVEVFaFZBT25KLWt6bExqRHh6UXJSaUhmTC0wbVlEUWRraTRIeTZBSmhKRTVkYUlLeEJv?oc=5",
+      "published": "2026-12-02T05:24:32+00:00",
+      "rss_summary": "Stock Market Bloodbath: Sensex Crashes 1,000 Pts, Nifty Slips Below 25,650; Check 5 Key Reasons? &nbsp;&nbsp; APAC Media",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Dec stock picks: Axis Securities overweight on banking, consumption themes",
+      "link": "https://www.business-standard.com/markets/news/dec-stock-picks-axis-securities-overweight-on-banking-consumption-themes-126120200266_1.html",
+      "published": "2026-12-02T05:16:29+00:00",
+      "rss_summary": "The brokerage believes that key monitorables for H2FY27 will be the conversion of strong order books and business enquiries into actual revenue growth, operating profitability, and free cash flow.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Dec stock picks: Axis Securities overweight on banking, consumption themes - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdFloMkVVR3FfYzR6R1N5SVpFcXFqaF81S2FnYkhSbW5uV0hIdzdhMzdJNk0wRWltVmdPdDJPbnh2UE1rVWZyMWgwOVgzdHQ4WnhjSWx2WUMxQnNadUZTbXU4QUpkbjktRWx2NHRSRnVrQ1NGaDlkMDFKRHprX0pNZlJMSW9ndUVWVmh5Xy1Lc0o3bDFqc0JDYUhiM1M0c0swdlBjdXREN0xZaDRGODhDVThNTVlOV2thVTN0d2VSaWJBVHZsUGdpR1hUYkowUGo0aXJyaWRR0gHbAUFVX3lxTE1oNUZmT1lCYWkyYU1iSWxhYzdsbnZGV251ZWktNHNOZHBQd2szRDRJZVJ6UnpyV0NhREJaa1JjVnJ2OVo1TUJiUWpmR2szLTROd0ZFa2xMU3BZcU96cVlPZHRHRm9wN2hBb1pzUXJ5c2pHR0NJUnRES01NSEhMNVA5Zzl1a29Jb2NmNmpLSUQxTVJRcVFDUXowM3g1c0JSMXRfZjVoS00xU3hTNnJUV2wxWHRQbS1HZExCWWRha2pOaXVUZlAtbmRRbE1WRWZYbkRMcGd2RFh0T1g1MA?oc=5",
+      "published": "2026-12-02T05:16:24+00:00",
+      "rss_summary": "Dec stock picks: Axis Securities overweight on banking, consumption themes &nbsp;&nbsp; Business Standard",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Reits not directly tied to geopolitics: PPFAS' Thakkar",
+      "link": "https://www.business-standard.com/markets/news/reits-not-directly-tied-to-geopolitics-ppfas-thakkar-126120200246_1.html",
+      "published": "2026-12-02T05:01:22+00:00",
+      "rss_summary": "PPFAS's Rajeev Thakkar says some Reits are cheap, while Blackstone's Asheesh Mohta says data centres and some warehouses could move into Reits",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Leela Palaces hits new high in weak market; surges 30% in two months",
+      "link": "https://www.business-standard.com/markets/news/leela-palaces-hits-new-high-in-weak-market-surges-30-in-two-months-126120200232_1.html",
+      "published": "2026-12-02T05:01:04+00:00",
+      "rss_summary": "Leela Palaces in focus: Analysts expect increased demand for travel and tourism to inflect over FY26-29 and the company to report strong growth over the next few years.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "FPI flows turn positive for FY27 after ₹1.83-trn net investment in 60 days",
+      "link": "https://www.business-standard.com/markets/news/fpi-flows-turns-positive-for-fy27-after-1-83-trn-net-investment-in-60-days-126120200240_1.html",
+      "published": "2026-12-02T04:57:42+00:00",
+      "rss_summary": "The aggressive and sustained buying of stocks by FPIs, which started in early November has been gaining momentum since then.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "FPI flows turn positive for FY27 after ₹1.83-trn net investment in 60 days - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQmtiWjduN0xveGZCbGNkQlZxWTQ1eXVodnk2OFVwU01YVDBmNVJ6ZkpUSC1iUlZOcE5reENvQm5neDlWMmNmaGdldVpqbTZJZ2N5bGhmMnFXdUVSbkFVbEZsSHpuQ3FSLUktWGhzTjZpcGM5RE9XTDVQTWRfajRQeE15bU9mVi1Od0VvNk50R1hFNFpvLXBCYW5vc09EZkxiOXAyYmRaLTMwZktvdDNZWEg4WUUwRkJlaWM3SUhaWmMweFdaWHZIa1dNeTR6VXVKRUtZcTN2YWvSAd4BQVVfeXFMUF9kX0FlR3VzRE92UTFKRFVTd0ZLSGZEYkd0UmUyb0RKT0JrYjd2WlItanB0RFNTcTQ4RlRiQnVRVFc4VzByRzJSZnNYeFRRdHQ0NkkwOGY3R1VJdFJmSnJSQXM1QjFZUWFmODlmWHBRUXVYLVpQemM2SUg0eW9CXzB6WHIyM25JcGtYaXBRenNTMUFhc25kVWtFaE9QS25ab3EweHNtQnZrdzludXF2cm52TDF2dDQ0UUI2VDdJUW94TlYxWHRQU0FNZHd5czBfZEpJRWpVSEZzekMxQi1R?oc=5",
+      "published": "2026-12-02T04:57:42+00:00",
+      "rss_summary": "FPI flows turn positive for FY27 after ₹1.83-trn net investment in 60 days &nbsp;&nbsp; Business Standard",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Sensex Falls 896 Points, Nifty Slips Below 25,700 - HDFC Sky",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMkV3QlE4WXZ6TDR1UktpVFNoQzJZZmVSUld1cmtIcG4zYWlFa0tYbWpUQk1TQmVWU0FONjdHdmhKWUtOeFFQVmw0N1FWcldZb0prVVlRSXNLbjk2bGp3Q2p0UlpFZDNIZHFNcG0ydmE1Q0J5N2U4SXlORGFyaEo2M09JNVRxenpySWpFeFZQS2lodE1FSzN4b2I2eXhmd1dneU1JSnJJenhCMV96RHR1dE0tZUpSbml2b1FDbXBuSU5Ic1hBYnI4eVFnbkkybnhYemRvNUFnQmg5ZUVvZEMxTFlMUDFZRG9zZlViRG5YRGFURGVS?oc=5",
+      "published": "2026-12-02T04:55:01+00:00",
+      "rss_summary": "Sensex Falls 896 Points, Nifty Slips Below 25,700 &nbsp;&nbsp; HDFC Sky",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Man Industries shares jump over 9% as firm wins orders worth ₹1,200 cr",
+      "link": "https://www.business-standard.com/markets/news/man-industries-shares-jump-over-9-as-firm-wins-1-200-crore-orders-126120200233_1.html",
+      "published": "2026-12-02T04:52:50+00:00",
+      "rss_summary": "Following the latest wins, the company's total unexecuted order book stands at approximately ₹4,500 crore, providing revenue visibility over the coming quarters.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Man Industries shares jump over 9% as firm wins orders worth ₹1,200 cr - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON1cyM2ZZQnpFMzdGOURSbTFDRzJ5a3pfblJha1VwZG9nSEtWTG9zUmxpVTNKN09oeGFuckQ1VHo3OVFPR0FqdGtBSTVuV2NqcV9nN3Y4MXlvc2s3MFhGMzFMRFpaOFVVQnFtU3ZFWUVkbXg3TzNjQnBxZnAyalFaSzNQdEUtZGtuU3FGLVN3ekJ6cVJwcURKNFkwNHRGUW0zcmo2QVp2WXFtSTA2dU9ubEQ2WEQ0Q2ExYm92VGllRjRrNWIwZXNvWUcyekzSAdIBQVVfeXFMTnFINlRQRjlkVzRNdzZuUXZQcTNNTktiNEQtbnBHZWNwa1NfZkpWN1pyWWgzWm9sZWs5Y0htSFFPRFprdXF1OWRaVHZ2WnB1WU5HaUFOaEdLLUJiWGVwcEpJUF9McnNyWjBUQnN3YlFqMllOMXYwZGpuWW9OUkNBelVDQlVFeGE3dFd3RmlPR3czR1ZMbDBWeVdYUzllT3h4bnRYOUVWaE1lZW9wWDlPV2hDWDBlR0gwaDZsaUNIcEl4REt3ZXNaRlRqd1hKVjNjUGNB?oc=5",
+      "published": "2026-12-02T04:52:50+00:00",
+      "rss_summary": "Man Industries shares jump over 9% as firm wins orders worth ₹1,200 cr &nbsp;&nbsp; Business Standard",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Sensex, Nifty Extend Losses As Oil Prices Surge; Asian Paints Leads Declines - BW Businessworld",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORFdkOWNUQnk1YlQxaWllYVpjU1Vfci1yR2NWVFVPd2FkcHo1bU1yTWl6b3k0M3dmMWNTZkVvb2toNk0tM3hMNDhYX3M4eEZzdzNMTXQ2c1dYTG02SVVUUDRfQVVWV2xXSnZaY2VHNkFuMWZJaFpRU2ZWLUlRRVRyekN0dExjRzdaZ0JQMXl0TFd3VmpDSDFpVmE5RHFWQUdUUGVRMGhCc08waVRudGdQbzFienNnbkhfU1E?oc=5",
+      "published": "2026-12-02T04:52:47+00:00",
+      "rss_summary": "Sensex, Nifty Extend Losses As Oil Prices Surge; Asian Paints Leads Declines &nbsp;&nbsp; BW Businessworld",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Sensex crashes 1,000 points: Why is the stock market falling today? - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOVl4WVBQZVZzcDVCZDdmQ3Q0N2dOSW43Ty1lZ0ZrTW1CYjJCQnZKNWRLYnltMEVDamVKOVF0N2VBWGhIdDdJa3FFZFh3Qlh6bWlzZUc5RTRvU2lwa1hzUFZaZkFqR0xpbDlTVG1SQ2dnNDI2b0FBdkJBQ2E3QnpkVDZxUjZ5Q0ozUlRXZ1ZEZVRiOXREaWY0b2wxemM1SjVXVkNPbUZJNzR4SDlwaHU2UnpLY2ZodEZOWHUzQ2ZZU0E1YUlYRGRqTjBBMmhVM2NSdlB1Ukc5ZVVpRFnSAeABQVVfeXFMT3c1Q0IyM3FmZ2dVd3Y1ckQ0ZmFkWGRfekY3blpBdUs3YkRCMHVHcWhQbXkwMndWWjhmZXJ6UU1rbWdJam9WTHlDak5SSDBUbkZyTzdfbUlISzNQU1hSdlpUSDNBWUlzSk12aVlEbWx4Tmd4VjZ6a1NiQnpaQnVoZXB0cjFWMU5Rc0pZa2R4WXYtazhzLUdrRk5TMzBPNWVLLVQtU01pbHdiTHcyT25QNTB0azJlV0VYRUVDb2pjcU1TSmoxci1SNGtKZWlCM1dPWEozaWF0NEx3c09uUGppTjU?oc=5",
+      "published": "2026-12-02T04:51:22+00:00",
+      "rss_summary": "Sensex crashes 1,000 points: Why is the stock market falling today? &nbsp;&nbsp; India Today",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Sensex Today Tanks 916 Points | Nifty Below 25,700 | Nifty IT Index Down 1.8% - Equitymaster",
+      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQLWtXdzcyWDB4UUtmaURHVUd0ZS1Dc3BpaUd0Q1dpRUh2bTZIMDAwcHpydnppWWFCTzlCVjJBS3VoX1JBRVdTbmlVTVRDNkNIbHFoRHFoYm9CV3JMWVo2emJVdFBzOUY3eE1fNGlFRmVNN0hJQWUwWXBvN3FWSlQwZW9vNjV3dVBsTmtNd0ZUTWNONXdQTkFXTkVwb2VrZFV0NUNvMzNKNVVkM1kzTDQxRVhlTmZqRExkRTFrZkdSeUZrU280RkJhLXNHNVZQbXlPcnVDZm5mb1pxNHQ1a2tvSzVENkNFVDk2bWN4UDVxM0gwOS1Zc0hFTFdIZVZmVVhJVVFGM1Y4QUY2VVo2X0RyZENtaldOTUhudjFCcjNNeWx6bFFFcV9EcnltUlFNOFNTc0E?oc=5",
+      "published": "2026-12-02T04:51:04+00:00",
+      "rss_summary": "Sensex Today Tanks 916 Points | Nifty Below 25,700 | Nifty IT Index Down 1.8% &nbsp;&nbsp; Equitymaster",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Stock markets tumble in early trade; Sensex dives 725 points - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZEEyOEhocENiSkNscWFJSlZYQ0t2ZlphRC1aY2M1bjN4Sk9UTi1xOU1tb25FVkdaSWxvalNaNUpCUzdOcERueFZya2FJS1VUS3BaUHh6Wl9GUlYwOWJabFJHWE1MMVlVd3Z0X3A4N3FKaTVfdzQyM2NBdkFqU3hBNVVoN1ZqclB6dzJTYV9oV2dzdHlmM1BDNGM0SWZBeVZUNHZFTDl5azhpbkXSAbIBQVVfeXFMT0h3NURKMzUxd0oxdHMzUVFhd3MzVGRZcVh3Zk9YRVpCNzRQZTRYbXJMVFIxRzRHTUZRTzBuSllOYmVpOUJSM2R5RnpGeS1sZm1mRHNQTE16NHktOTdnMkVkU3Azb0ZhM0NmVUV5Y3VWamJnMDJKZjdmN2pvdlo2RGFicVZpbUZRZEhLSExLLXdLSVE4NkpNcTJBODFXZjZVRUFuVWhVa1d6OFl2XzhNazlXQQ?oc=5",
+      "published": "2026-12-02T04:45:50+00:00",
+      "rss_summary": "Stock markets tumble in early trade; Sensex dives 725 points &nbsp;&nbsp; The Hindu",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Sensex plunges 1,200 points intraday, Nifty below 25,650: 5 reasons",
+      "link": "https://www.business-standard.com/markets/news/sensex-plunges-1-000-points-intraday-nifty-below-25-650-5-reasons-126120200221_1.html",
+      "published": "2026-12-02T04:41:43+00:00",
+      "rss_summary": "Deepesh Sarawagi of Choice Broking said that some profit-booking pressure is seen in the markets after a strong rally over the past weeks.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Sensex plunges 1,200 points intraday, Nifty below 25,650: 5 reasons - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQclpYTV9GMkItTGg2bEY4VDZvTHZlcnV1QWxxRTBXaXZkbDlsTENSUEdyNVBSWHNEZDJxRGwzV3Byak8tdzJNOENrdi1tMU54eVQ5VXRPbUN2N094MHF2WVFTQWdiVkI5b0hGRDZabWh0YnQxazRTTmx6VFlfQTZTSndlTEJVQ0lyVzY5WXVnVlAyZkdDclVmVEp3ZXUtODd5c04wT2U4NmFuQ0FQeWE1cW5hd0VRWjJxcU9HZTJnOFZtcXh1RnZYQ0ljek_SAdIBQVVfeXFMT1hWWWhZamFWN1owdEN0VUxkMEhKOXN2WVhraEZZMU55Q1BCM01vSWN3d2NzZnBvQkEzRXBxZkUwblNRa3lIRlItUlkzTDRPLUhhUUxmWlNEdzNEVVVpTk1PM0Nwc3RuZEs0MGpjVzNuLW91dkpWUVNRSnVJbHdUTzRwMUVNQWFCZHBXN1dXSlBEd2xpNDBtaVNoWk85eVdLX3hKV0pRSVZWNW9YV3MtWmtlUFBOdjNGNlpNQ1R5RG0wY2JFY2ItM2JjUzBpSExPNGFn?oc=5",
+      "published": "2026-12-02T04:41:20+00:00",
+      "rss_summary": "Sensex plunges 1,200 points intraday, Nifty below 25,650: 5 reasons &nbsp;&nbsp; Business Standard",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Investors Lose Rs 4 Lakh Crore In An Hour. Why Are Stock Markets Crashing Today - شبكة تواصل الإخبارية",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtbkl6M0xIRFFvVnA4NXAyQzZfcWt5dHBsUmNadV83Y2djTnZ5THVGVmc0UFFnMk5GLXhiMzlLd3hKdWJJRGNuTGlyV0NSc24ycVk4?oc=5",
+      "published": "2026-12-02T04:41:16+00:00",
+      "rss_summary": "Investors Lose Rs 4 Lakh Crore In An Hour. Why Are Stock Markets Crashing Today &nbsp;&nbsp; شبكة تواصل الإخبارية",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Stock markets tumble in early trade; Sensex dives 725 points - The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSDFSSDU0ZlhhRjVvMGh0ZlNBNDVmc2tfM01BYk9vQ2IxMnNoZW9OSWJKS1dURThKUzJyZVhRUkpfck1kTUNIOS1fSVU3b1VGTWc3YlVkWmpqdXFYeVRnd0dNNEFYVFhSd1pPTzBBdFpUWDM1UnZrQ2RYNl9Eb1ExZGgteEkxUVUwaDFBWU8za0VwbUpTUldrOUtZZTlHWjNzLWxXWkN1VDM5cnhQUTlnZktBNNIBwAFBVV95cUxOX0Z1RXdfNEpSdGNFTEp5OWFDc0p0blJSM3JHSHRvZ0xDQVBSdXlXZ0h3YnBvM2F1N21tZEs5ZVEzNk5fSXFpZlg3OTVjLXpQcjhaakQ3MHlhaVZMeG5YbXFXVG9LNHFIUzI0a25QWmlfS0ZaSkFQZFJNbEZFZnpjV19kMTlnVEZWczFUNE1CMDhGTVR2U0dtRVBTRWIyRHNQUG9IV250cFZuT291TzBKYWxjcW9aMC1ac3J0VjJEdGg?oc=5",
+      "published": "2026-12-02T04:36:02+00:00",
+      "rss_summary": "Stock markets tumble in early trade; Sensex dives 725 points &nbsp;&nbsp; The New Indian Express",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Stock market crash today: BSE Sensex tanks 1,000 points, Nifty50 below 25,700; top reasons for fall - The Times of India",
       "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQcnJ5RlRJUWFZQWhZOVV6NEVEdmxZSmU5UDczNk9YZ25xVkNZYlgtS1RYUkVaMjZUb3R5NVFvX01VU0JjVUtma2NXMGp5ellXOTNUcVh4ZnpVQndicm5mMXhHYjhLNUFCUkdVUjlGVGN2ZWhPQVZ6RTE0MFBodG9wb1ZGQWhKMm50b0o4b0JjclJGdzRQRVdvVWV6TkJadWxjTlNhTmFYcUFmMnpkUk03QnBsZUV2YXpZeGFvc0hUejV4VXRqVXhVbTJ4cko0VnZLNjBUbHlUanIxaF9pTDY2X1FvWi03S3VGYzZlVWJMb243WkRyb1ZBMUs0am1jbW52YVBPMHNLNU9jUktUNEtVcnRHWWNjcUVxeWJtbk1QdVFSam42QlVTQdIBrgJBVV95cUxNQ1ZHYW1OeFhJV2pvTVNiYS1vU0hKSHcxd2ZzUlVOLWRvdEh0clFsdzduQ25MTEt1aVNoSWczTG5TcW5mcVRiRU1lUUVnc0hxSDVWbTBtVG91anMyVlozRXJUVy1RUDU3SThvOEZqemF1WlBUM2lvZk9KTVNnUlI0R2ZuR1gtNlZqcnVraXdHOUJZRUVqTkdmUjc1MTU1aDUwaTNlbDVRVGlycXVyZk5NTFkzVElYOUUxdERwTVRIWGhSMFV1bTBIdkMxYWgwVmtOeFBZVkZtdzFXUGNvbW4za29xRWg0Q1NfdVhLWWNEdVJxbWE4STNfOTU2cFp4LW9CNElCdnBmQ25IbXVFV0s0ejB1cUplY0l2WjZsczZCQi1FQVl5NThhdGgycmx2UQ?oc=5",
       "published": "2026-12-02T04:36:00+00:00",
-      "rss_summary": "Stock market crash today: BSE Sensex tanks 900 points, Nifty50 below 25,700; top reasons for fall &nbsp;&nbsp; The Times of India",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Sensex Today | Stock Market LIVE Updates: Nifty below 25,700, Sensex down 900 pts; TCS, HUL, Titan, Asian Paints top losers - Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQeng1aEJPUGxNeTBvTW02eS1lVUswUzR0RHU1bDdpVlVfQWcxQUtpUVRSUVdfZUxmbGR5UWVwbHVOblJzNXg1VG1TTV9hczZRZjlwdVdkaGdTSHNFWVZ3UzNQLWxma1d5OEhTWHdOWEtGWnd3ZlVaRUxzTjI0Ni1NaWZGY2pSV1NjeHphbWE2M0RlWHk1dFpMVGRnbFpCWnczTmlKYXZ1QjMxdGFMRk1zY1pneXpzU2xfTTkyX21BT0pGcFdMRXNuNjkwVWVFdlZfd0x3eFlOR091MzMtWmd6ME5wdUEwVVJsUmo2MGNrVzM1blVnODhnTEUzbGZNTktWYktaWXdNTU9fSWVKTXR2S25McHJrVDlGR1UybFc3YVVPVzjSAagCQVVfeXFMTVhKd1pXN2tZbUhRVThfdnphOXZxQ3hEUm1VSkZuMThvMDFNWVpJUjZRU2RNeVk1WEJsYnlqckljbUpWN01uX2dJdzJEWkxxeTdCazVOQVJ2V2d2Ync3a3RYSlQ2WE96YWZGUEZoeU1ZUUhZSTA0T2JRMWd2MWVZNm8zMDcxUTAyOF80bDE2TkFmR2Vza3R0RzBLU3VnMnBJYUZwblpkb1lZVmc1MWkzR3FkWnBvS3c0bHpwcWZnbHFuQWpJN3g1SkFkQ05FazRTckJBSS1SSlRVSTg1Q2xTeWVTLTB5MFNaOUZTNzdQT1ZydkRiWTdqVkRnUy1scTJBaTJXblpFaHJyYkt0aURTSm1pRU1JUEg2c0xsMzlNQmlSOHNGTERUbWU?oc=5",
-      "published": "2026-12-02T04:34:42+00:00",
-      "rss_summary": "Sensex Today | Stock Market LIVE Updates: Nifty below 25,700, Sensex down 900 pts; TCS, HUL, Titan, Asian Paints top losers &nbsp;&nbsp; Moneycontrol.com",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Investors Lose Rs 4 Lakh Crore In An Hour. Why Are Stock Markets Crashing Today - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU19fV1k4SmJwOWdXS2NxV19acXdTSG9BUVNYVl83aWt0QUdmd1pUUkJhdGVFb1ZZTnctcTBVamJhcVA4TmNyM215SS1HRFBwaE1KTlJsU05iX0hLR1RoUWlLTFJNZXhKQnMxMTFpZGpmeG9oOUpzdDdJcUtaTGJib3BCOFBnQ2dCQXdQVG5pdEFWUUNJa1VPaFBXRERmd0Rkdi01VlVROEZNNFg2RVZCX0VRRUlnMFhlNV9UUtIBxAFBVV95cUxObnJKeHczUmhjblBQN05jdHdQQ3ZtUDl6dGN5aTlSeFhnMnJZWms1WmRiQVRMRnpPREdpUEIzMVFDUWE0V3Q1MEE0bURiZEZTdEh4OUczWlZXczY2dVNRaVlNWFo0XzJYQkZ2SlRWYmJuWHhSTWlaY2Q5Zi1JN1dpVzRRUzZjdC1HRnZxYkVhWDRYTXpZMWNDbEpTalZWWTQwamlkYkdCc2RDNDZSN1BPQ1hDQmtfTmZpZFRlYkZiNVU3Uzh0?oc=5",
-      "published": "2026-12-02T04:33:09+00:00",
-      "rss_summary": "Investors Lose Rs 4 Lakh Crore In An Hour. Why Are Stock Markets Crashing Today &nbsp;&nbsp; NDTV",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Stock Markets Tumble: Sensex Dives 725 Pts Amid Global Risks - Rediff Money",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWVl4ajFtZ2xZekg1aHZVcXU3Y0w2ZFRwRHdpT21JNnEwTWdYRC1aTEIyNl9XTzZIdUYtWjFfVDhrdzM4UVNSLUxBNFI2TkdQOXRwS1NzYndOSE44M0g5MDhQVTZDUy1PZWMwWVZmNjdyZUU2YmVGTnJ6MVY1SUpsXzh6dERrb3g1bHQwSjRDV3RUTmxRaW9CcGlRWlBUUVpwN01ZT3BGNzFmM0FxYTcwadIBtgFBVV95cUxQVDdnNU9wZGhNVEFWbHBnQ3hBdWR4LVF6TjFYTXFkMThKRzlUNEtIb055ZjNJTXZ2azlRd29teXRWZWNRQ2tOYWpXRWoySnVTSVYzZ3Y1ZURqbHdOcGFaaU9UbG1xY2t0UEdYMjB1THpQWmFzNVBITmJpTE9PNnlKVmhIS0pIY3FHQXdmUW11UERSLW9jTnl1Y1FYcm5ScEdYTWVkRnVlNC1OdGVMdHJEM2ZNNEtVZw?oc=5",
-      "published": "2026-12-02T04:33:03+00:00",
-      "rss_summary": "Stock Markets Tumble: Sensex Dives 725 Pts Amid Global Risks &nbsp;&nbsp; Rediff Money",
+      "rss_summary": "Stock market crash today: BSE Sensex tanks 1,000 points, Nifty50 below 25,700; top reasons for fall &nbsp;&nbsp; The Times of India Stock Market Today Live, December 2: Sensex plunges over 1,200 points, Nifty slips to 25,550 as selling pressure intensifies &nbsp;&nbsp; BusinessLine Investors Lose Rs 4 Lakh Crore In An Hour. Why Are Stock Markets Crashing Today &nbsp;&nbsp; NDTV Sensex Today | Stock Market Live: Sensex declines 1200 pts, Nifty around 25550; L&T wins major order &nbsp;&nbsp; Moneycontrol.com Bear grip of D-St! Sensex drops 538 pts, Nifty ends below 25,900 again. 5 major factors behind today's sel &nbsp;&nbsp; The Economic Times Why Markets Are Falling Today? Sensex Tanks Over 900 Points, Nifty Below 25,650; Four Reasons &nbsp;&nbsp; NDTV Profit LIVE: Sensex falls over 1,000 points, Nifty near 25,600; TCS, IndiGo see big cut &nbsp;&nbsp; The Financial Express Stock Market Highlights, December 1: Sensex drops 537 pts, Nifty closes at 25,893 as profit-booking and F&O volatility weigh on markets &nbsp;&nbsp; BusinessLine Closing Bell: Sensex slips 538 pts, Nifty below 25,900; auto, realty, banks drag &nbsp;&nbsp; Moneycontrol.com",
       "hinglish_title": "",
       "explanation": ""
     },
@@ -56,7 +296,7 @@
       "source": "Business Standard Markets",
       "title": "APL Apollo zooms 5% as Tata Steel revises deal; what's driving the stock?",
       "link": "https://www.business-standard.com/markets/news/apl-apollo-share-price-zooms-5-as-tata-steel-revises-deal-what-s-driving-the-stock-126120200197_1.html",
-      "published": "2026-12-02T04:21:15+00:00",
+      "published": "2026-12-02T04:21:32+00:00",
       "rss_summary": "Analysts said the revised deal structure eases the overhang on APL Apollo, but the stock continues to face transition risk.",
       "hinglish_title": "",
       "explanation": ""
@@ -66,7 +306,7 @@
       "source": "Google News India Markets",
       "title": "APL Apollo zooms 5% as Tata Steel revises deal; what's driving the stock? - Business Standard",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbVBrOHZpVWtNZVBrdElaZG1uU1ljZGtXZE4yaW1fV0hLZF9qcnlrQnpuWTQ5RlJnSWtiMHh0dm42Ti13VDVEY1gzNG1yM2hqQUc0V0g5N0VVQXF5MFNLcFpHMDFzWkRPT0w5UnN6ck9BY2JWQXJCaFVIeEZ0ZG9jOVF6VUVFdDhkcV9UV2JfY01hTnh3Mi1NOEszOFBVM2VnMS1QVm0tZldiMnBEc3hpdVZVRWpPVkVCd18wUWNaZ1hsbURuZURpSWN0Rmt2cTNKTVZlX3c5aHFQeDUzM3V3dnk0WdIB6AFBVV95cUxPZ0xXRUl5aWp0NXZPeDF3Q1huQkgycnBubFlPcC1qSGt4TWFOVGs5RFpBSUFQd0tvUWMzUHhYeGM1Y2ZCSXJvaHlxeTVUVEF3WTFQZG5aMVFjRVFkRy1ZRG5pUnpWcEVDbElaNEx4TnNjZmVYYWEyWDJCbjF0MTMtUWVCN05jYzNLZW5JNEpkSnQwTFdZVVNWQUZVREk1eFV2dlhuRDNBN2tra3FKMmEyUU1VNVZ0TTdEbzNHaGpKRFctenU5aHBtQ2NWd2RNUWRQelhNRW1CQkJ2M3NkVmdyeXhzR3NWN2dQ?oc=5",
-      "published": "2026-12-02T04:21:10+00:00",
+      "published": "2026-12-02T04:21:32+00:00",
       "rss_summary": "APL Apollo zooms 5% as Tata Steel revises deal; what's driving the stock? &nbsp;&nbsp; Business Standard",
       "hinglish_title": "",
       "explanation": ""
@@ -74,10 +314,10 @@
     {
       "category": "Markets",
       "source": "Google News India Markets",
-      "title": "Opening Bell: Sensex Falls 740 Points, Nifty 50 Slips Below 25,700 as Oil Prices Surge; 4 IPOs in Focus - Dalal Street Investment Journal",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWEpxRUtmb05TUHAtZGxDeTNodXNTTElQR3ZILXJBQ3FuNUNaaFZzd2JrV0ZieWwzWEswYWJyaWp2QzlXTjdQYzc5TnBCNHlnb25GMDdQQmtRNHVhaHgwdHZkbXFSSDZuR1FZb0FHZnlDQXhQYkQxUzYtdEdyblczcHdHYzRwN1Y3eTJGdEZHUnYxbWpVdlBIZmx5dG9xcG15X2l2V1dPNjQzZHhSZnlOMExURFpvbFJRa3l5QTRfTFpDYTZIdkdCZWRZQloyd0pnM3BvamhieFY3c0tsM056MkRB?oc=5",
-      "published": "2026-12-02T04:05:34+00:00",
-      "rss_summary": "Opening Bell: Sensex Falls 740 Points, Nifty 50 Slips Below 25,700 as Oil Prices Surge; 4 IPOs in Focus &nbsp;&nbsp; Dalal Street Investment Journal",
+      "title": "Stock Market Update 2 December 2026: Sensex, Nifty 50 Trade Lower After Market Opening - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcklFY1phbEIxaUFaRjBjOUU2UGZHSUVQb0lua3M5NEVxUVhtRDBNZzRRSUVPb3ZIbjZhdFlNYm1sME5DeXVoQzFoaVFfY29wMFBBYm0xV001eDJvc245S2JJN0poRG5aVTdBVlRsdXJXSXNPMnNmRWVNZ1pxLUJLcC1RbGZ2a19yeEFmUlN2TnJkazhDV0E?oc=5",
+      "published": "2026-12-02T04:11:21+00:00",
+      "rss_summary": "Stock Market Update 2 December 2026: Sensex, Nifty 50 Trade Lower After Market Opening &nbsp;&nbsp; Kotak Neo",
       "hinglish_title": "",
       "explanation": ""
     },
@@ -160,246 +400,6 @@
       "rss_summary": "Brent crude settled at $94.79 a barrel and US WTI at $86.41 after Iran's Revolutionary Guards reported that three oil tankers struck naval mines while attempting to leave the Strait of Hormuz",
       "hinglish_title": "",
       "explanation": ""
-    },
-    {
-      "category": "Companies",
-      "source": "Business Standard Companies",
-      "title": "Tata Capital takes cautious approach to gold loans amid bullion price slump",
-      "link": "https://www.business-standard.com/companies/news/tata-capital-takes-cautious-approach-to-gold-loans-amid-bullion-price-slump-126120200147_1.html",
-      "published": "2026-12-02T03:40:54+00:00",
-      "rss_summary": "The lender will open a few branches and assess the business before expanding its gold loan portfolio, as falling bullion prices and tighter repayment rules raise concerns over margins and delinquencie",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Economy",
-      "source": "Business Standard Finance",
-      "title": "Latest UHNI wealth play in India: Advisory, alternatives and global access",
-      "link": "https://www.business-standard.com/finance/personal-finance/latest-uhni-wealth-play-in-india-advisory-alternatives-and-global-access-126120200118_1.html",
-      "published": "2026-12-02T03:32:40+00:00",
-      "rss_summary": "India's wealth managers race to become one-stop shops for the ultra-rich",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Companies",
-      "source": "Business Standard Companies",
-      "title": "Physicswallah to buy 30% stake in College Vidya, 51% in TeamLease Edtech",
-      "link": "https://www.business-standard.com/education/news/physicswallah-to-buy-30-stake-in-college-vidya-51-in-teamlease-edtech-126120200042_1.html",
-      "published": "2026-12-02T03:03:02+00:00",
-      "rss_summary": "Edtech firm Physicswallah will acquire a 30 per cent stake in College Vidya for over Rs 60 crore and TeamLease Edtech for Rs 74.14 crore in the first tranche of the deal, the company said in a late night regulatory filing on Tuesday. The company expects to complete the first tranche within three months, according to the regulatory filing. \"PhysicsWallah Limited (PW)...Board has approved the acquisition of a 30 per cent stake in College Vidya (Blackboard E-Learning Private Limited) and a 51 per cent stake in TeamLease EdTech Limited, with a pathway to increase its holding in both,\" the company said in a separate statement. PW said its board has approved acquisition of up to 70 per cent of the fully diluted equity share capital of Blackboard E-Learning (College Vidya) in five tranches, including an initial tranche of 6,03,177 equity shares representing 30 per cent of such capital, for a fixed aggregate consideration of Rs 60.01 crore. The board approved the execution of 8,04,236 equi",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "Stock Market LIVE: Sensex slumps 800 pts, Nifty around 25,650; Nifty IT, FMCG down over 1% each",
-      "link": "https://www.business-standard.com/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html",
-      "published": "2026-12-02T02:33:19+00:00",
-      "rss_summary": "Sensex Today | Stock Market LIVE Updates Wednesday: In the broader markets, the Nifty MidCap 100 fell 0.2 per cent, while the Nifty SmallCap rose 0.12 per cent",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "Stocks to watch: Tata Steel, APL Apollo, Paytm, Emcure Pharma, Eicher, CESC",
-      "link": "https://www.business-standard.com/markets/news/stocks-to-watch-december-2-tata-steel-apl-apollo-paytm-emcure-pharma-eicher-cesc-126120200098_1.html",
-      "published": "2026-12-02T02:32:23+00:00",
-      "rss_summary": "Stocks to watch today: Hero MotoCorp reported a 7.8 per cent decline in total sales during November, primarily due to lower motorcycle volume.",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Stocks to watch: Tata Steel, APL Apollo, Paytm, Emcure Pharma, Eicher, CESC - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRG9CTW9yMHNLN2pCWTk0V1lGLWFRYnZmRTE2eHF0a3dBaTZtRjhka1F6Rk1fa1YyYnFoTDNTME1lT0pBemZuVXktYjZfZzF3eldpb3FoT1JSX2g1YzlfNU9LcjBHRzB2RHdTTXNKdTJRaXc0REJZVksxeWN4SkM1SWtUS1hZdUtmeWZ5blBFS3lVYzByWUJReWV3Ry1nMEczSWJVVE1RNFdRWGl3OEFsZ3hoeUtZWTJLQ3hwckVham14bWxDTG44WUFlNVh6TlJscHNRTU1GTmpvOVR4c3pjWdIB5gFBVV95cUxOVFRoc2hZa1R4S1ZVZVYyb0NiMEE4WFZjRGZ4TWlDY1g0Mzl4MXJBTXRCQ3d4NDhQSTdPdmlGNkJ6TkRwd0hjekxQZVZHLS1nV2dEczk3LUljY19ZVDd4ZTFraXBYcnpaei1mNERxUnh0ZGJiOEhITGtsdGljQzRDVkM4OFZDa2p2TFlnLXdKbWxSdTFqblotckZMMFJfOXVKV1J6d2FuTDhMa2hxWkFDT0I2TG9MbXhSbWVQTGZHcHlycEduTDgtdlowN3BiNm5jLVU2ZFJNNnYxLWVaM3pZb29zVUhvZw?oc=5",
-      "published": "2026-12-02T02:32:23+00:00",
-      "rss_summary": "Stocks to watch: Tata Steel, APL Apollo, Paytm, Emcure Pharma, Eicher, CESC &nbsp;&nbsp; Business Standard",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "Nifty bias bullish above 25,600; Vinay Rajani picks BHEL, GE Vernova",
-      "link": "https://www.business-standard.com/markets/news/stocks-to-buy-today-nifty-bias-bullish-above-25-600-vinay-rajani-picks-bhel-ge-vernova-126120200090_1.html",
-      "published": "2026-12-02T02:18:42+00:00",
-      "rss_summary": "Stocks to buy today: Vinay Rajani has said that as long as Nifty holds 25,600 support, the short-term outlook remains bullish. He has recommended two stocks to buy -- BHEL and GE Vernova T&D",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Nifty bias bullish above 25,600; Vinay Rajani picks BHEL, GE Vernova - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVHI4dDBnUUIwUUJLbDBfT05uck1QeDhpOEIwc2lrXzk2V1d4WWJfLXRJZUFpZHhPT0xTUTBNMnFPaGhWazdjTzB0QXcwSEs2LXVmUG5VazFodGl6UHZxUTQ2Rjg1U3c2Ym9oa2NaQmFBRGs4RHRobUdUNTB2Q2JrODNKT0JzM1U3SEItbTJOV05tUEo1UTZQaE5IZ3BocEJVZldXaC1kbmRNMWM2a2NMaXllbDBMZXQ5ZUhxV05FUFZ3WGFYN2FIb2IwVl81djNpdkVBVXJ6c3o3VzVCYzlvb1d3RjZlNjRR?oc=5",
-      "published": "2026-12-02T02:18:42+00:00",
-      "rss_summary": "Nifty bias bullish above 25,600; Vinay Rajani picks BHEL, GE Vernova &nbsp;&nbsp; Business Standard",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Dec 01: Sensex Sheds 538 Pts, Nifty Slips Below 25,900 as Profit Booking, Crude Oil Concerns Weigh - The Indian Awaaz",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMTVVWmh3RnRXakl2UmZFMEVZT1dWTFZBVExRVnM3ZzlmQy1sSEhqUkN2S2ZCRGlLaTc3SDBYWnZXc3dMRURwM3FjSk15VnRneHBWMUM4aDNsOU9ZOEZDZ1FZWGp1eWQ5NFh5V0l3d2FNWEstU2ptbmgxN3NRZ1ZCM2FwcHhIdmlzMDZfS2EtNWNUTnVWOFNzekFSc3lWX214QkxuWXg2NEZZWVg3eUlsS2xuX3lRdlp0SV9GU1lmVQ?oc=5",
-      "published": "2026-12-01T21:34:58+00:00",
-      "rss_summary": "Dec 01: Sensex Sheds 538 Pts, Nifty Slips Below 25,900 as Profit Booking, Crude Oil Concerns Weigh &nbsp;&nbsp; The Indian Awaaz",
-      "hinglish_title": "Sensex 538 Points Gira, Nifty 25,900 ke Neeche Phisla",
-      "explanation": "Dec 01 ko Indian stock market mein profit booking aur crude oil ki chintaon ki wajah se girawat aayi. Sensex 538 points toot gaya, wahin Nifty 25,900 ke level se neeche band hua. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Companies",
-      "source": "Business Standard Companies",
-      "title": "Walmart's Nicholas joins Flipkart leaders to bid farewell to Krishnamurthy",
-      "link": "https://www.business-standard.com/companies/news/walmart-s-nicholas-joins-flipkart-leaders-to-bid-farewell-to-krishnamurthy-126120200029_1.html",
-      "published": "2026-12-01T19:09:39+00:00",
-      "rss_summary": "Walmart International chief Chris Nicholas' India visit also covers CEO succession planning and employee stock option liquidity amid delays in Flipkart's initial public offering",
-      "hinglish_title": "Walmart ke Chris Nicholas Ne Krishnamurthy ko Diya Farewell",
-      "explanation": "Walmart International chief Chris Nicholas ne Flipkart ke leaders ke saath milkar Krishnamurthy ko farewell diya. Unka India visit CEO succession planning aur employee stock option liquidity par bhi focused hai. Yeh development Flipkart ke initial public offering mein ho rahi deri ke beech aayi hai."
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "Tata group stocks rally as Tata Sons board gives nod to listing plan",
-      "link": "https://www.business-standard.com/markets/news/tata-group-stocks-rally-as-tata-sons-board-gives-nod-to-listing-plan-126120200023_1.html",
-      "published": "2026-12-01T18:57:07+00:00",
-      "rss_summary": "Some Tata group firms also hold a small stake in Tata Sons, according to the latter's annual returns for 2025-26",
-      "hinglish_title": "Tata Group Stocks Mein Teji, Tata Sons Listing Plan ko Board ki Manzoori",
-      "explanation": "Tata Sons ke board ne listing plan ko manzoori de di hai, jisse Tata group ke stocks mein rally dekhne ko mili. Tata Sons ke 2025-26 ke annual returns ke mutabiq, kuch Tata group firms ke paas Tata Sons mein chhota stake bhi hai. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Tata group stocks rally as Tata Sons board gives nod to listing plan - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQjdhSU9yZDdOdVBqZThSMUV0UEJiT3FxZ2lzVDVxZFpkZ2RIeGtDZ2pPQzIzemY2Nlp0UG1KQW1wRnBPMDh6M0pMMjRKeGRua1ZxR1dMeERhRkh2a3l0TlVzU3RQbXZ6RFRDMWlpUGR2bXpqRWJIcU51WElYZFBjSW53djhTcFRTWXFDSmxPQUxobERLcGh1b1ktZnVzRnh2cURKSkZzOVdpVm9iaTVNakI4RC1HTDJvM19NM3F0dWYyMU9mbC1TRE1abUJGUVQw0gHWAUFVX3lxTE95SndnSlVKRHpsanJIWVJSb2l2MGhIRElwaXR4dDZ5QlQ2cEFPMVVySDlSSEpEUER2VFFyUlVPQkl1YUVEQUhZYzFxVGFEb1FCVFhMUUJERENGNUZ6NVdNbUYtWndNWE0tMTg2Z2hKNG4xZzF3RjNHaWl6OG1DUVc4ell0LWZNSHdQM1AzSHdjWW9LdFRuc25TVzJxcDlNa05rcEQ0N1V0WV93MXphY2Jrbmlidm9BT2YtY2JBX3c1WXRaWXNiV1BhbTNGVXo0enFWaWJrQVE?oc=5",
-      "published": "2026-12-01T18:57:07+00:00",
-      "rss_summary": "Tata group stocks rally as Tata Sons board gives nod to listing plan &nbsp;&nbsp; Business Standard",
-      "hinglish_title": "Tata Sons Board ki Listing Manzoori ke Baad Tata Stocks Chhaye",
-      "explanation": "Tata Sons ke board ne listing plan ko apni manzoori de di hai. Is faisle ke baad Tata group ke alag-alag shares mein zabardast teji aayi. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Economy",
-      "source": "Business Standard Finance",
-      "title": "India's current account deficit at $19.2 bn in Sept quarter: RBI data",
-      "link": "https://www.business-standard.com/finance/news/india-s-current-account-deficit-at-19-2-bn-in-sept-quarter-rbi-data-126120100938_1.html",
-      "published": "2026-12-01T18:22:36+00:00",
-      "rss_summary": "India's current account deficit (CAD) stood at USD 19.2 billion or 2 per cent of GDP in September quarter 2026-27, according to Reserve Bank data released on Tuesday. In July-September 2025-26, the CAD was USD 18.8 billion (2.1 per cent of Gross Domestic Product). A current account deficit occurs when a country's imports exceed its exports. Merchandise trade deficit was at USD 88.6 billion in the second quarter of the fiscal, lower than USD 89 billion in the year-ago period. Net services receipts increased to USD 53.9 billion from USD 50.9 billion, as per RBI's preliminary data on India's Balance of Payments (BoP). However, net outgo on the primary income account, mainly reflecting payments of investment income, increased to USD 21.7 billion in the July-September period of the current fiscal from USD 17 billion a year earlier. During the first half of the fiscal, CAD stood at USD 25.4 billion (1.4 per cent of GDP) as compared to USD 22.6 billion (1.2 per cent of GDP) in ...",
-      "hinglish_title": "India ka Current Account Deficit Sept Quarter Mein $19.2 Billion Raha",
-      "explanation": "RBI data ke mutabiq September quarter 2026-27 mein Bharat ka current account deficit (CAD) USD 19.2 billion yaani GDP ka 2 per cent raha. July-September 2025-26 mein CAD USD 18.8 billion tha. Is quarter mein merchandise trade deficit thoda kam hokar USD 88.6 billion raha, jabki net services receipts badhkar USD 53.9 billion ho gayi."
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "MTAR Technologies zooms 20%; Travelstack Tech IPO priced at ₹166-175/share",
-      "link": "https://www.business-standard.com/markets/news/mtar-technologies-zooms-20-travelstack-tech-ipo-priced-at-166-175-share-126120101417_1.html",
-      "published": "2026-12-01T17:45:50+00:00",
-      "rss_summary": "Santosh Kumar Shukla on Tuesday took charge as executive director of the Sebi in Mumbai",
-      "hinglish_title": "MTAR Tech Mein 20% ki Teji; Travelstack Tech IPO Price Band Tay",
-      "explanation": "MTAR Technologies ke stock mein 20% ka bada uchhal aaya hai, aur Travelstack Tech IPO ka price band ₹166-175 per share fix kiya gaya hai. Iske alawa, Santosh Kumar Shukla ne Tuesday ko Mumbai mein Sebi ke executive director ke roop mein charge sambhala. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "MTAR Technologies zooms 20%; Travelstack Tech IPO priced at ₹166-175/share - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU2VEMzVtWkRPQWNKeTFHdG9MZldzRlVkQnBMdlRKNXFnWGpudkk1SjMzWFJ4VU9WWVVKbDRlaWNWTlJKM3hVMl85TGE5azhRS1JkelJ1YVpOUGY4ektEWE5QU1lOZThQS3lWNjlKSUpCYmtmNmllaVoyLS12eUJ6cFlQTVZRMk56OG16d2w1REJCdDhBQnZwRS1OUk5TaTFXVkUycGhsbFprV1Zrd0hvbWdfbDhoTWl0VEZKaEFHYVFHT1Bla1pFUzBUWnBJblIwTVFfMNIB2gFBVV95cUxOZEZkQl9tSlE0SjhKa3Q1VUhoY0JMckNaR0ZGMk5rQmZqMWt3b0hjc2E5UDh5bU1ub0xYaGhaelUwQldXcVdQNFhvT29wVnBUYTZ5a1hwR1o2b05xUGpUMTBrcjU2X0RPbWZqZXJhb1c1bTZWREJpVjNFZUlNTjZUYTY4QjFlZHpKQVBpVTdVNWtoMnJkc0RPenV4WnVNajh2eFVUM21aY09UWEp4TXhpeGRUNWszUXZ2MXF0RWVvQmFVYk1KdF9DeVNad1hhR09OdE1ULXZ0NWRGdw?oc=5",
-      "published": "2026-12-01T17:45:50+00:00",
-      "rss_summary": "MTAR Technologies zooms 20%; Travelstack Tech IPO priced at ₹166-175/share &nbsp;&nbsp; Business Standard",
-      "hinglish_title": "MTAR Tech Share 20% Chadha, Travelstack Tech IPO Price Hua Tay",
-      "explanation": "MTAR Technologies ke share mein 20 per cent ki teji aayi hai. Saath hi Travelstack Tech IPO ka price ₹166-175 per share tay kiya gaya hai. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Sensex, Nifty Slip As Broad-based Selling Weighs On Markets; Auto, Realty Lead Losses - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTWpKTC1qSU5IbXRrdEYzUkNmaGJRT0lvbVN2d1FmQlVyM2FxLWVwU1R1cXljMElTVGNveV9jS1NLUXhtVVlDVndkdzZ3bFhpSUdRUjF4dW5BMXdWSWF0Mm5rcWQ5VkRjUnl0SXBKMjBtb3JObl9DS0VvTWhRSElzVGtMN2U4RS1SQ3loS2ZXeDdZa0IzcEdHVUVZTmhEaWFhTlNyQzJDNFNRaEpORzdOVjNuNWdZSjVha29vb1dQejBYbGpmaWIwQXNEQ0ViVlpnbFJxX1Fn?oc=5",
-      "published": "2026-12-01T17:39:00+00:00",
-      "rss_summary": "Sensex, Nifty Slip As Broad-based Selling Weighs On Markets; Auto, Realty Lead Losses &nbsp;&nbsp; TradingView",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Equities find traction in cash mkt; Nov's avg daily turnover at 5-mth high - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVlExdUtTbkw3MTQ2UGxlclVnb3p0dExsNTA5UWZwdTBCWkI4czlDQzlLLXhTN1NvQldJZGlOQWZNeVNQQlQ1c0pmdzN3UVZCOUtWenAtVmRqak5CT0gxU1JsUy1hRFI0ZEFpb0QxWGI5aDM0aXpVLVR6MEZSdks1NzBfT3BkNWJqU2VTSHhGRzFnZ3hTNTV3bGJtX3NNekRwMkdOQnZ0Q3pjaFNJWENoUVVDU01EclV1T09aeDJrTVBRNW45eFA1bHJZTEtvQjhZLUctNmhxUdIB3AFBVV95cUxPUTU1QkdkNjJJdFA2cWM5R2RxRDFoNTFIUzF1cG13eWNZRDJHRzhjdHdaMWxSTGdQaXNJVkpaVy1HNTBMMU9aS3VseXA4RlVqV0dyQWpwTlVrYll0N3dscGhNQmJmX2x3NXBadzk4ZHEwMDV4Tzh3VTU4c3MxcFFfRGlxS2wtUnY4MmZDWmE4RzF5NkZFTG5tT2dfZjVkbFc2ZnMxMG4xdmVCc1IySGwyTkh4Wm9CNTFjN2RKMXFHZlVLTTJFRlJ6V0h2blFhc0ltVmhWY2lkVFZ4b2c3?oc=5",
-      "published": "2026-12-01T17:26:32+00:00",
-      "rss_summary": "Equities find traction in cash mkt; Nov's avg daily turnover at 5-mth high &nbsp;&nbsp; Business Standard",
-      "hinglish_title": "November Mein Cash Market Turnover 5-Month High Par Pahuncha",
-      "explanation": "Equities ke cash market mein acchi khareedari aur activity dekhne ko mili hai. November ka average daily turnover 5 mahine ke uchhtam level par raha. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "Equities find traction in cash mkt; Nov's avg daily turnover at 5-mth high",
-      "link": "https://www.business-standard.com/markets/news/equities-find-traction-in-cash-mkt-nov-s-avg-daily-turnover-at-5-mth-high-126120101384_1.html",
-      "published": "2026-12-01T17:26:24+00:00",
-      "rss_summary": "Derivatives activity was muted due to regulatory changes, uncertain market direction",
-      "hinglish_title": "Cash Market Mein Badhi Activity, Nov ka Turnover 5 Mahine ke High Par",
-      "explanation": "November mein cash market mein equities ka average daily turnover 5 mahine ke high level par pahunch gaya. Wahin doosri taraf, regulatory changes aur market ki uncertain direction ke chalte derivatives segment mein activity muted rahi. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Companies",
-      "source": "Business Standard Companies",
-      "title": "CSM Technologies ranks among India's top 75 large IT workplaces in 2026",
-      "link": "https://www.business-standard.com/companies/news/csm-technologies-ranks-among-india-s-top-75-large-it-workplaces-in-2026-126120101401_1.html",
-      "published": "2026-12-01T17:19:57+00:00",
-      "rss_summary": "The recognition follows an assessment of more than 730 organisations and feedback from over 2 million employees, with workplace experience forming the basis of the rankings",
-      "hinglish_title": "CSM Technologies Bani India ki Top 75 Large IT Workplaces ka Hissa",
-      "explanation": "CSM Technologies ko 2026 mein India ke top 75 large IT workplaces mein shamil kiya gaya hai. Yeh ranking 730 se zyada organisations ke assessment aur 2 million se zyada employees ke feedback par aadharit hai. Is process mein workplace experience ko main aadhar banaya gaya tha."
-    },
-    {
-      "category": "Economy",
-      "source": "Business Standard Finance",
-      "title": "Do financial services debt funds fit into your investment portfolio?",
-      "link": "https://www.business-standard.com/finance/personal-finance/do-financial-services-debt-funds-fit-into-your-investment-portfolio-126120101396_1.html",
-      "published": "2026-12-01T17:08:35+00:00",
-      "rss_summary": "Passive funds track a predefined index. \"They cost less than active funds and do not depend on a fund manager's calls,\" says Harsh Vira, founder and CEO, FinPro Wealth",
-      "hinglish_title": "Financial Services Debt Funds: Portfolio ke Liye Sahi Ya Galat?",
-      "explanation": "Financial services debt funds portfolio ke liye kaise hain, is par expert raay samne aayi hai. FinPro Wealth ke founder aur CEO Harsh Vira ke mutabiq, passive funds ek predefined index ko track karte hain. Unka kehna hai ki yeh active funds se saste hote hain aur fund manager ke decisions par depend nahi karte."
-    },
-    {
-      "category": "Companies",
-      "source": "Business Standard Companies",
-      "title": "Devyani International, Sapphire Foods file merger application with NCLT",
-      "link": "https://www.business-standard.com/companies/news/devyani-international-sapphire-foods-file-merger-application-with-nclt-126120101394_1.html",
-      "published": "2026-12-01T16:59:03+00:00",
-      "rss_summary": "The companies have filed a joint first motion application before the NCLT's Chandigarh Bench after securing CCI approval and clearance from the stock exchanges for the merger",
-      "hinglish_title": "Devyani International aur Sapphire Foods Ne NCLT Mein Di Merger Application",
-      "explanation": "Devyani International aur Sapphire Foods ne NCLT ki Chandigarh Bench mein joint first motion application file ki hai. Dono companies ne is merger ke liye pehle hi CCI ki manzoori aur stock exchanges se clearance le li thi. Ab yeh process agle legal stage par pahunch chuki hai."
-    },
-    {
-      "category": "Companies",
-      "source": "Business Standard Companies",
-      "title": "IndiaAI Mission leads $27 million seed round in Soket AI for frontier AI",
-      "link": "https://www.business-standard.com/companies/start-ups/indiaai-mission-leads-27-million-seed-round-in-soket-ai-for-frontier-ai-126120101386_1.html",
-      "published": "2026-12-01T16:53:44+00:00",
-      "rss_summary": "Bengaluru-based startup Soket AI releases the open weights of EKA-1, a 26-billion-parameter foundation model designed and trained in India to understand over 100 languages",
-      "hinglish_title": "IndiaAI Mission Ne Soket AI ke $27 Million Seed Round ko Kiya Lead",
-      "explanation": "IndiaAI Mission ne Bengaluru-based startup Soket AI ke $27 million seed round ko lead kiya hai. Is dauran Soket AI ne EKA-1 ke open weights release kiye hain, jo 26-billion-parameter ka foundation model hai. Is model ko India mein design aur train kiya gaya hai aur yeh 100 se zyada languages samajh sakta hai."
-    },
-    {
-      "category": "Companies",
-      "source": "Business Standard Companies",
-      "title": "Ixana's Wi-R chips enter mass production to power AI glasses, wearables",
-      "link": "https://www.business-standard.com/companies/start-ups/ixana-s-wi-r-chips-enter-mass-production-to-power-ai-glasses-wearables-126120101381_1.html",
-      "published": "2026-12-01T16:38:11+00:00",
-      "rss_summary": "The startup has raised $19 million across multiple financing rounds for chips that enable AI glasses and wearables to offload computation to smartphones, extending battery life",
-      "hinglish_title": "Ixana ke Wi-R Chips ka Mass Production Shuru, AI Wearables ko Milegi Takat",
-      "explanation": "Ixana ne AI glasses aur wearables ke liye apne Wi-R chips ka mass production shuru kar diya hai. Yeh chips wearables ka heavy computation smartphones par shift karne mein madad karte hain, jisse battery life badhti hai. Is technology ke liye startup ne multiple rounds mein ab tak $19 million raise kiye hain."
-    },
-    {
-      "category": "Companies",
-      "source": "Business Standard Companies",
-      "title": "Fairfax deal: IDBI Bank staff to go on nationwide strike on December 3",
-      "link": "https://www.business-standard.com/companies/news/idbi-bank-employees-officers-to-strike-on-december-3-over-privatisation-126120101372_1.html",
-      "published": "2026-12-01T16:21:02+00:00",
-      "rss_summary": "Over 300,000 members of bank employees' and officers' associations are expected to join the protest, which is likely to disrupt operations across several public sector banks",
-      "hinglish_title": "Fairfax Deal ke Khilaf 3 December ko IDBI Bank Staff ki Desh-Vyapi Strike",
-      "explanation": "Fairfax deal ke virodh mein IDBI Bank ke employees 3 December ko desh-vyapi strike par ja rahe hain. Bank employees aur officers associations ke 300,000 se zyada members is protest mein judne ki ummeed hai. Is strike ki wajah se kayi public sector banks ke operations disrupt ho sakte hain."
     }
   ]
 }
