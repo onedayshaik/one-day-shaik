@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:08:34.211504+00:00",
+  "updated": "2026-12-04T21:01:39.376161+00:00",
   "items": [
     {
       "category": "Markets",
@@ -28,6 +28,26 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3VBWGx2UldVeUttM3FHazZReENieDE4a2IyWV9ydzZUQUh5TUpueDBocnVJbk9qVnBDVFJsd1Y5RVJ5X0ZpX2lUNHp1NEpOMi1Da0p1UFJTQ3VPSXpESHB0UEp2SGlodWVUQUcxV09Zc2pldjd6blp4endzYW56Uml1R19nUGRrbmhpMXdMcFRwWGVhZ2RHMWd6NDg2bmtfZlZZMlBVaVlMYTJjekpCaVl3?oc=5",
       "published": "2026-12-04T15:19:46+00:00",
       "rss_summary": "Final Trade Dec 4: Sensex, Nifty snap 3-day losing streak as banking, IT stocks rebound; &nbsp;&nbsp; The Indian Awaaz",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Economy",
+      "source": "Google News India Economy",
+      "title": "India’s consumers optimistic about year ahead: RBI survey - The Hawk",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdUN5QUVnczlTOEx3SVlRamRUNkU2MnpzdXJyWkVURlN4cnozMzU4dDZPNGtRaE5NY2RadkFJMlRINkhwNF9XWkdQU2M0aXZoUzM0S1d3Q0cxU2RodFhRZ3ZpQXZRdVBmR3MwVjVTaFJSVHR5aXhoSzdzVERlelF2TEpxMG5lU21CYTh1dWtCa1p1d3MxSGE1VG1aUjVNaHQ5UFVWaHJvRQ?oc=5",
+      "published": "2026-12-04T14:47:05+00:00",
+      "rss_summary": "India’s consumers optimistic about year ahead: RBI survey &nbsp;&nbsp; The Hawk",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Economy",
+      "source": "Google News India Economy",
+      "title": "SEBI launches criminal proceedings against Avadhut Sathe Trading Academy, founder - The Hawk",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSG5ZVmxENGFWUVg5VGRaRk9XUlFhVmlzLUdMdFNnUHI4a1FOZHZDTV9tQWFfSERSWnUtTHVWWFN3M2VhNm93ay03YW9UdnpiZ0JGTWVsTkFJT0RfQ0J6YWlnZEdBOU9iYTRhb3RqeTN6ZEZVdmdyaTNEbkpnN3hoMXhGUm1yNXVsdEpWZ2Exb0VhczhRamtLZ3ZwcTZYZmRkUXU0TjFmZmNUUVhSWUMycXlDc1FPeDFhWnBlTGFwWnprY1ZoYTdMUUFvWFRfOHh6WWc?oc=5",
+      "published": "2026-12-04T14:17:05+00:00",
+      "rss_summary": "SEBI launches criminal proceedings against Avadhut Sathe Trading Academy, founder &nbsp;&nbsp; The Hawk",
       "hinglish_title": "",
       "explanation": ""
     },
@@ -124,10 +144,10 @@
     {
       "category": "Markets",
       "source": "Google News India Markets",
-      "title": "Stock Market Highlights: Markets snap 3-day losing streak after RBI rate hike; Sensex gains 430 pts, Nifty closes near 25,700 - CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOYTYtNEFhRTZocjNXeGN3OUN1Z3oyS1lYcWdsSlh1a3JTa1E4UkJTeXk1VTR0ZzlVZFhDRjhEUHBteEFyeHlBUGxBSkU1NW5sOU5tVUdCbEJ6bnJuTzlWSlVhREk0NjhnYjQ1RE5rRFNYU2xBTFdjRHFEU2hWQ3NFTlVxWDhDcVRWQ2dPdEljemVHd2NqMjZoeTJhSXVIQ2pKTC1FYzE0c0xzMVN5TWRWSEZzUjVpeGdhX0VEcVZIcmlkYTI5dXNwSGlxb3hGYlJlcm9HLXlrbHQ2Zlk0WjZ4OW5BbFJleEU4bDJvcTNrX2RWQ0ZMbll1NTRWU21fczBRUFAwc0xR?oc=5",
+      "title": "Stock Market Highlights: Markets snap 3-day losing streak after RBI rate hike; Sensex gains 430 pts, Nifty clo - CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOYTYtNEFhRTZocjNXeGN3OUN1Z3oyS1lYcWdsSlh1a3JTa1E4UkJTeXk1VTR0ZzlVZFhDRjhEUHBteEFyeHlBUGxBSkU1NW5sOU5tVUdCbEJ6bnJuTzlWSlVhREk0NjhnYjQ1RE5rRFNYU2xBTFdjRHFEU2hWQ3NFTlVxWDhDcVRWQ2dPdEljemVHd2NqMjZoeTJhSXVIQ2pKTC1FYzE0c0xzMVN5TWRWSEZzUjVpeGdhX0VEcVZIcmlkYTI5dXNwSGlxb3hGYlJlcm9HLXlrbHQ2Zlk0WjZ4OW5BbFJleEU4bDJvcTNrX2RWQ0ZMbll1NTRWU21fczBRUFAwc0xR0gGLAkFVX3lxTE1DNGxVYzFqanE4U1JvMF9pWm5VVXFiSW0zQm1NeHlLUkNueG9FYzlXS1paQ1JnZ2hZMlBZYjlvanJualdmSnBQVllZUVZKSFg5dzFrT085TF85Q0dkdm1PU3QwZFA5VGY3V1NxYzVwRTJieENJY3JrXzdXZmFuR3VDc09QUDJoNDVxZEhfWUhseDEycVl2dVdrZEhoVVAyZnlrZGV0UXZ4bW5XcXNEMjBKV0txSjJ3NXpIRWdNTmVJb1ZXQjhndTN3bEszc1ZaWTZGZGM5RXNtQWNtR1lFeFBmUktvVzlfMmViRk9TWXdDOF9ubVpxY0g3ZHg2cUp4Q1c5UjVoN1N2WDVZQQ?oc=5",
       "published": "2026-12-04T10:40:12+00:00",
-      "rss_summary": "Stock Market Highlights: Markets snap 3-day losing streak after RBI rate hike; Sensex gains 430 pts, Nifty closes near 25,700 &nbsp;&nbsp; CNBC TV18",
+      "rss_summary": "Stock Market Highlights: Markets snap 3-day losing streak after RBI rate hike; Sensex gains 430 pts, Nifty clo &nbsp;&nbsp; CNBC TV18",
       "hinglish_title": "",
       "explanation": ""
     },
@@ -378,26 +398,6 @@
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZDZxTmt4NGdMZTU1WGRKN0dBNHpSNU9CUDNtb2lOcEhwbDJXWTJITmV6NGZmdXRGajJsdHBjVnhCbFVGUWZfUjZUOE1mcGlFMjMtUTcwNFpDRlI2VnoxYXhsY2ZESGZTVmxYbHVnWGdNUXJfRVJ2VXFGNzNBTmkxbHVlYlRYU3FDaUp5Y21neTZJREE?oc=5",
       "published": "2026-12-04T04:26:21+00:00",
       "rss_summary": "Sensex, Nifty trade flat in early deals ahead of RBI MPC outcome &nbsp;&nbsp; DD News",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Stock Market Rises Ahead of RBI Monetary Policy Decision - Rediff MoneyWiz",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ3hyU0R4SnVabjIwdlRhWlRkSENIa1RrWjJqa0ZqajJCdFZUMEgxUUNjMVVhSUJ3eVVUS2s4SUx0ZkRNcW1DNThRLVZvaURWSXExT2dEeXdvMW5ONVp0UFEzVWdOWFRtdXhTYW9jV2pVc2JmUmRrZlhkbXdvWHZxSFdoV3FVQjhJZVpxUFNDT2FXQnNvTlBqcWFIODRkbmVXWDdieGlSUjNJMUFr0gGyAUFVX3lxTE1JVWdpQ3NMaHJVVk9vMXd1T1V1SnFDaXpTWDFfVDdVRWxqSzV6aC0ybXVUbTBIenp0S3g1T3dGcU9LT3diM28zRGktVkdOc3MwZ2RjY2xwcHNQbmRaZy1Ca2RVTmh0cERnZERNZVE0Z0J0VmM0TWdEczJqekpPQXBFOWZZblJmSlFyT3gxZ2E4Wi12UFBac0hXcThSV09iQWRoMXlCTVEtdHo1bVZ3ZGp5VFE?oc=5",
-      "published": "2026-12-04T04:25:49+00:00",
-      "rss_summary": "Stock Market Rises Ahead of RBI Monetary Policy Decision &nbsp;&nbsp; Rediff MoneyWiz",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Stock Market Update 4 December 2026: Sensex; Nifty 50 Trade in Mixed Directions in Early Trading - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0o5blRzYTRRRWp2LWRCXzRxdEhWVEVoVFNIX1NocUwtUkJiWFJRT2Rwc21BV2lQb2xUWXFYSDkwUmFyWmcxb3lZcFRjZVJRN3Y3aDZldm9QTUFhc3VSUTNnOHZUUDZCMmlsSzZ6TndRNWpTWE1MaThlVkRMVldnVWxMaTFkeDFnN2hmRXo5czVEdnBjMXc?oc=5",
-      "published": "2026-12-04T04:10:22+00:00",
-      "rss_summary": "Stock Market Update 4 December 2026: Sensex; Nifty 50 Trade in Mixed Directions in Early Trading &nbsp;&nbsp; Kotak Neo",
       "hinglish_title": "",
       "explanation": ""
     }
