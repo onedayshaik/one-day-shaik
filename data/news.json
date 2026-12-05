@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:01:55.436529+00:00",
+  "updated": "2026-12-05T08:25:27.536826+00:00",
   "items": [
     {
       "category": "Markets",
@@ -168,8 +168,8 @@
       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYW5LbzJqMnNFaGtPMGhLRjRDN04tblJURThSNFhhSGdTUk1zS0FMVV9HOW5POUhwUzRKbGNyMW5EQ0R3SWhua0UwV3l4OHRUUHl2YXpyUFptQWIzSEZJWjFMa1UwZFJiaDljT3ZCV2lnMDZWbjFHeFRYaWp2UGFHMU9MZHJBbzBUX2FmXzRzazVzQXlYRERqTFZ2bnd4Mi1YU0xfY1NkNUNrWlVkU2xGMkNHNU9jTWhBLWRoMHR4bk9CZ05UYjVSeWEzcnVTUWNTREM1U01GREdvczVFVWJJODMzR2RCcVZfcFFoTVJNQ3ZQbTRYSmdmaEpkRWp1dw?oc=5",
       "published": "2026-12-04T10:21:53+00:00",
       "rss_summary": "Market wrap, Dec 4: SENSEX rises 430 pts, NIFTY50 near 25,700 as bank stocks rally; HCLTech, Axis Bank lead gains &nbsp;&nbsp; Upstox",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "4 December ko Sensex 430 points chadha, NIFTY50 25,700 ke kareeb",
+      "explanation": "4 December ke market wrap ke mutabiq Sensex 430 points badhkar band hua. NIFTY50 bhi 25,700 ke level ke kareeb pahunch gaya hai. Banking stocks me rally dekhne ko mili, jisme Axis Bank aur HCLTech top gainers me shamil rahe. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Markets",
@@ -214,16 +214,6 @@
     {
       "category": "Markets",
       "source": "Google News India Markets",
-      "title": "Stock Market Highlights: Sensex End 430 Points Higher, Nifty At 25,699 After RBI MPC Hikes Repo Rate By 50 Bps To 6% - NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPSUR2YnNJQ016N2hUT21qRXhFRkJMdVNnUml4U2JXRlFJcHZDWFd1N0lsT3drTGlnVnJSQXdyOFlZa3BreXZfZHBaUUlQdjAtd2N4QTduUWxqMnV4bXdEUHZjNVA2eFJzaEdNTFI3Qi1ucWx4YWNQZzFqOThZWTFuQVJISFkwUERTMElWSlJZN2JhMVI1a1VjaDV5Mmp2ZlFYWEVTYUJYMUhQaE40NXRpSzctZEw1VHV1dVJHYUNlMXVZLTBYQ0thbzVRUmNaSk1SVGxzUWxnaVNuczFLUVFoSnZETVlSSWZuMEV6UmVXTTgxRGFNMDZvemlYU1VNdHhUelNaR3diX0JCY1pUeWN2QWJTUGVTalJwMUhyVjRKd9IBpwJBVV95cUxNSnduVkdlVm1qTUtxd2VJRUV3c3BrUk02dVRidDE2d3RjbDBNSmdzMzRiRFJRUXZuZ0FZejB0ZkgzaF9kVnM4akZBaHVIOUJvemJhRU9DWS00emx1NDdtWUo2M0VYZjIyUkdUUU9YTll4VnUycXJzZ3RfNW1fNFpPWEtwMklheGE2RmF5dE9nTC1kTUZrVkhTMlFmSFlhbWNxbVFNUjFPS2otaUx2cnV5T1YzSlk4OHZwU0pfQTJldWpsb1NNdVAwVm5KbGV2eXJUU1ZVZUZXR1JnODBGYlhWWkZFbC1QUWRDWUJ3dzR2VFd4UjRhUlpPWVMtNzZhZlVmSDVVTk9VYWRwcEZJOFNyU1NWTlJmV3V6d1ltVGNnQ3d1NWV1NTJB?oc=5",
-      "published": "2026-12-04T10:04:06+00:00",
-      "rss_summary": "Stock Market Highlights: Sensex End 430 Points Higher, Nifty At 25,699 After RBI MPC Hikes Repo Rate By 50 Bps To 6% &nbsp;&nbsp; NDTV Profit",
-      "hinglish_title": "RBI MPC Ne Repo Rate 50 Bps Badhakar 6% Kiya, Sensex 430 Points Chadha Aur Nifty 25,699 Par",
-      "explanation": "RBI MPC ne repo rate ko 50 bps badhakar 6% kar diya hai. Is bade faisle ke baad Sensex 430 points ki tezi ke sath band hua, jabki Nifty 25,699 par close hua. Investors ne policy ke ailan ke baad shares me jamkar kharidari ki. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
       "title": "Sensex ends 429 points higher, Nifty nears 25,700; banking stocks lead rally - India Today",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTmFkSjFYcURtZTlOekM0bzJQdFp6M0wzb1h4TmlTTnpOTGVicVotaW1Ca1VtRFMzVnFrano4QXlYUnRiemdPcFFzMDlKMC1kTWFzWnV4dEU3c1lUU3VpRVNrSWhib0ttR180RGZzQ2RVYUlKekd6VzNNQTNwY1ZKVklhck1rcXRhbHRSMllURkpFb2NrZWI1c3hlQ0pmTERsa1RQN05fZXBPSFczYlIxVmV0NGpSb3J1QlgyNW5RZnB4M0lyREYwLTJKazBvNVlaRHVTM2dfalhETzBTbDk2NVk1YVNSc2tHekgtanY3TEY2bzDSAfgBQVVfeXFMT0tQV21oeWltU3lPNUJLajBFWlVvREd2MWRwb0M0U3I0d3FiaW1mVnJkUFJiX3ZOZW1sYmhUQWlEVWZkQ1ZVLWVtMFFpTU5PdERzWUtvRjZoNW9wX2VCUFg2bnFnRnFuNFdFY2RMSXNVb254bm8tSjU4akJSZk0wNlZnWXkxMjhmbW1FOHpfMXdEeWxUc3ZybzJFeHBCaThFc0xCajRtX2N6cEVDemtQQUstc2d4SFZqcUJSaHhhLUpzV1c1S2xqaFFpN2pNakFOZG51RHNrcTk1ODVJUlctMHQxZVBzRnVEMVRNNHF5d19fck91cFZMQ1c?oc=5",
       "published": "2026-12-04T10:03:39+00:00",
@@ -238,8 +228,8 @@
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wQnRpckVSaVpCdWs3U1oxeVlhaGU5ZExSNE9nV0lMeHpvZFdtY2RYUWxHWVZKOUZ4Q1dOQlRvSE81RXFXcXpYbVREZnRGOF9VTURPRi01bkd6MVJaaW9jSEhDWGhjZDFSUkIyZzRZVEFVQQ?oc=5",
       "published": "2026-12-04T09:37:27+00:00",
       "rss_summary": "Why Is Nifty IT Rising Today When Kospi Just Crashed 5%? HCL Tech Leads the Surprise Rally &nbsp;&nbsp; NiftyTrader",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Kospi 5% girne ke bawajood Nifty IT me tezi, HCL Tech aage",
+      "explanation": "Kospi index me 5% ki badi girawat aane ke bawajood Nifty IT me badhat dekhi gayi hai. Is surprise rally me HCL Tech sabse aage chal raha hai. Global market ke dabav ke beech IT sector ka yeh move kafi charcha me hai. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Markets",
@@ -270,6 +260,16 @@
       "rss_summary": "NIFTY above 25,650, SENSEX climbs over 500 pts; rate-sensitive shares, Paras Defence, Inox India among buzzing stocks &nbsp;&nbsp; Upstox",
       "hinglish_title": "Nifty 25,650 Ke Paar Aur Sensex 500 Points Up; Paras Defence Aur Inox India Me Hulchul",
       "explanation": "Nifty 25,650 ke level ke upar nikal gaya jabki Sensex me 500 points se zyada ka jump dekha gaya. Rate-sensitive shares ke sath-sath Paras Defence aur Inox India ke stocks me kaafi action raha. Traders in specific shares par focus banaye huye the. Zyada details ke liye original report dekhein."
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Sensex Gains 488 Points, Nifty 50 Rises 0.22% After RBI Hikes Repo Rate by 50 Basis Points - Dalal Street Investment Journal",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVkRKaVVDSVdmb0NBV1JmWlB3VUtZZkMwWVh4S3R1WUE5bGVic0lpaDNmVVdqZW1NZUJSaXhFZ3Y0NkJXWnd5RThOLVJPN09zOGpncHA0Uk1RRGpWQlFpV25MSElrZ1JzRDhGMy1vNmlYRWFNWXd3VHZaZHFHeDhScEc2NUlJaGp1Y3R2Ty13MnNoM0pFaERzdVI2VllyQ0p1UGNJYk9FeGtPVGVpWko5LXNkcTBjRWtxR2VZTW9QUVdxMWlaZmp2ZWZyRXRiVmJjX3c?oc=5",
+      "published": "2026-12-04T06:41:14+00:00",
+      "rss_summary": "Sensex Gains 488 Points, Nifty 50 Rises 0.22% After RBI Hikes Repo Rate by 50 Basis Points &nbsp;&nbsp; Dalal Street Investment Journal",
+      "hinglish_title": "RBI Repo Rate 50 Bps Badhne Ke Baad Sensex 488 Points Chadha, Nifty 0.22% Majboot",
+      "explanation": "RBI ke dwara repo rate me 50 basis points badhane ke baad Sensex 488 points uchhal gaya. Nifty 50 me bhi 0.22% ki badhat darj ki gayi. Rate hike ke baad market me unexpected tezi dekhne ko mili. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Markets",
@@ -364,22 +364,22 @@
     {
       "category": "Markets",
       "source": "Google News India Markets",
-      "title": "Sensex, Nifty trade flat in early deals ahead of RBI MPC outcome - DD News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZDZxTmt4NGdMZTU1WGRKN0dBNHpSNU9CUDNtb2lOcEhwbDJXWTJITmV6NGZmdXRGajJsdHBjVnhCbFVGUWZfUjZUOE1mcGlFMjMtUTcwNFpDRlI2VnoxYXhsY2ZESGZTVmxYbHVnWGdNUXJfRVJ2VXFGNzNBTmkxbHVlYlRYU3FDaUp5Y21neTZJREE?oc=5",
-      "published": "2026-12-04T04:26:21+00:00",
-      "rss_summary": "Sensex, Nifty trade flat in early deals ahead of RBI MPC outcome &nbsp;&nbsp; DD News",
-      "hinglish_title": "RBI MPC outcome se pehle Sensex aur Nifty me flat trading",
-      "explanation": "DD News ke mutabiq, RBI MPC ke aane wale outcome se pehle early trading me Sensex aur Nifty lagbhag flat trade kar rahe the. Market me faisle se pehle koi bada utar-chadhaw nahi dekha gaya. Summary me iske aage ke figures shamil nahi hain. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
       "title": "Stock Market Rises Ahead of RBI Monetary Policy Decision - Rediff MoneyWiz",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ3hyU0R4SnVabjIwdlRhWlRkSENIa1RrWjJqa0ZqajJCdFZUMEgxUUNjMVVhSUJ3eVVUS2s4SUx0ZkRNcW1DNThRLVZvaURWSXExT2dEeXdvMW5ONVp0UFEzVWdOWFRtdXhTYW9jV2pVc2JmUmRrZlhkbXdvWHZxSFdoV3FVQjhJZVpxUFNDT2FXQnNvTlBqcWFIODRkbmVXWDdieGlSUjNJMUFr0gGyAUFVX3lxTE1JVWdpQ3NMaHJVVk9vMXd1T1V1SnFDaXpTWDFfVDdVRWxqSzV6aC0ybXVUbTBIenp0S3g1T3dGcU9LT3diM28zRGktVkdOc3MwZ2RjY2xwcHNQbmRaZy1Ca2RVTmh0cERnZERNZVE0Z0J0VmM0TWdEczJqekpPQXBFOWZZblJmSlFyT3gxZ2E4Wi12UFBac0hXcThSV09iQWRoMXlCTVEtdHo1bVZ3ZGp5VFE?oc=5",
       "published": "2026-12-04T04:25:49+00:00",
       "rss_summary": "Stock Market Rises Ahead of RBI Monetary Policy Decision &nbsp;&nbsp; Rediff MoneyWiz",
       "hinglish_title": "RBI Monetary Policy decision aane se pehle market me tezi",
       "explanation": "Rediff MoneyWiz ki report ke anusar, RBI Monetary Policy decision se pehle stock market me badhat dekhi gayi. Market is bade faisle se pehle green mark par move karta raha. Summary me points ya sector-wise performance ki aur detail nahi hai. Zyada details ke liye original report dekhein."
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Sensex, Nifty trade flat in early deals ahead of RBI MPC outcome - DD News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZDZxTmt4NGdMZTU1WGRKN0dBNHpSNU9CUDNtb2lOcEhwbDJXWTJITmV6NGZmdXRGajJsdHBjVnhCbFVGUWZfUjZUOE1mcGlFMjMtUTcwNFpDRlI2VnoxYXhsY2ZESGZTVmxYbHVnWGdNUXJfRVJ2VXFGNzNBTmkxbHVlYlRYU3FDaUp5Y21neTZJREE?oc=5",
+      "published": "2026-12-04T04:24:42+00:00",
+      "rss_summary": "Sensex, Nifty trade flat in early deals ahead of RBI MPC outcome &nbsp;&nbsp; DD News",
+      "hinglish_title": "RBI MPC outcome se pehle Sensex aur Nifty me flat trading",
+      "explanation": "DD News ke mutabiq, RBI MPC ke aane wale outcome se pehle early trading me Sensex aur Nifty lagbhag flat trade kar rahe the. Market me faisle se pehle koi bada utar-chadhaw nahi dekha gaya. Summary me iske aage ke figures shamil nahi hain. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Markets",
@@ -394,12 +394,12 @@
     {
       "category": "Markets",
       "source": "Google News India Markets",
-      "title": "Stock market outlook today, 4 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNN2VyX3Z6RW1oZVdVeDh6cE1SYkVwMC1qSFkyMGlHcDk3UldvX3VLMURvZm9DZkg1aTlCREw3LTl3azdpYzRWZWMzcllUOUlBc0ZMX1U0MEFlRTFFTE5EalpZTXJXcEdOcklmcDJGS1ZjbGxMQjRwVGZFV29pQnltR0tlNWFnYnByS2JXbVNvSkNyMzM2MUlycWJnY2JZVkMzbFhKSjhUVVFwTFJNRm9RYm1oNEk5YVgtUTZlUl9DQmVlQXdQXzhmd2hrdWRmQ3d1aHp6Vjh5d2xLWldzZzhKM1JCcWlXVU1MRXdHSC1tS0ZmMW5RZ2hTTDdESk5JcklEd04wWmF1NWVFQdIBjwJBVV95cUxNanAxZ0RMbXRSRG92STZNQW16UFBONWhzczNEWVh0N3Z5STY5dE5WVTI5eDVyT3Jkc2d3ZncwcUppY0ktcFAzS2o4dzlZSjMxbHBWRXhfbFAzOEVrb1BHeV9jNHdheUNndkJjNEVxTHBHd2oxN0g4ZnQxbnNaXzVwOFJSbUtRaG41MUNRVWR5ZDVSRFRGbENsVUpqa0pWS0pINWEzX29Lakk2aktrOEFrYThPLWJmQjR4OEVSYzBoMEo4REU1R1M5QWhTRGpOREN4dVo3QWppOFhSbDdnbmt3SXZXUDhlMWhTcjNTcGpDSTNIdHRLbnFuT0c1Y2pPeEdiYXVvX3dRNGxsLTJkcHJn?oc=5",
-      "published": "2026-12-04T02:07:42+00:00",
-      "rss_summary": "Stock market outlook today, 4 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues &nbsp;&nbsp; Livemint",
-      "hinglish_title": "",
-      "explanation": ""
+      "title": "Stock Markets Fall 3rd Day: Sensex Down 263 Pts Ahead of RBI - Rediff MoneyWiz",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd0tSLTZ2c20xVnhkR1J5T19uRUlUYXpoUG5LWG51djJzT0dhNHJzOE4zeWRXS0xNTDJHU01LaURYeDFFVzBBUzBrZW41bTZvVTE5OXBpNjBLM2JUWHp5UmZ1OE10NjJ6bTlOdkZTNUZfMGNPQmFVdzdadUo0NS1WZFpUR3I4dW1jc1NPYmFJa19lQmJkQVg0eXNtekZBejhwOGJxUXhFeXBwZ25BT184aNIBtgFBVV95cUxQSFVaUFFaelNLMVpBdng3SVlSQXdIRWtYbHQtWTdOWVltWVpxbzlMYkxxRUVfRUFzdVhGaThsdXlOUGhjME1Bc05MT0lsZklpb2VFdHlnODhsU1plWnNIdUpOYnZ0Ti1VcVJRTlZPOVdzYnVMWjhrSUNFOGw4SHQ3ZzlwRi1tSUduXzJDVTQ2cWpBTDdwQUNCSnVGUjFaV1pBdkQwOGpEY2EtOW5PbWtmVDFuWE1JZw?oc=5",
+      "published": "2026-12-03T12:39:52+00:00",
+      "rss_summary": "Stock Markets Fall 3rd Day: Sensex Down 263 Pts Ahead of RBI &nbsp;&nbsp; Rediff MoneyWiz",
+      "hinglish_title": "Stock market lagatar teesre din gira, Sensex 263 points down",
+      "explanation": "Stock market me lagatar teesre din girawat darj ki gayi hai. RBI ke aane wale event se pehle Sensex 263 points fisal gaya. Market me filhal thoda cautious mahol dekhne ko mil raha hai. Zyada details ke liye original report dekhein."
     }
   ]
 }
