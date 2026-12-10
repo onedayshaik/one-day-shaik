@@ -1,12 +1,82 @@
 {
-  "updated": "2026-12-10T11:42:31.905282+00:00",
+  "updated": "2026-12-10T13:16:50.814434+00:00",
   "items": [
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "BNP Paribas India inks ₹550 crore office space leasing deal in Chennai",
+      "link": "https://www.business-standard.com/companies/news/bnp-paribas-india-inks-550-crore-office-space-leasing-deal-in-chennai-126121001056_1.html",
+      "published": "2026-12-10T12:44:18+00:00",
+      "rss_summary": "The French banking group's global capability centre has leased 4.63 lakh sq ft of office space at International Tech Park Chennai for 10 years, with annual rent escalation",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "Actor Suriya's 2D Entertainment buys 5,000-sq-ft Bandra flat for ₹75 crore",
+      "link": "https://www.business-standard.com/finance/personal-finance/actor-suriya-s-2d-entertainment-buys-5-000-sq-ft-bandra-flat-for-75-crore-126121001031_1.html",
+      "published": "2026-12-10T12:33:18+00:00",
+      "rss_summary": "2D Entertainment Private Limited, the production company associated with actor Suriya, has bought a luxury apartment measuring approximately 5,023 sq ft in the Arthouse project on Perry Cross Road.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Sebi proposes easing ESG rating norms, allowing entry of global players",
+      "link": "https://www.business-standard.com/markets/news/sebi-proposes-easing-esg-rating-norms-allowing-entry-of-global-players-126121001035_1.html",
+      "published": "2026-12-10T12:33:11+00:00",
+      "rss_summary": "Sebi has proposed a single-category framework for ESG rating providers, lower net worth requirements and greater flexibility in business models to ease entry barriers",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Equity MF inflows fall 79% to 42-month low as redemptions hit record high",
+      "link": "https://www.business-standard.com/markets/mutual-fund/equity-mf-inflows-fall-79-to-42-month-low-as-redemptions-hit-record-high-126121001030_1.html",
+      "published": "2026-12-10T12:28:39+00:00",
+      "rss_summary": "Equity mutual fund inflows fell to ₹6,929 crore in November as fresh investments declined 14 per cent and redemptions surged to a record ₹49,156 crore amid a market rally",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "BEL, M&M, RIL, JSW Steel top gainers and losers on Nifty and Sensex on Thursday - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMVpfdy1kZGQzWGpoZFFBMmtnSjVaSXgzTGtXekJNaTYtRVQ4M3o0NG9ieUtyMF9oWjd6bGgza1EyLWFfYVVhclB0eGE1Yk40bE9YRmZfYkx0MjhZR2dLVVAtSmxXZU1EUmVfUHNhT1ZaSFl6NEFqa09yWGpmdEhpRVZBRHZKWUdSbnNUMzFlYm9lc2pIYktRNUliVmtUNlNMWXJ2aDlRV0I4T1QzMnJ3a2NDLV9zbV94bUh6amlJeTd5LWZLTTZnSmU2dVUtV1Y4LXRYTEU3ZTVTbDhWeUtMMGVkNNIB6AFBVV95cUxPLVgtMzZCSm16WUNkTzV5SG9ZR05qSU9MaU9uN1o5dWYzeVY3c1A1YTY0VDRSN0h0VVc1clJPdXY0aXpqNVdZNzU3UWxvVVJ6TlR5RHcxRmxQamk3dFc0bUU4OHlfaV9ZTjlnQzZDcHRFMFcyVVhfOFhqV0NLSEY4T052Z2t1NjQxUjlYMFZrTW11WGstT0xVUVVxcWcweUpJMHRjUUhqbEhkNzFRQTRkajA1Uk1vbk1ha0JHVjc0TVZOSFV3aVFydmxBZ1V2YkpoWm41em9GQVFZbzMwd2FRdV9rbjRvU01D?oc=5",
+      "published": "2026-12-10T12:23:05+00:00",
+      "rss_summary": "BEL, M&M, RIL, JSW Steel top gainers and losers on Nifty and Sensex on Thursday &nbsp;&nbsp; The Economic Times",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "IPO-bound Kuku takes microdramas global as overseas revenue share triples",
+      "link": "https://www.business-standard.com/companies/news/ipo-bound-kuku-takes-microdramas-global-as-overseas-revenue-share-triples-126121000966_1.html",
+      "published": "2026-12-10T12:06:02+00:00",
+      "rss_summary": "Kuku Technologies has tripled its overseas revenue share in two months and expects international markets to account for 20 per cent to 25 per cent of revenue by FY27-end",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Sensex tumbles 673 points, Nifty snaps 4-day rally as Fed’s hawkish stance weighs - The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX09BcjhYTzk3eFRTclQwX0hkSExESjlnVmJVQklQakRUSkxPSUI2bmwzS190LTd4UTBXQTczdzhCNW1fd1ZZVU1DQV9KT1ZuanA5Y3Y1MkJHeEJYWUVRelFrY05KRzA3Vkl2YUh4YTJKWXJLTnNJUkhXM1Y0VFl2UHV4QWVJVHozaVFvVHVOa1ZqaEtabjFFZlJDWC1hb3VlZGJqNExJVFphQ0F5aEFFenVMUHN3UDh5U1FodHlRT3bSAcQBQVVfeXFMUGcxNndVRWZOUVVIdk01Tnc1U21rYWtLWU9XZ1VJa0dKVmJ6R1N3bWxINkpKcVFLZmphYVk2bnIxOXRVSUw3R0ZpSDhZa0taWmNXckJXT25VdVNRQVBGaENCUW02MnJHM0FIWVpORHhQT2gtT19DWTZTRDc3SzBTbU1tclVtNVpRanZIVGpQUk9PR05XVzhpekpJdF9LYUhXOVJVSmhmUUFkZ1NUSlFZb0FDaU5VeGhUVS1aSzd1OXJ3Wk1paw?oc=5",
+      "published": "2026-12-10T11:30:20+00:00",
+      "rss_summary": "Sensex tumbles 673 points, Nifty snaps 4-day rally as Fed’s hawkish stance weighs &nbsp;&nbsp; The Tribune",
+      "hinglish_title": "",
+      "explanation": ""
+    },
     {
       "category": "Markets",
       "source": "Google News India Markets",
       "title": "Share Market Today: Nifty 50, Bank Nifty | Dec 10, 2026 - Liquide Blog",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUlRMdDFsd0dFMno5WGlvU2VaS2dJNnR6V3FNQXZSZ2I1U003OWREWmpLRWlnQTVkY2lQQzduWXNENWVmOUpDTlZHNll3RFE5ZXc2N1hkZENzUWZhVEhaTTRZbWNXdGNKUE50TlpjeExaQ0l0My14c1NOOTdfM2d1UENsSUxVbE9FcjRObHBXVWV3aXZYQmZaYkEtN3ZMRnpZVXh6M2ItQWk1Y1FZWmE5ekRHWmo0ZElWTVlnRHU1OVUzbDktQzdnaDRn?oc=5",
-      "published": "2026-12-10T11:22:09+00:00",
+      "published": "2026-12-10T11:22:02+00:00",
       "rss_summary": "Share Market Today: Nifty 50, Bank Nifty | Dec 10, 2026 &nbsp;&nbsp; Liquide Blog",
       "hinglish_title": "",
       "explanation": ""
@@ -85,9 +155,29 @@
       "category": "Markets",
       "source": "Google News India Markets",
       "title": "Closing Bell: Nifty below 25,750, Sensex sheds 673 pts; IT, metal, media top drag - Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQU3NIWGxGVWdlQWg1ZFFFSm1TN0FqcXEyZXJZaHMzRkV1VjJaYkJ4OTlXcXhFeHRDeGNrRzlrWW9rWEhGbHVlVjRvZ1d3QVk3UWF4YmVkekRxamF6dUVaQzZMMlVSSFY1NC1GeXlkejdaZVZQMXV6RWJiZXpHZVJCMmt0ODByNEl1OENxaFZVbTc2Z2Jfc2lmVTRlYk9kc1hMc1ZnUnJCMUNDN2dyS1hnelV3MVFBY1l2WjlGemJqbjNkSVJZRWNLb3R4Y3pTR21SdmF4YzdFUmU3LWpwMnMxTmw1UHQ1XzRzaWktNUlzRDRRYmFZLWcxanJ4WjFFWTJzcXVnWmNSRmRWWEZsMzVGalFVRXFzcXQ1TDJqZmFpUzV5WHfSAagCQVVfeXFMT21yQlB4LXNzbU9FMU1Zd3RqSWVsbldNOG4yOUk2NXFOQVNEQU9TUG9fbi1BWXEyaWY0emdmLUsxUDlPb0REVFFYVTdabjROSGRUMm5HSVBwY2ZnSVI4VnFxM2VITEN0Q2pYNk1tUHBrVG1kNXUzTi1pUk5hVHRtbXNXZzNyMGEyV3dYNjhTMU8xa2lGN1pYMlBuR1hhTVVwT3Q3UndmRXhUWldSckdkR0o3ZFFHdUN6Rk82X2RpYjVDeEV6dmpZRDdWdkd0Rjg4UTB0ZWRkbEtnZHUxdURBODNEUDlJYVNaZWwyMXpUdnhJc2ozOVpWX3o3eE9kMFRDTUttUldIMHdNbzdlUlRFX0ZoZmJhMGFQS21wOWJ1aTcxRDBmV0xnN0U?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQU3NIWGxGVWdlQWg1ZFFFSm1TN0FqcXEyZXJZaHMzRkV1VjJaYkJ4OTlXcXhFeHRDeGNrRzlrWW9rWEhGbHVlVjRvZ1d3QVk3UWF4YmVkekRxamF6dUVaQzZMMlVSSFY1NC1GeXlkejdaZVZQMXV6RWJiZXpHZVJCMmt0ODByNEl1OENxaFZVbTc2Z2Jfc2lmVTRlYk9kc1hMc1ZnUnJCMUNDN2dyS1hnelV3MVFBY1l2WjlGemJqbjNkSVJZRWNLb3R4Y3pTR21SdmF4YzdFUmU3LWpwMnMxTmw1UHQ1XzRzaWktNUlzRDRRYmFZLWcxanJ4WjFFWTJzcXVnWmNSRmRWWEZsMzVGalFVRXFzcXQ1TDJqZmFpUzV5WHc?oc=5",
       "published": "2026-12-10T10:50:34+00:00",
       "rss_summary": "Closing Bell: Nifty below 25,750, Sensex sheds 673 pts; IT, metal, media top drag &nbsp;&nbsp; Moneycontrol.com",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Sensex and Nifty Slip as Mega Caps Drag Market Amid Broad Sector Declines - MarketsMojo",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ0VjOUlOaURaUTNIR1pheXlZSFI4TmNmVmVSSXhKRkNNaXNEaWVIMkhsN1F5cDhDOXJxVjkxclZzOU52M1d1QjlYdWpaT0RleC1iNGZBN3g2YWRtcjdzOHRqZkw3bUxscHI0aVA2T2dLOXdralpWYXVqNDZIVno4X0lJNC1aYnZjWFFLTFpJMkIyNlMzU1RuNFlNd2I2MFBGb0MtWFc2NDktSkZpMFZtakhNNzUtdWpYSEdEMmZZd1U3amVxWEFNaDM0bEQ?oc=5",
+      "published": "2026-12-10T10:47:44+00:00",
+      "rss_summary": "Sensex and Nifty Slip as Mega Caps Drag Market Amid Broad Sector Declines &nbsp;&nbsp; MarketsMojo",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "KEC International shares rise 8% despite 57% fall in 2026 so far | What should investors do? Target, stop-loss - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNR29vUnc3YTJOS0xQSnpqeG1GdU1RNHBYY2NMeGFDWGtCek9yeWMyalFaTXktbzZJbmxkZ2JCa0V4eV9lUUlSNzdrVjFSZ1JwcnAwY3pfM1hNUVp0TlJIdkxSWVQ4RzlkY3hKMVFTTkF3SnZiV2tlb2hDZTViRFZmVDlYZGJJNkhwajFVczMxbW9lV21RNkgtZjkxcEhPTEpkOUhBdnNCU3R0dDBFRkdibEo5ZVpoNUIweEJ6SEY2R0ZrMnpfTXhRZDFRNEJtVEEzNlJvNHV1T3lrVjFiUl9WYkRiLUNVQXFhQkhIUnZyRHNXZlNzT3VsTk1sZHdfQ0RuTmN30gGIAkFVX3lxTE1NeTdrQi1ya0tNZmowbkk5bzc1eVA3eXBkcTZDRmE4NzlwMkxuWE1zMlhyaGQ1UWh5Y09MTzFxUHpCWEx6bEdtRmUxY1VRY21MVVAxbkRibWs3bHNBNFhxUERMYXhvanJ4TkZBc211ZDZkYktuRFBkRGlHUjJMNkd5emNmeVF2ZS1XdzQ1LWdFc0RYVWFoRmd5SHUyMmkyNTU1NXlNb1BCbnZiQ2RrZzNjNm42UnpYbzk4VFg0bnV4WF9aU3lsYndTYWxadDR1RS1GUFk0ZEV6MDdxWXdzRXNCWkE3amFGbUItU25RT2RRRnQ0NWluTjRxVFpFbFdYeGduQzREdHFOcg?oc=5",
+      "published": "2026-12-10T10:47:10+00:00",
+      "rss_summary": "KEC International shares rise 8% despite 57% fall in 2026 so far | What should investors do? Target, stop-loss &nbsp;&nbsp; Livemint",
       "hinglish_title": "",
       "explanation": ""
     },
@@ -96,7 +186,7 @@
       "source": "Business Standard Companies",
       "title": "Blue Dart targets doubling revenue in 5-6 years on rising demand: MD",
       "link": "https://www.business-standard.com/companies/news/blue-dart-targets-doubling-revenue-in-5-6-years-on-rising-demand-md-126121000816_1.html",
-      "published": "2026-12-10T10:46:51+00:00",
+      "published": "2026-12-10T10:46:35+00:00",
       "rss_summary": "The logistics company expects surface transportation to outpace air cargo growth, while manufacturing, electronics and pharmaceuticals drive demand over the next few years",
       "hinglish_title": "",
       "explanation": ""
@@ -134,16 +224,6 @@
     {
       "category": "Markets",
       "source": "Google News India Markets",
-      "title": "Sensex and Nifty Slip as Mega Caps Drag Market Amid Broad Sector Declines - MarketsMojo",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ0VjOUlOaURaUTNIR1pheXlZSFI4TmNmVmVSSXhKRkNNaXNEaWVIMkhsN1F5cDhDOXJxVjkxclZzOU52M1d1QjlYdWpaT0RleC1iNGZBN3g2YWRtcjdzOHRqZkw3bUxscHI0aVA2T2dLOXdralpWYXVqNDZIVno4X0lJNC1aYnZjWFFLTFpJMkIyNlMzU1RuNFlNd2I2MFBGb0MtWFc2NDktSkZpMFZtakhNNzUtdWpYSEdEMmZZd1U3amVxWEFNaDM0bEQ?oc=5",
-      "published": "2026-12-10T10:41:15+00:00",
-      "rss_summary": "Sensex and Nifty Slip as Mega Caps Drag Market Amid Broad Sector Declines &nbsp;&nbsp; MarketsMojo",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
       "title": "Market wrap, Dec 10: SENSEX declines 673 pts, NIFTY50 ends at 25,719 as IT, metal stocks drag; RIL dips 3% - Upstox",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSTd4S0xtdVNqYkNwUDBJekoxVlV6M1JueGtSUWxJbTFJVmNIaUFZbThqak13UG91VHA4eGZQMWZfSExoMDJyWHZBcnFQVVJXTFRlSE1rcVJIRnlPcDUwZDRkNUptdVEtWVdYM1c0aDVtTWFjVWRsZ2pnNE9RV2dxOU42M2t4MzJTS01Ca3NiTk9PWW9fcHd2YS1HU1liWGl5VXVnd0NwcGRMdmhFR21LVThwMWZSYmFGZ1pXZDVhWFBwRERxR0hNWDRpcVBZUF9ZenFjSUs2SnNEOVhVWDBDLWs3cFIxQWFoRjVPUmVtUGV0Zw?oc=5",
       "published": "2026-12-10T10:27:59+00:00",
@@ -158,6 +238,16 @@
       "link": "https://www.business-standard.com/finance/personal-finance/health-insurance-remember-to-check-company-s-claim-settlement-record-126121000773_1.html",
       "published": "2026-12-10T10:27:35+00:00",
       "rss_summary": "Given that health cover is a must-have, it is always a good idea to check the settlement history of your provider, given rising instances of consumers being caught between the hospital and the insurer",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Nifty, Sensex close nearly 1% down as hawkish US Fed outlook weighs on investor sentiment - The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa0xZX1ZwSnlOS2FnazBRbWtGMkpYbnMxRVdJS1liWlNzcWJYRUpzNjNJUnFWTnZrX0ZqMC1xRHE2NUdfcXdobWdDWEZuSUoyZDE5U0FURG42eVlmSVpmazgwN1c5ek0wUC1nNTFHYXhwWXhCajViS3l0RVhBUjRkQnhZQkkzTmxuU2hxSGNGeWlvQW1ETlFENHNndlJ1T3RtY00xNUpoZnA1VzFfSGkzX21icVVJSXZITjhyVTlfblZabknSAc8BQVVfeXFMTzNFN0d2OWRxbXd6VXVvMDdrdjItOTZ0RmhmQlE5ejBoUXlFaVNKb2VUZk9DZ3hwZnhpVnpjRHIyUlB1SzV2cFpqSTl5VWFxTVY2bkhhMU8zX3M4bEQ3bl9DOVIxRGRoZjNtalpBaEJael9IZG1fYTAxOEtkajlMS0RxSHdDbHhjY2RIMC1tYThlSG9mRHUyNmNTd3EyUWlSWjA4Z1lZVGwwSVRSQnBDOTJyRDFEWW1RdGYtbTZGZGItLUR2Yy1pcnloUmZyN1VJ?oc=5",
+      "published": "2026-12-10T10:27:30+00:00",
+      "rss_summary": "Nifty, Sensex close nearly 1% down as hawkish US Fed outlook weighs on investor sentiment &nbsp;&nbsp; The Tribune",
       "hinglish_title": "",
       "explanation": ""
     },
@@ -184,6 +274,16 @@
     {
       "category": "Markets",
       "source": "Google News India Markets",
+      "title": "Sensex, Nifty snap 4-day winning streak, fall 1% each as Reliance, IT stocks slide - CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUzB1eTQ5TFl6S3lOSV8xdExNU2ppX210YlhkRzEycUlxcERzTzNLZHhfMXRWQ09xbHJ0WW44SFNmYzUtUDR1RUpjNExEU3lqMDloTXVyREYtNVhrTVJ6a3ozQW1wRmpEWjhTbUZGQm9lcXhBek9fVDNqNnJCYmJEZXRPTEp5aTlVZEc1ZGFhUlNhRk8wSGIwZlZnX1RXSjRIRkJKaEphdGdxSG56NmJxOXFHWVdKd0hfdmpCZlc1UHfSAcYBQVVfeXFMUEpCMHV5V2NxeWpOdmVlM1h5TzRLak5kUXU4M01QbWVBTG5rRWRDMkdiUlJGVDZnTVlLR05oLUFvcmh5NFJRSXlTem93cjVsR0tPTUVUQjgtQnhKMUJXaXhSbUkySHJtaXNYRmpvY1lyaWxIVE40UTlISkZzaUI0UldQVklZbm1oN2I3UlpsYnk1c2F3bWNDTHZZSklxa2F0YzlkY2Uwb19FOHY3RFptYXJ5MTJTUTlBenRlRHdENllQX0V6RGlB?oc=5",
+      "published": "2026-12-10T10:23:58+00:00",
+      "rss_summary": "Sensex, Nifty snap 4-day winning streak, fall 1% each as Reliance, IT stocks slide &nbsp;&nbsp; CNBC TV18",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
       "title": "Sensex Today | Nifty 50 | Stock Market Highlights: Sensex tumbles 694 pts, Nifty ends below 25,750; RIL, JSW Steel fall 4% each - The Economic Times",
       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQY3Rtd0dDeEdfSFMtcjVRYUptRHltZ0NkV2NzSlBNNUVQYjBPUmlvMmFpVnE1Ym91SV91MHpPcVJnbzA5Z2VvSUJXTmlYTTg0VkFwTHNMUnVLYzNINlloTkV6eG1NbDRPTWU4UXJxaDJEMzJLTEFFajg1cmN6SGxjT0wwX1JYVXk2TzE4RXlBcGhVNVJ3ZDBhVWp3LUZvcV8xT05BU0V3bzdzSE1NaDR0R3NRMFotVGhVSG9YeXNWcUlteXU1cTlXajZEbUlWX041MjVacnYzc01uVlVQT0VZYXB0MWdkQTlUeC1OZ1FvZVQ4RXBhM0tZSVh3NkJNUW5fNUNsc29kNmFUY3dtbE5z0gGUAkFVX3lxTE04ZkZ5SVhUNXB6THk2T0EzcDBXNnlHdkdCRWoyVlJGVW1tUWJ6ZUVncXlZVFlvTGE2ZkU2blFZN2dOcWo4NWtCTVBKWjg5Sk1DQ3NYNmlCZ3p4MVMzY1BCcDZvaHZlQjdZa05oeU0zcW00Z2dmdG1meURtOWlobFA0SzZQekRXOVBDcnBQOUQ3ZlNrZ2VMVkJaaWx5TnpUa2JsREtKb0lNTWRRWEY4ZVgxUmJROEs3RWp6dWcxX1JIaXBybkV3dnEwUG5aOFZBeEdxd0ZUb3RCWng0QVNUbEttOE9ZeEY3VXlnRjIzQ1hMVUhuVVBmdzhFZVNSMWVNc0d1UDNlMmR1eDVib1l4eEJ3S3RZaA?oc=5",
       "published": "2026-12-10T10:22:22+00:00",
@@ -198,16 +298,6 @@
       "link": "https://www.business-standard.com/finance/personal-finance/dec-15-deadline-for-advance-tax-who-must-pay-75-who-is-exempt-126121000746_1.html",
       "published": "2026-12-10T10:11:49+00:00",
       "rss_summary": "Missing the deadline could cost you 3% interest on the shortfall. Check how much you owe, who is exempt and how to pay",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Close In Red As US Fed Hikes Interest Rate - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR2M4NFhWakhkMGkxVUdTVUoydUxZZnlNX0MzeENqOGI4YnNvRFJNVkd1STBubVVUV3lUN2NPN000OFRQQUZLem10MFNsNUh0Q1VJY1VfUFk2Yi0xdlcyLV9ia0hzbGM5OFJTc2daZ1R0T0JzLWZUR2VCcXNPcG5kVHYtdGNaZzdOZUtPbl9YTEVJaXNEa0hDTHFzaUtUR29DQllRVjE2Q2pTYzNBV0dQd3dCdjhsU1pXTXlWMmVlbjRzYjQwZE5KQjZ3ZFZhVFIxTG5saXk0VdIB3wFBVV95cUxNcUxFTmk3bWRhMWE4SndzOUZVcW1JbWp3TVM0XzhibEJmeXhnMTZ0eG5KNzF3Z1ZUWXFwZVhWZXRqQ2VJcG9VSGdZRTFMOEMwdGJlX3dFcms2elJoMUEzSHJkOUg3Uk5JNTI3U183d1VtMUNyN0JmbFpFUDdGWS1FRVppVUdJdDNYaEtNVUpxTjcyQnlSVGNVZ2ZNQTJRd0stWHZ6TXFjazAyTmc0SXV3aVljYVRiU3JTTEZGbnE2NzB2Y1M2bWI1Rzk0NElXUXEyazZXdGRFb1U4endPVEo0?oc=5",
-      "published": "2026-12-10T10:04:12+00:00",
-      "rss_summary": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Close In Red As US Fed Hikes Interest Rate &nbsp;&nbsp; NDTV",
       "hinglish_title": "",
       "explanation": ""
     },
@@ -233,10 +323,20 @@
     },
     {
       "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Stock Market Highlights: Sensex Tanks 672 Points, Nifty Ends Below 25,800; Reliance, JSW Steel, HCL Tech Top Losers - NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYXdFVGl1amtERWRETWJxUUhGbnFsX29fejBFbmVkcl9JV0dzb3RUOXR6dFh3enhyZ210amFuTVBndElEOV9XdjlQQVhvbGpsVXpSTVNaWjBTSjJaYnRDbnh0RFczemJlV0dtZWNjYXZSUVZGRHUyVjdISmtISmFfZUtaRmFlSjZvUFYtZFFzcElHRkRnYmt5WlIxSzFqVWxWLTgzRDZNSExsTF9VWDN2cVdqLWc2NkdxaERrODFSRDJIVVBQZVhMbnd6S2ZpLW9aa0o0UjNESHdnenRVdG1CWXYzeWE3U3ByU3ZSU1JsODbSAfgBQVVfeXFMUG1JbUJtSDh3OHF0UGUzRHEwYWhRUDUtWURfYjE1aVJUcTAwcEhjekViSWlZcVJMYnIySmZxSUZpYjJLZWRUb05jY3lDd2tKdDViMFdhMXhZcEl4UDJqVmtHQnFCdHRBeDM0T2wxM0NmZDRRSTNyQWRSc2RrdUhDSmdGTDQybUx6Wk1WdlVlT1lkRmNpZVc3U0VaNzBNT3d4R1NGREt4WGY3UG52Vk1FeXBnczMtazJpZU9tX1FQZTc0cEhraFp0QjlfVE9EbzEzRjNoSXRpNXJlbmQ2VldLWlJkWHdjdzVBNHFHN3NFMlhHeVRjN0c1Q0s?oc=5",
+      "published": "2026-12-10T09:48:01+00:00",
+      "rss_summary": "Stock Market Highlights: Sensex Tanks 672 Points, Nifty Ends Below 25,800; Reliance, JSW Steel, HCL Tech Top Losers &nbsp;&nbsp; NDTV Profit",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
       "source": "Business Standard Markets",
       "title": "Global industry bodies back Sebi's plan to scrap FPI disclosure framework",
       "link": "https://www.business-standard.com/markets/news/sebi-fpi-additional-disclosure-framework-removal-global-industry-bodies-fia-aamg-126121000692_1.html",
-      "published": "2026-12-10T09:40:41+00:00",
+      "published": "2026-12-10T09:40:35+00:00",
       "rss_summary": "The FIA and AAMG have backed Sebi's proposal to remove the Additional Disclosure Framework for FPIs, saying the move would cut compliance costs and ease access to Indian markets",
       "hinglish_title": "",
       "explanation": ""
@@ -298,106 +398,6 @@
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObTlUUzNLS2doLXFRblBQajFMRVNfSXg2Z05wTFd3ck90RVh1dG9ZcDAwVWtaYkdnSDBSOWUtMFBhV1RIcU9YV0ZKRlN6UVdlcjBfc3dfaDJSV2FYWXFBTGlEMk1zalk5NUI1TE9FanJxYS1lVnFCakNvTUNiZ1ljWkNnZjVMLUtOa05KeXlmLVZGQktWcTdqbEZYTzFsX2ppZUhzdmZ5TktzS19TdjJKbkhPU1QzYml3N3RYNFZxZTVLbjAtQmRORw?oc=5",
       "published": "2026-12-10T09:04:01+00:00",
       "rss_summary": "Sensex Drops 579 Points, Nifty 50 Falls Below 25,750 as Midcaps and Smallcaps Slip &nbsp;&nbsp; Dalal Street Investment Journal",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "SpiceJet shares suspended from BSE trading: What it means for shareholders - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORDBKOUtyUUxQTkRIWGM0bFFZd3FBaHFFN1dqRVRmYXhrTS03Nmw4dFFrdVFHUXotc2duV0RFUEFKQVFsVTlPS3Z6ZG56MW5JcEc0ZzA4QVFuclotZXB6dFI2aWw2UmZ5eVhfb0xRYV94MWNFMk9ldU9rZWQ3c2hvak5XcE9BMWNPSHcyc2xRUnVlb0E5M2w0c1JwZmxaWksyVVhNT0VFYkpSS0pVYTVLSWVsNzRVd0MtTDZ0NFdUVWFsa1I2UWt4WXdnS2JlOFBSbUtON21lVm9XUdIB3wFBVV95cUxNajV3Q1A0aC15U0NIbFUwRXRDQ1pMMWEzbmhqNUNFQ3VjeXp0dXdPUTZwalg3TVhqamZzcVY2YW1xa2pDMDAwNTlMSXFscFNsbEVpNEdYd1Q2bUNXcldLS0dGZFQ2a192aEZhT01oRUxzdVY5OHpuaWQxYVNTb0NLQ0xTUWVGaWp0bDB5SzEzWmF6YU9ya3ZrN3UxX05UYVYyckRLRUc5U0FVdWE0TFVqVHZLWlR6WUxtS3VmeUhNdHA5NjM1cUFORVVKSmNsQS1oNU1XV2o5QnVCYVcxNkYw?oc=5",
-      "published": "2026-12-10T09:03:55+00:00",
-      "rss_summary": "SpiceJet shares suspended from BSE trading: What it means for shareholders &nbsp;&nbsp; Business Standard",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "SpiceJet shares suspended from BSE trading: What it means for shareholders",
-      "link": "https://www.business-standard.com/markets/news/spicejet-shares-trading-bse-suspended-shareholders-financial-crisis-flights-126121000596_1.html",
-      "published": "2026-12-10T09:03:15+00:00",
-      "rss_summary": "SpiceJet's financial troubles and operational disruptions have added to investor concerns, with the BSE trading suspension leaving shareholders with limited options to sell their holdings",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Companies",
-      "source": "Business Standard Companies",
-      "title": "SpiceJet seeks up to $195 million in govt-backed loans, tax refunds",
-      "link": "https://www.business-standard.com/companies/news/spicejet-seeks-up-to-195-million-in-govt-backed-loans-tax-refunds-126121000571_1.html",
-      "published": "2026-12-10T09:02:32+00:00",
-      "rss_summary": "Chairman Ajay Singh has approached senior govt officials for emergency financial support as the cash-strapped airline grapples with mounting losses, unpaid staff salaries and operational disruptions",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "HEG share price rallies 5%, hits new high in weak market",
-      "link": "https://www.business-standard.com/markets/news/heg-share-price-rallies-5-hits-new-high-in-weak-market-126121000575_1.html",
-      "published": "2026-12-10T08:52:04+00:00",
-      "rss_summary": "With higher realisation-led Ebitda/tonne on the anvil, ICICI Securities said it remains structurally positive on HEG and sees healthy double-digit gains going forward.",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Companies",
-      "source": "Business Standard Companies",
-      "title": "SpiceJet extends cancellation of scheduled flights till December 17",
-      "link": "https://www.business-standard.com/industry/aviation/spicejet-extends-cancellation-of-scheduled-flights-till-december-17-126121000564_1.html",
-      "published": "2026-12-10T08:44:59+00:00",
-      "rss_summary": "Crisis-hit SpiceJet has extended the cancellation of scheduled flights till December 17, according to sources. The airline earlier cancelled flights from December 5 to 10 and is only operating chartered services. While announcing suspension of scheduled flights on December 4, the airline said the decision was taken to give itself a brief window to regroup, realign its operations and prepare for a more stable and reliable schedule. The sources on Thursday said the cancellation of scheduled services has been extended till December 17. The carrier has been facing multiple financial and operational headwinds that had resulted in substantial flight cancellations.",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Fed Rate Hike Impact on Indian Stock Market: Nifty and Bank Nifty React - India News Network",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSlRKaTlEdWV0czlyWUJzUS1UZjFjM3BqSVU4X2tFZHZSTGRMbndZbDViUzVqWVdHcEUybWsyQXlkUVBwd1JJQlljcW1OYTloa2l0bkpMblFnN3BCUlRJaWhESHNTZUI2WFZUbFVrV2pQQmotdlZjVFpJcS1aRnhsQU9hWUpmeVA0SzZodFYtQXA2UHhDclBiRnNMaDdqYjY0dzBxYVBMZ0xVak1E?oc=5",
-      "published": "2026-12-10T08:41:37+00:00",
-      "rss_summary": "Fed Rate Hike Impact on Indian Stock Market: Nifty and Bank Nifty React &nbsp;&nbsp; India News Network",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "Eternal, Swiggy shares extend rally; gain up to 8% in weak market",
-      "link": "https://www.business-standard.com/markets/news/eternal-swiggy-shares-extend-rally-gain-up-to-8-in-weak-market-126121000549_1.html",
-      "published": "2026-12-10T08:20:27+00:00",
-      "rss_summary": "Eternal gained 2%, while Swiggy soared nearly 8% in Thursday's intraday trade despite weakness in the overall market.",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Companies",
-      "source": "Business Standard Companies",
-      "title": "CCIL to integrate Canton Network for onchain settlement in financial mkts",
-      "link": "https://www.business-standard.com/companies/news/ccil-canton-network-digital-asset-on-chain-settlement-indian-financial-markets-126121000546_1.html",
-      "published": "2026-12-10T08:20:15+00:00",
-      "rss_summary": "CCIL will integrate Digital Asset's Canton Network to enable on-chain settlement across institutional financial markets in India while maintaining privacy and regulatory controls",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "Coforge shares fall 3% amid Fed hike, Jefferies' concerns over AI revenue",
-      "link": "https://www.business-standard.com/markets/news/coforge-shares-fall-3-amid-fed-hike-jefferies-concerns-over-ai-revenue-126121000520_1.html",
-      "published": "2026-12-10T08:16:41+00:00",
-      "rss_summary": "Jefferies said domain expertise and reusable IP could strengthen the company's positioning in regulated industries, \"although commercial scalability and pricing are yet to be established.",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "Earnings growth, FII flows can see Nifty 50 hit 29,000 in 2027: Macquarie",
-      "link": "https://www.business-standard.com/markets/news/earnings-growth-fii-flows-can-see-nifty-50-hit-29-000-in-2027-macquarie-126121000527_1.html",
-      "published": "2026-12-10T08:08:26+00:00",
-      "rss_summary": "The exceptional earnings acceleration in North Asia, the research and broking house cautioned, is heavily driven by the current AI cycle and should not be extrapolated indefinitely beyond CY28.",
       "hinglish_title": "",
       "explanation": ""
     }
