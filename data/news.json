@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-11T14:13:40.342408+00:00",
+  "updated": "2026-12-11T15:52:49.395851+00:00",
   "items": [
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Indian investors feel the heat of Wall Street's AI reversal amid selloff",
+      "link": "https://www.business-standard.com/markets/news/indian-investors-feel-the-heat-of-wall-street-s-ai-reversal-amid-selloff-126121101115_1.html",
+      "published": "2026-12-11T15:19:55+00:00",
+      "rss_summary": "Major US equity indices have surrendered much of their gains for the year so far, even as Indian markets have staged a recovery from their March lows following the start of West Asia war",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Markets Defy Global Gloom: Sensex Surges 765 Pts as Falling Crude, Stronger Rupee Spark Late Rally - The Indian Awaaz",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjZfVUtGMzd0ZzMtZTdiaGtWVjZWYUZzcFhrcXRONU5vNldwQUthSWRaRHptNUVJYnpNYzJiSzN3LVNGR0RxSkFYMHlpT0VzT1IzTXBWX2lYaGJObVUzRndKaUhnNHJQa1paV1c5WWVWVXRKOGJaRHlQRDk1NG9tNWRPamE1TUNrRE5hb3NJYmNJVTBMUkkwUGxlTVpTTU9SYjhXbVp4VnMtYUJMVnlkSjUyXzZTcjJvUmVtVHhmRjJoZw?oc=5",
+      "published": "2026-12-11T15:07:10+00:00",
+      "rss_summary": "Markets Defy Global Gloom: Sensex Surges 765 Pts as Falling Crude, Stronger Rupee Spark Late Rally &nbsp;&nbsp; The Indian Awaaz",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "RBI proposes monthly grievance redress days, 30-day complaint deadline",
+      "link": "https://www.business-standard.com/finance/news/rbi-proposes-monthly-grievance-redress-days-30-day-complaint-deadline-126121101178_1.html",
+      "published": "2026-12-11T14:33:49+00:00",
+      "rss_summary": "The RBI has proposed monthly grievance redress days at banks, a 30-day deadline for resolving complaints where no specific timeline exists, and stricter accountability norms.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "Sun Pharma completes $11.75 bn Organon buyout; focus shifts to integration",
+      "link": "https://www.business-standard.com/companies/news/sun-pharma-completes-11-75-bn-organon-buyout-focus-shifts-to-integration-126121101150_1.html",
+      "published": "2026-12-11T14:16:21+00:00",
+      "rss_summary": "The $11.75 billion acquisition places Sun Pharma among the world's top 25 drugmakers, expands its innovative medicines portfolio and increases the company's debt burden",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "Coca-Cola India enters wellness segment with Mankind, launches Nyte Don",
+      "link": "https://www.business-standard.com/companies/news/coca-cola-india-enters-wellness-segment-with-mankind-launches-nyte-don-126121101145_1.html",
+      "published": "2026-12-11T14:15:17+00:00",
+      "rss_summary": "Developed in collaboration with Mankind Consumer Products, Nyte Don contains extracts of ashwagandha and safed musali and is priced at ₹100 for a 330 ml can",
+      "hinglish_title": "",
+      "explanation": ""
+    },
     {
       "category": "Markets",
       "source": "Business Standard Markets",
@@ -26,7 +76,7 @@
       "source": "Business Standard Finance",
       "title": "FD interest rates up to 8.25%: 15 banks offering the highest returns",
       "link": "https://www.business-standard.com/finance/personal-finance/fd-interest-rates-up-to-8-25-15-banks-offering-the-highest-returns-126121100734_1.html",
-      "published": "2026-12-11T12:59:54+00:00",
+      "published": "2026-12-11T12:59:48+00:00",
       "rss_summary": "15 banks offer FD interest rates of up to 8.25% on deposits below Rs 3 crore. Six lenders have also revised their rates following the RBI's latest repo rate hike",
       "hinglish_title": "",
       "explanation": ""
@@ -194,12 +244,12 @@
     {
       "category": "Markets",
       "source": "Google News India Markets",
-      "title": "AI Trade Cracks, India Shines: Nifty's 13% Jump Shows How Money Rotates Out Of Tech-Heavy Markets - NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVnYydDlra0w5VnlJNzktNTNkZXo0Wm10WjJlYW85NENjaWZLUFRhdVMyUmVYY0NuQkc0Qlo1b1ZPVFgyVmtSTkFocXpMVjA0RmhMQXpmMlNRMnVrSXZhbmtNY0FSb2c2RE52WnBVTFhGN0NwZV9ZYS0wQWJvVFVneUppTDFDMWZRYUxkY0xERTRSUHExVnNRbFdsTHRCdUt6MVdoX0FOSlowLXFYOG0zZjNLd2RrM1BXODZ3bjJmemp5bGVUOS1OaklVZmtTb3ROS3Y40gHbAUFVX3lxTFA5STRtc3lFbkpKcXE2LU55MzZLTEcyeWo5SEZLSkduYXZOMGJFTFlBUHNsREs5cDBYMG1POE1JZEZid2FjUFF0b3NNTUtsamhadHBEZ1FLTWdaZXJpZE1ocUR4b3V0X1BwbjJiT1JhLUtsYVN4WUpCaEgzN2tqM0xFVTdXY21PenJNTkxVakF5WXVBY2gxNVBuZ19nYzlGQXlpbVo5Sy11UExza1BOVGVMYmpmVWktTTh3QUxaLXozSS0xZlU5NUlLSVo2ZHB2RWNPNk85Yzc1TkctVQ?oc=5",
-      "published": "2026-12-11T10:28:36+00:00",
-      "rss_summary": "AI Trade Cracks, India Shines: Nifty's 13% Jump Shows How Money Rotates Out Of Tech-Heavy Markets &nbsp;&nbsp; NDTV Profit",
-      "hinglish_title": "AI trade mein kamzori se India ko fayda, Nifty 13% uchhla",
-      "explanation": "Global markets mein tech-heavy stocks aur AI trade mein thoda crack dekhne ko mila hai. Is dauran investors ka paisa dusre markets mein rotate ho raha hai jisse India shine kar raha hai. Nifty ne 13% ki jump dikhayi hai jo is fund rotation ko darshata hai."
+      "title": "Sensex Jumps 765 Points, Nifty Closes At 25,922; Auto And Bank Stocks Lead Gains - BW Businessworld",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPR1dFSkd3MjRfbGlQaEFOWklXRmVUVU9hVjR6TVM3RXppOHJ4Z2NJd09RMVNDUXBsc3ZiQ0VGQkEydUhMdmozYWE2UjFZU1dpa2o3Sm9LVEFxc0xsNlpkdWJWNkRNYmVtU0lzLW8wX1NHOXhjQmdXdjFmZWxzN1NKYVJzSlh0UDcxT1Njcm80ek5pdlZHc2hTNENkNFlJdGdjc3BJdVB6REM4aDE1WDJnbnppVGRhOXN2akt1SEIwZw?oc=5",
+      "published": "2026-12-11T10:30:05+00:00",
+      "rss_summary": "Sensex Jumps 765 Points, Nifty Closes At 25,922; Auto And Bank Stocks Lead Gains &nbsp;&nbsp; BW Businessworld",
+      "hinglish_title": "",
+      "explanation": ""
     },
     {
       "category": "Companies",
@@ -210,16 +260,6 @@
       "rss_summary": "Life Insurance Corporation of India (LIC) has picked up over 2 per cent stake in private electricity firm Tata Power Company over the last one year through the open market . According to an exchange filing, LIC bought 6.43 crore shares, representing 2.01 per cent stake in the power company during December 12, 2025 to December 9, 2026. Following the stake buy, LIC's holding in Tata Power increased to 7.021 per cent from 5.009 per cent. Tata Power share ended at Rs 328 per piece, up 0.81 per cent on the BSE on Friday.",
       "hinglish_title": "LIC ne Tata Power mein kharidi 2% stake, hissedari badhkar hui 7.02%",
       "explanation": "Life Insurance Corporation of India ne pichhle ek saal mein Tata Power Company mein 2% se zyada hissedari open market se kharidi hai. Exchange filing ke mutabiq LIC ne 12 December 2025 se 9 December 2026 ke beech 6.43 crore shares kharide. Iske sath hi Tata Power mein LIC ki holding 5.009% se badhkar 7.021% ho gayi hai."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "SENSEX ends 765 pts higher, NIFTY50 closes at 25,921 amid 5% pullback in crude oil prices; Tata Motors PV top gainer - Upstox",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdW5FWkRBNnM0TGxZeTZZY1kwaWhXeG1xTEp5Sk91UjZqMWJEeTNWY3BVQ05TbUMwTzVwOW9KR3BTQUNmT1BIZFNSQ2RNaXVoX0N4eFRISWR1VzBuMlI1OVBVU09kYmpzR1JYTklPTTVWMWRNSXFTQTdObUFCcC1kYm85d2RHMGpYMnZSbDBIT0ZZOW1VWWw1VndrRHotOWFrWEZDT0pNb0dwR3dSbVJ5bU1jOHFSWjVqelp5TDVpMGxnWEFNRTV2ckJtaUNuR2U2OUxSUm9KQVdlSXZ2dFRBczVXWC1yUE5sQzhpdnlWQnYyMTlnaHFmUW5EV2x6b1lJYzFz?oc=5",
-      "published": "2026-12-11T10:19:48+00:00",
-      "rss_summary": "SENSEX ends 765 pts higher, NIFTY50 closes at 25,921 amid 5% pullback in crude oil prices; Tata Motors PV top gainer &nbsp;&nbsp; Upstox",
-      "hinglish_title": "Crude oil mein 5% girawat se Sensex 765 points chada, Nifty 25,921 par band",
-      "explanation": "Crude oil ke daam lagbhag 5% girne se stock market mein zabardast raunak dekhne ko mili. Sensex 765 points ki badhat ke sath band hua jabki Nifty50 25,921 ke level par pahunch gaya. Tata Motors PV session ke dauran top gainer raha."
     },
     {
       "category": "Economy",
@@ -360,46 +400,6 @@
       "rss_summary": "Sachin Bansal-led Navi Ltd has filed its draft papers with capital markets regulator Sebi to raise Rs 3,000 crore through an initial public offering (IPO). The public offer of Bengaluru-based fintech firm Navi is entirely a fresh issue of equity shares worth Rs 3,000 crore, according to the draft red herring prospectus (DRHP) filed on Thursday. The company may also raise up to Rs 600 crore through a pre-IPO placement, with the amount raised, if any, to be deducted from the overall IPO size. Of the proceeds from the fresh issue, Rs 1,200 crore will be used for investment in one of its material subsidiaries, Navi Finserv Ltd, to augment capital base and Rs 500 crore for repayment of debt availed by the company. Funds worth Rs 620 crore will be used by Navi for expenditure towards customer acquisition, retention and business promotion initiatives, and the balance towards general corporate purposes. Incorporated in 2018 and founded by Sachin Bansal, Navi Ltd is one of India's largest",
       "hinglish_title": "Sachin Bansal ki Navi ne Sebi ke paas file kiya Rs 3,000 crore ke IPO ka draft",
       "explanation": "Sachin Bansal ki fintech company Navi Ltd ne Rs 3,000 crore ke IPO ke liye Sebi ke paas DRHP file kar diya hai. Yeh pura IPO ek fresh issue of equity shares hoga. Company ne bataya ki Rs 1,200 crore subsidiary Navi Finserv mein lagaye jayenge, Rs 500 crore debt chukane mein aur Rs 620 crore customer acquisition mein use honge."
-    },
-    {
-      "category": "Economy",
-      "source": "Business Standard Finance",
-      "title": "CBDT to access PPF, Sukanya investors' income data: What it means",
-      "link": "https://www.business-standard.com/finance/personal-finance/cbdt-to-access-ppf-sukanya-investors-income-data-what-it-means-126121100535_1.html",
-      "published": "2026-12-11T08:18:18+00:00",
-      "rss_summary": "Data-sharing does not mean fresh taxes or tighter scrutiny for investors; existing PPF and Sukanya rules remain unchanged",
-      "hinglish_title": "CBDT ko milega PPF aur Sukanya investors ka data, par naye tax ka koi khatra nahi",
-      "explanation": "CBDT ab PPF aur Sukanya Samriddhi Yojana ke investors ka income data access karega. Halanki is data-sharing se investors par koi naya tax ya extra scrutiny lagne wali nahi hai. Maujooda PPF aur Sukanya ke saare rules bilkul pehle jaise hi bane rahenge."
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "SpiceJet seeks relief from SAT, says trading suspension may hurt fundraise",
-      "link": "https://www.business-standard.com/markets/news/spicejet-share-trading-suspension-sat-bse-capital-infusion-compliance-126121100536_1.html",
-      "published": "2026-12-11T08:18:08+00:00",
-      "rss_summary": "SpiceJet seeks time until December 31 to comply with regulatory requirements and requests that its shares be placed in the Z category, warning that suspension could affect fresh investment",
-      "hinglish_title": "SpiceJet ne SAT se maangi rahat, trading suspension se fundraise par asar ka darr",
-      "explanation": "SpiceJet ne Securities Appellate Tribunal (SAT) ka rukh kar ke 31 December tak regulatory compliance pura karne ka samay manga hai. Airline ne request ki hai ki uske shares ko temporarily Z category mein shift kiya jaye. Airline ke anusaar trading suspend hone se unka naya fundraise buri tarah prabhavit ho sakta hai."
-    },
-    {
-      "category": "Companies",
-      "source": "Business Standard Companies",
-      "title": "RIL settles ONGC gas migration dispute, to pay ₹16,371 cr by April 2027",
-      "link": "https://www.business-standard.com/companies/news/ril-settles-ongc-gas-migration-dispute-to-pay-16-371-cr-by-april-2027-126121100527_1.html",
-      "published": "2026-12-11T08:09:56+00:00",
-      "rss_summary": "Reliance Industries will pay the government ₹16,371 crore in two equal instalments in December 2026 and April 2027, ending its long-running gas dispute through court-mediated settlement",
-      "hinglish_title": "RIL aur ONGC ka gas vivad khatam, April 2027 tak Rs 16,371 cr degi Reliance",
-      "explanation": "Reliance Industries ne ONGC gas migration dispute ko court-mediated settlement ke zariye suljha liya hai. Settlement ke tehat RIL sarkar ko kul Rs 16,371 crore ka payment karegi. Yeh raqam December 2026 aur April 2027 mein do barabar instalments mein chukayi jayegi."
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "Volume shocker: HPL Electric zooms 36% in two days; hits 4-month high",
-      "link": "https://www.business-standard.com/markets/news/volume-shocker-hpl-electric-zooms-36-in-two-days-hits-4-month-high-126121100515_1.html",
-      "published": "2026-12-11T08:09:28+00:00",
-      "rss_summary": "Till 01:07 PM on Friday, the average trading volumes on the counter jumped an over 10-fold with a combined 36.97 million shares changing hands on the NSE and BSE.",
-      "hinglish_title": "HPL Electric 2 din mein 36% chada, trading volumes mein 10 guna ka uchhal",
-      "explanation": "HPL Electric ke share mein bhari trading activity dekhne ko mili aur stock 2 din mein 36% uchhal kar 4-month high par pahunch gaya. Friday dopahar tak NSE aur BSE par combined 36.97 million shares trade hue. Is counter par average trading volumes 10 guna se bhi zyada badhe hue paye gaye."
     }
   ]
 }
