@@ -1,6 +1,86 @@
 {
-  "updated": "2026-12-11T01:56:34.929270+00:00",
+  "updated": "2026-12-11T03:33:21.603028+00:00",
   "items": [
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Gift Nifty Signals Weak Opening for Sensex, Nifty - HDFC Sky",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSktpaE5FaVZGSEd6TVdkWmxXTmwyYkVkVDM2LS1RZE5idC1nTXBubDAtRlVnWWdIZFR0emhvM296WUZPeERCRGF2Q0kzb052VWhhazRicU5hWURGNHJHeW9WdU02QTNIMWVqZ1RSckJnQ1czTHZHRzZNcFVnRUozQXJQcy1QaHF6QVZvUlRlOGtReEsxdm1yTXNqbEZuZVpXcmVRWGRzODNYazBxalZ3dlhiUDdkSFU?oc=5",
+      "published": "2026-12-11T03:17:56+00:00",
+      "rss_summary": "Gift Nifty Signals Weak Opening for Sensex, Nifty &nbsp;&nbsp; HDFC Sky",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Stock Market LIVE: GIFT Nifty slumps 200 pts; Asia markets slide as selloff in tech shares deepens",
+      "link": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html",
+      "published": "2026-12-11T02:47:41+00:00",
+      "rss_summary": "Sensex Today | Stock Market LIVE Updates, Friday: The GIFT Nifty indicated that the Nifty50 may open sharply lower amid negative global cues. Asian markets were trading sharply lower",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Oil prices fall after US House vote to curb Iran war, Netanyahu ouster",
+      "link": "https://www.business-standard.com/markets/commodities/oil-prices-fall-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-126121100092_1.html",
+      "published": "2026-12-11T02:31:54+00:00",
+      "rss_summary": "Brent crude slipped 1.29% to $89.02 a barrel and US WTI fell 1.44% to $80.73, with both benchmarks on track for weekly losses of nearly 3%",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Oyo parent PRISM allots ₹1,507 cr shares to anchor investors ahead of IPO",
+      "link": "https://www.business-standard.com/markets/ipo/oyo-parent-prism-allots-1-507-cr-shares-to-anchor-investors-ahead-of-ipo-126121100017_1.html",
+      "published": "2026-12-11T02:30:42+00:00",
+      "rss_summary": "LIC and Singapore government among anchor investors allotted 1.16 billion shares at ₹13 apiece; PRISM aims to raise $360.25 million at a valuation of up to $2.5 billion",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Tech charts, derivatives data hint at bearish bias for Nifty: Analysts",
+      "link": "https://www.business-standard.com/markets/news/tech-charts-derivatives-data-hint-at-bearish-bias-for-nifty-analysts-126121100090_1.html",
+      "published": "2026-12-11T02:11:59+00:00",
+      "rss_summary": "Neel Parekh, Derivatives Analyst at SAMCO Securities says that the derivatives data suggests key support for Nifty at 25,500; below which the analyst fears the index could slide towards 25,200 levels.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Stocks to watch: SAIL, Adani Green, DCB Bank, AU SFB, Gland Pharma, Ola",
+      "link": "https://www.business-standard.com/markets/news/stocks-to-watch-sail-adani-green-dcb-bank-au-sfb-gland-pharma-ola-126121001502_1.html",
+      "published": "2026-12-11T01:58:00+00:00",
+      "rss_summary": "Stocks to watch today: Shaun William Calvert has resigned as the Chief Operations Officer (COO) and Senior Management Personnel (SMP) of Ola Electric.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "OYO IPO hits D-Street: Should you bid for ₹3,350-cr offer? Analysts answer",
+      "link": "https://www.business-standard.com/markets/news/oyo-ipo-hits-d-street-should-you-bid-for-3-350-cr-offer-analysts-answer-126121000664_1.html",
+      "published": "2026-12-11T01:56:08+00:00",
+      "rss_summary": "OYO IPO is priced at ₹12 to ₹13 per share. The entire IPO is a fresh share sale, and the proceeds raised will be received by the company.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Is the worst over for gold, bitcoin? Chris Wood of Jefferies answers",
+      "link": "https://www.business-standard.com/markets/news/is-the-worst-over-for-gold-bitcoin-chris-wood-of-jefferies-answers-126121100089_1.html",
+      "published": "2026-12-11T01:52:21+00:00",
+      "rss_summary": "The next Bitcoin halving is expected to occur around April 2028. The pre-halving period, Wood said, has historically been positive for the price.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
     {
       "category": "Markets",
       "source": "Google News India Markets",
@@ -12,6 +92,16 @@
       "explanation": "December 11 ko stock market ki chaal ko prabhavit karne ke liye paanch zaroori factors samne aaye hain. In factors mein Gift Nifty, tech stocks ki girawat aur gold prices ka rukh shamil hai. Ye cheezein Sensex aur Nifty 50 ko drive kar sakti hain. Zyada details ke liye original report dekhein."
     },
     {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Stock market outlook today, 11 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQU3hrcmtucWw5ai12VVJuMEYtZzhCZDZfT2RrVFgwUUFQdFNaWkdvbFBlMFhvcFhQT05CSXRncEk5cDRxb2k3UU5kRld2QmJzQ2l4UXg3ZE9Ka1NXcG5DSDZ1MEM4MUJqWFliRmxqNDhvUS1CMGtZYzN3WVpqdFRKSzAwUjQtSWN6aE9wVW1SSFlhWXhVYVpHcVd0QktaWjNfLXV5RkpveXBTSTNscGxwdEgxbUNNT3pLVXdLeWlzYVA1Z3pUMmRfSDNiSklBQmlYamo0RDdQVWpObmY5TVR0ZWVjSUhteWhYaHczZ1p5Ynd6N3JqeHFqTmtDVURVZlNqUlI1c28wWmpZd9IBjwJBVV95cUxNSWo1Y1cyTVVVZ043T2JCN0FzZndxU1lyV05hU0dWZHdLTXdjRmZPVi1sU0xvZ2pqRDJ0RkVmWEtIRXdWc1dHb3FldV83bzJQX2RJaXJnSXlrNUxMVmdFWEN5X3VHcTZSVFlCMEx4M015TDFndkV6MUJXMVZvWkdTc3FxXzJWWXk0S0RVb1NTM1N0b3hNcHRhblhaMnNiMEhlbldIZGFGelg4aFpRNDF1R0JVVjFfWDZFZEZ4c0VHWFREZGxRc00xVG40YW5HMmFQbkhlajZCbzNnTjkzQ1lSWFVydXNNRXR5Y1hWa3FSV3BieEEzaGdoUWlNZXFRd0dOeFlsS19LZjlFQThXN3Vv?oc=5",
+      "published": "2026-12-11T01:09:53+00:00",
+      "rss_summary": "Stock market outlook today, 11 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues &nbsp;&nbsp; Livemint",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
       "category": "Companies",
       "source": "Business Standard Companies",
       "title": "Shravin Bharti Mittal's Unbound leads $30 million Series C round in TBX",
@@ -20,6 +110,16 @@
       "rss_summary": "Corporate banking infrastructure startup TBX, formerly TransBnk, will use the funds to scale its trade finance and commercial cards businesses and expand into the US and Middle East",
       "hinglish_title": "Shravin Bharti Mittal ki Unbound ne lead kiya TBX ka $30 million funding round",
       "explanation": "Corporate banking infrastructure startup TBX, jise pehle TransBnk kaha jata tha, ne $30 million ka Series C round raise kiya hai. Is round ko Shravin Bharti Mittal ki Unbound ne lead kiya hai. TBX is funding ka istemal apne trade finance aur commercial cards business ko badhane ke liye karegi. Saath hi company US aur Middle East ke markets mein expansion karne ki yojana bana rahi hai."
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Stock Market Today: All You Need To Know Before Going Into Trade On Dec 11 - NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTzFZUEN0U0FOV1FGQnB1ZmVkU0NseERGa1M5RUs0NjZDTWNoY3NYWUZOUmhmLS1GSzByVFVKcnRUczZpQ19CX1pnbVBzMk9obXVPM2RRaElKVWhrVUNkby13SFN5aDVtZUZjajRaX0hTWGRKWVpwQmNTemVsM2VHUm4xNGc4M2FZNG1uZUp0V0NPVWZFc3JHN2xaQ0pXZjhWcGdFekl5eGpRWmdqVFpn0gG3AUFVX3lxTE9RS29VNTB0b004VTI1ck9Ca0V6YUtjMjk1R04wNFdLNnl6ZGNJQ1VKb1NxOWlZU2NOUy1ERjVkMm11WGNNZkVqamNpeFhqeEdJS0hFS2JhemRhb2s4S0lTLWh6WG1LQm1tV2EwVm9teFhQYTAyT2o0emNkdUdpaV9Fek5wRzE0bUtXb3cyb3FXQjA4VGs1VlIwdV81eHZMOHB5ZnpMcWpNbWNCUWVRRDRlMnBHbnNjcw?oc=5",
+      "published": "2026-12-10T23:30:01+00:00",
+      "rss_summary": "Stock Market Today: All You Need To Know Before Going Into Trade On Dec 11 &nbsp;&nbsp; NDTV Profit",
+      "hinglish_title": "",
+      "explanation": ""
     },
     {
       "category": "Markets",
@@ -60,6 +160,16 @@
       "rss_summary": "The consumer appliances maker allocated shares to 38 anchor investors, including Fidelity, BlackRock and SBI Mutual Fund, at ₹127 apiece, the upper end of its ₹120-127 price band",
       "hinglish_title": "Atomberg Ne IPO Se Pehle Anchor Investors Se Jutaye ₹596.41 Crore",
       "explanation": "Consumer appliances banane wali company Atomberg ne apne IPO se theek pehle 38 anchor investors se ₹596.41 crore jutaye hain. In investors me Fidelity, BlackRock aur SBI Mutual Fund jaise bade naam shaamil hain. Company ne shares ₹120-127 price band ke upper end yaani ₹127 per share par allocate kiye hain."
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Sensex jumps 422 points, Nifty reclaims 26K mark on buying in IT, banking shares - cfo.economictimes.indiatimes.com",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOWpObDlFNWxtTXNEZlFXOTNSMUctNkY0am1GMTh6MmFOUDlyWm4zQzVOano1V0x5WTk1aXlRX0hBelJWMzBldDFTQnNhWld4c0RjQ25aQVNVQVM1TnVVOXhCQThlLV96R3JLZy1ZY1BtaTlRclRQOGs2OXpzbFJqWVoyeV9faG1hZ1oxZWJGWlJfVC1nUUVzOThybm5kelVUZnRjYkdQc2QxNXNZbkZ3dXFPNERvblVqUHQ5dW5yVlMyaklNeWNWa2JrQnBPazTSAdQBQVVfeXFMTzZaWjZVeFhOMWpIRENoclhjOXo1ODVxcVNNUXRCem9PQ2FiX0FJNmk2MTZYNHZ5SUUxRlA4cXN1NENWOUdTV01sN0Y4UUlIM2JnV1I2eS0wbUt2dzExUWpHUzVaWXhVb0VKdG9qall4TE41ZTdtVGp3NTRNeEtTUGx0SHB0QlRXTm5QYkhHMHBIWGFBekVNdUpBVUFoUmF3LW5fOUlyZFF5bjhjVDBDbElQUFdLTmJrV0pxTGhGTTVRNER0VlhnRG1mS3E1eTlKbmRaM2c?oc=5",
+      "published": "2026-12-10T17:06:46+00:00",
+      "rss_summary": "Sensex jumps 422 points, Nifty reclaims 26K mark on buying in IT, banking shares &nbsp;&nbsp; cfo.economictimes.indiatimes.com",
+      "hinglish_title": "",
+      "explanation": ""
     },
     {
       "category": "Companies",
@@ -264,16 +374,6 @@
     {
       "category": "Markets",
       "source": "Google News India Markets",
-      "title": "Sensex sheds 672 Points: How the US Fed rate hike hit Dalal Street - The Week",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQlV6aWMzYm1GWWJOclRUVFU2ZS1ldVZsOHJQODZzMUVUdWFhOWlURmIzcDBxXzdEckkwRzRBQXphd2N1bXdJUkNic0RrSy1BNWhPMkExZkJUSXAtT3R4UjVDcGp3RGZ1Z3pVWDBYR09LTC1aX21DVXVsbHJpelhlTU1kcnI5YlZpZlFNaW1IX09XckEzT1hMTUVQakNValBidFlwVjRJZEE2OU1YMThmT0RiYW52c3huWWfSAb8BQVVfeXFMTkpkQlFCTDRWN3lFbTVzZGF3aUZmWTlaSDMwYnk4bFBqZHpSRy1ITW1Ua045bDdPZTJrLUtjajgzdkN0aEZTS3p2UUF2eXRxWGlxU3lXU0Z2cGR4RnQwX2pyNklKdWRMX1NZbW5OdUQ0QldTUVNlWUZpZElGNElEcTE0SDdXQXJJSF92RFFCcjZjRHJwTi1kS2hET3BMaHc5T0k3bzNCTTNvYkZDY2sxcl9aSWNwUmxEa3BTOWdza00?oc=5",
-      "published": "2026-12-10T11:06:58+00:00",
-      "rss_summary": "Sensex sheds 672 Points: How the US Fed rate hike hit Dalal Street &nbsp;&nbsp; The Week",
-      "hinglish_title": "Sensex 672 Points Fisla, US Fed Rate Hike Ka Dalal Street Par Dikha Asar",
-      "explanation": "US Federal Reserve dwara interest rates badhaye jaane se Dalal Street par bhari dabaav ban gaya. Sensex 672 points tutkar band hua. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
       "title": "Stock Market Today Highlights, December 10: Sensex tumbles 673 points, Nifty snaps 4-day rally as Fed's hawkish stance weighs - BusinessLine",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMVNyTzJBWURJT2poRWhMektEUE43dTFZdzZzdU9fYnptSTg5VU1ldTVCS2F6c0VtTEZoYlFmYXhSZlltS1Ata1hIaExvZG1BVUJBYjc2cGhsaGlNUHVpa1h5X0ZQUmE0aEpSanE5b2t1SVhvZlpNV3lYc0FYbFZkS1R5dW9HSmJpRmRhZGJOQ1pyUXhQeG1FSUI3a29WRk9KNjhQZ1MzSG9fVnkwaldyRXpsUnB2c2IxS2ZaVWgtTHl3UEU3bFJN0gHOAUFVX3lxTE5Qa1BvajhlTG1hdzBRcFpndHVZSWFPUnhoYVozbnVzR3JsdVdfQzd3R0M1aHZyZnNhNmNTRjd2MDllUmJ6RUQtMllPM0lSWG5yMS11OGdVMzd2SFFRS0JDYTVrZUVEeEVsczJwVlJwbnNvWXA4QUNuc1dScFRnQzlWdmJCVEhhd2VmNDNobHFsX2huMjFoOElsOTJaWEUwbHZFRFBtR2JyME5tRTFKMlBZT25FMVBteWt0aEVDNk9LbjYwbFV4MEw2ek03RUZ3?oc=5",
       "published": "2026-12-10T11:03:10+00:00",
@@ -300,106 +400,6 @@
       "rss_summary": "The tribunal held that a person facing an ex parte interim order is entitled only to documents relied upon by Sebi at that stage, as the investigation remains ongoing",
       "hinglish_title": "IndusInd Bank Mamle Me SAT Ne Khurana Ki Wider Documents Access Ki Yachika Kharij Ki",
       "explanation": "Securities Appellate Tribunal ne IndusInd Bank probe case me Khurana ki wider documents mangne wali plea ko reject kar diya hai. SAT ne kaha ki ex parte interim order jhel rahe vyakti ko sirf unhi documents ko lene ka haq hai jin par Sebi ne us stage par rely kiya tha. Tribunal ne yeh bhi spasht kiya ki mamle ki investigation abhi jaari hai."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Closing Bell: Nifty below 25,750, Sensex sheds 673 pts; IT, metal, media top drag - Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQU3NIWGxGVWdlQWg1ZFFFSm1TN0FqcXEyZXJZaHMzRkV1VjJaYkJ4OTlXcXhFeHRDeGNrRzlrWW9rWEhGbHVlVjRvZ1d3QVk3UWF4YmVkekRxamF6dUVaQzZMMlVSSFY1NC1GeXlkejdaZVZQMXV6RWJiZXpHZVJCMmt0ODByNEl1OENxaFZVbTc2Z2Jfc2lmVTRlYk9kc1hMc1ZnUnJCMUNDN2dyS1hnelV3MVFBY1l2WjlGemJqbjNkSVJZRWNLb3R4Y3pTR21SdmF4YzdFUmU3LWpwMnMxTmw1UHQ1XzRzaWktNUlzRDRRYmFZLWcxanJ4WjFFWTJzcXVnWmNSRmRWWEZsMzVGalFVRXFzcXQ1TDJqZmFpUzV5WHfSAagCQVVfeXFMT21yQlB4LXNzbU9FMU1Zd3RqSWVsbldNOG4yOUk2NXFOQVNEQU9TUG9fbi1BWXEyaWY0emdmLUsxUDlPb0REVFFYVTdabjROSGRUMm5HSVBwY2ZnSVI4VnFxM2VITEN0Q2pYNk1tUHBrVG1kNXUzTi1pUk5hVHRtbXNXZzNyMGEyV3dYNjhTMU8xa2lGN1pYMlBuR1hhTVVwT3Q3UndmRXhUWldSckdkR0o3ZFFHdUN6Rk82X2RpYjVDeEV6dmpZRDdWdkd0Rjg4UTB0ZWRkbEtnZHUxdURBODNEUDlJYVNaZWwyMXpUdnhJc2ozOVpWX3o3eE9kMFRDTUttUldIMHdNbzdlUlRFX0ZoZmJhMGFQS21wOWJ1aTcxRDBmV0xnN0U?oc=5",
-      "published": "2026-12-10T10:50:34+00:00",
-      "rss_summary": "Closing Bell: Nifty below 25,750, Sensex sheds 673 pts; IT, metal, media top drag &nbsp;&nbsp; Moneycontrol.com",
-      "hinglish_title": "Closing Bell: Nifty 25,750 Ke Neeche Band, IT Aur Metal Stocks Me Bikwali",
-      "explanation": "Trading session ke aakhiri ghante me Sensex 673 points girkar band hua aur Nifty 25,750 ke level ke neeche close hua. Market ko neeche laane me IT, metal aur media sector ke shares ka sabse bada haath raha. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Companies",
-      "source": "Business Standard Companies",
-      "title": "Blue Dart targets doubling revenue in 5-6 years on rising demand: MD",
-      "link": "https://www.business-standard.com/companies/news/blue-dart-targets-doubling-revenue-in-5-6-years-on-rising-demand-md-126121000816_1.html",
-      "published": "2026-12-10T10:46:35+00:00",
-      "rss_summary": "The logistics company expects surface transportation to outpace air cargo growth, while manufacturing, electronics and pharmaceuticals drive demand over the next few years",
-      "hinglish_title": "Blue Dart Ka Agle 5-6 Saalon Me Revenue Double Karne Ka Target",
-      "explanation": "Logistics company Blue Dart ne aane wale 5 se 6 saalon me apna revenue double karne ka lakshya rakha hai. Company ke MD ke mutabiq unhe surface transportation me air cargo se zyaada tezi aane ki umeed hai. Saath hi manufacturing, electronics aur pharma sectors agle kuch saalo me company ki demand badhane me ahem bhumika nibhayenge."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Sensex Today Plunges 672 Points | Nifty Below 25,750 | 3 Reasons Why Indian Share Market Is Falling - Equitymaster",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTnVITkM2b3Nnb3RseEFCdUpya1FEMl96RGpHUjhMZGVSMEFESzRwZjQ1bUpzajV5SFV6aENBdzdyY244RUx4WnA3OG9QNUN4MUdocEZldkludUdUTmRZelRTODVBdGFLcDV4Sm1QU0FXaS00U2pZcXFHVXFzLXZSeEZyRF9aeEVSUFNBSS1kQlZWNUpMSzNOdEMzWkpJemFTaGk4c1JCTU1iU010WHkwNTJOLWMwb0VCOGZBUWxRbm1jcDBSQjNpZmlBZmQwVklNczItQmZCQzI3U0xKMjRzZVZvVmxiQnd3Nk1MTHZn?oc=5",
-      "published": "2026-12-10T10:44:29+00:00",
-      "rss_summary": "Sensex Today Plunges 672 Points | Nifty Below 25,750 | 3 Reasons Why Indian Share Market Is Falling &nbsp;&nbsp; Equitymaster",
-      "hinglish_title": "Sensex 672 Points Gira, Nifty 25,750 Ke Neeche Aaya",
-      "explanation": "Indian share market me aayi tez girawat ke dauran BSE Sensex 672 points toot gaya. Nifty index bhi girawat ke sath 25,750 ke niche close hua. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Market wrap, Dec 10: SENSEX declines 673 pts, NIFTY50 ends at 25,719 as IT, metal stocks drag; RIL dips 3% - Upstox",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSTd4S0xtdVNqYkNwUDBJekoxVlV6M1JueGtSUWxJbTFJVmNIaUFZbThqak13UG91VHA4eGZQMWZfSExoMDJyWHZBcnFQVVJXTFRlSE1rcVJIRnlPcDUwZDRkNUptdVEtWVdYM1c0aDVtTWFjVWRsZ2pnNE9RV2dxOU42M2t4MzJTS01Ca3NiTk9PWW9fcHd2YS1HU1liWGl5VXVnd0NwcGRMdmhFR21LVThwMWZSYmFGZ1pXZDVhWFBwRERxR0hNWDRpcVBZUF9ZenFjSUs2SnNEOVhVWDBDLWs3cFIxQWFoRjVPUmVtUGV0Zw?oc=5",
-      "published": "2026-12-10T10:27:59+00:00",
-      "rss_summary": "Market wrap, Dec 10: SENSEX declines 673 pts, NIFTY50 ends at 25,719 as IT, metal stocks drag; RIL dips 3% &nbsp;&nbsp; Upstox",
-      "hinglish_title": "Market Wrap: IT Aur Metal Stocks Ke Girne Se Nifty 25,719 Par Band, RIL 3% Fisla",
-      "explanation": "10 December ke trading session me Sensex 673 points toot gaya aur Nifty 50 girkar 25,719 ke level par band hua. Is dauran IT aur metal stocks me sabse zyada girawat dekhi gayi. Heavyweight stock Reliance Industries (RIL) me lagbhag 3 percent ki kami aayi."
-    },
-    {
-      "category": "Economy",
-      "source": "Business Standard Finance",
-      "title": "Health insurance: Remember to check company's claim settlement record",
-      "link": "https://www.business-standard.com/finance/personal-finance/health-insurance-remember-to-check-company-s-claim-settlement-record-126121000773_1.html",
-      "published": "2026-12-10T10:27:35+00:00",
-      "rss_summary": "Given that health cover is a must-have, it is always a good idea to check the settlement history of your provider, given rising instances of consumers being caught between the hospital and the insurer",
-      "hinglish_title": "Health Insurance Kharidte Waqt Company Ka Claim Settlement Record Zaroor Check Karein",
-      "explanation": "Health cover lena sabhi ke liye zaroori hota hai, lekin policy lene se pehle provider ka claim settlement record check karna faydemand hota hai. Aajkal aise mamle badh rahe hain jahan aam consumers hospital aur insurance company ke beech phas jaate hain. Isliye settlement history dekh kar hi sahi decision lena chahiye."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Nifty, Sensex close nearly 1% down as hawkish US Fed outlook weighs on investor sentiment - ANI News",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONmJnYnlUOG1XOW96YTJVelRUZnpxVUEtNV9ERlhyeWYzeVRXR0cxV2VLVWYyRjRIaXRKeDZ5dTljUzlKWGxpc0R6UUZrZl84TGh6aW9XOENMbUo4S0NaWGtnYnpwc2FDZVBBLUZ6NnpFLTl1YV9xU1k0VktvNVpWanhGZkRIQWpUMUdJT0Y5dFUzR2Q2eENYMUoyaW1KTWZ2SEJEVUU5UWNIVlJfanltNjVkZTI4elRMZGZLVUFoaG1hNF8tR3NLTXRudlRzR2xlaDNIaDdn?oc=5",
-      "published": "2026-12-10T10:25:00+00:00",
-      "rss_summary": "Nifty, Sensex close nearly 1% down as hawkish US Fed outlook weighs on investor sentiment &nbsp;&nbsp; ANI News",
-      "hinglish_title": "US Fed ke hawkish outlook se Sensex aur Nifty lagbhag 1% fisle",
-      "explanation": "Bazaar mein US Fed ke hawkish outlook ki wajah se investor sentiment kamzor hua hai. Iska asar Nifty aur Sensex par pada aur dono indices lagbhag 1% girakar band hue. Market mein investors cautious nazar aaye. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Companies",
-      "source": "Business Standard Companies",
-      "title": "Signature Global wins bid for 190 acres land in Delhi for ₹1,284 crore",
-      "link": "https://www.business-standard.com/companies/news/signature-global-wins-bid-for-190-acres-land-in-delhi-for-1-284-crore-126121000712_1.html",
-      "published": "2026-12-10T10:24:29+00:00",
-      "rss_summary": "Signature Global has won a bid to acquire 190-acre land parcels in Delhi for Rs 1,284 crore, and will develop mid-income housing projects on these plots with an estimated revenue of around Rs 22,000 crore. In a regulatory filing on Thursday, Signature Global informed that it has \"emerged as the successful bidder for approximately 190 acres of land parcels in West Delhi L-zone sectors 3 and 4, at a combined bid valued at Rs 1,284 crore\". These land parcels offer a potential saleable area of 13-14 million sq ft and an estimated revenue of \"Rs 20,000-22,000 crore\", it added. The 190-acre land parcels, a mix of contiguous tracts and smaller standalone parcels, fall within Land Pooling Zones L and K-I in West Delhi, which form part of Delhi's land pooling framework for planned urban development. Signature Global founder and Chairman Pradeep Kumar Aggarwal said, \"We have always seen strong potential for growth in Delhi, and the successful bid opens the gateway for us in Delhi. Having bui",
-      "hinglish_title": "Signature Global Ne Delhi Me 190 Acre Zameen Ki Bid ₹1,284 Crore Me Jeeti",
-      "explanation": "Signature Global ne West Delhi ke L aur K-I land pooling zones me lagbhag 190 acre zameen ₹1,284 crore ki bid laga kar jeet li hai. Company in plots par mid-income housing projects develop karegi jinse lagbhag ₹20,000 se ₹22,000 crore ke revenue ka anuman hai. Is project me 13 se 14 million sq ft ka saleable area nikalne ki umeed hai."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Sensex Today | Nifty 50 | Stock Market Highlights: Sensex tumbles 694 pts, Nifty ends below 25,750; RIL, JSW Steel fall 4% each - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQY3Rtd0dDeEdfSFMtcjVRYUptRHltZ0NkV2NzSlBNNUVQYjBPUmlvMmFpVnE1Ym91SV91MHpPcVJnbzA5Z2VvSUJXTmlYTTg0VkFwTHNMUnVLYzNINlloTkV6eG1NbDRPTWU4UXJxaDJEMzJLTEFFajg1cmN6SGxjT0wwX1JYVXk2TzE4RXlBcGhVNVJ3ZDBhVWp3LUZvcV8xT05BU0V3bzdzSE1NaDR0R3NRMFotVGhVSG9YeXNWcUlteXU1cTlXajZEbUlWX041MjVacnYzc01uVlVQT0VZYXB0MWdkQTlUeC1OZ1FvZVQ4RXBhM0tZSVh3NkJNUW5fNUNsc29kNmFUY3dtbE5z0gGUAkFVX3lxTE04ZkZ5SVhUNXB6THk2T0EzcDBXNnlHdkdCRWoyVlJGVW1tUWJ6ZUVncXlZVFlvTGE2ZkU2blFZN2dOcWo4NWtCTVBKWjg5Sk1DQ3NYNmlCZ3p4MVMzY1BCcDZvaHZlQjdZa05oeU0zcW00Z2dmdG1meURtOWlobFA0SzZQekRXOVBDcnBQOUQ3ZlNrZ2VMVkJaaWx5TnpUa2JsREtKb0lNTWRRWEY4ZVgxUmJROEs3RWp6dWcxX1JIaXBybkV3dnEwUG5aOFZBeEdxd0ZUb3RCWng0QVNUbEttOE9ZeEY3VXlnRjIzQ1hMVUhuVVBmdzhFZVNSMWVNc0d1UDNlMmR1eDVib1l4eEJ3S3RZaA?oc=5",
-      "published": "2026-12-10T10:22:22+00:00",
-      "rss_summary": "Sensex Today | Nifty 50 | Stock Market Highlights: Sensex tumbles 694 pts, Nifty ends below 25,750; RIL, JSW Steel fall 4% each &nbsp;&nbsp; The Economic Times",
-      "hinglish_title": "Market Crash: Sensex 694 points toota, Nifty 25,750 ke neeche band",
-      "explanation": "Stock market mein aaj bhari bikwali dekhi gayi jisme Sensex 694 points tak fisal gaya. Nifty 50 bhi slip hokar 25,750 ke star se neeche band hua. RIL aur JSW Steel jaise bade stocks mein 4% tak ki girawat aayi. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Economy",
-      "source": "Business Standard Finance",
-      "title": "Dec 15 deadline for advance tax: Who must pay 75% & who is exempt?",
-      "link": "https://www.business-standard.com/finance/personal-finance/dec-15-deadline-for-advance-tax-who-must-pay-75-who-is-exempt-126121000746_1.html",
-      "published": "2026-12-10T10:11:49+00:00",
-      "rss_summary": "Missing the deadline could cost you 3% interest on the shortfall. Check how much you owe, who is exempt and how to pay",
-      "hinglish_title": "Advance Tax: 15 December hai aakhri tareekh, 75% tax bharna zaroori",
-      "explanation": "Advance tax pay karne ke liye 15 December ki aakhri tareekh tay ki gayi hai. Is dauran eligible taxpayers ko apna 75% advance tax bharna hota hai. Agar aapne yeh deadline miss ki, toh shortfall par 3% tak interest lag sakta hai. Isliye check karein ki aap par kitna tax banta hai ya aapko chhoot mili hai."
-    },
-    {
-      "category": "Economy",
-      "source": "Business Standard Finance",
-      "title": "7 banks hike FD rates: General investors get up to 7.50%, seniors 7.75%",
-      "link": "https://www.business-standard.com/finance/personal-finance/7-banks-hike-fd-rates-general-investors-get-up-to-7-50-seniors-7-75-126121000718_1.html",
-      "published": "2026-12-10T09:54:41+00:00",
-      "rss_summary": "Deposit rates revised following the RBI's December policy move, with several offering higher returns on special tenures",
-      "hinglish_title": "7 banks ne badhayi FD rates, senior citizens ko 7.75% tak return",
-      "explanation": "RBI ke December policy move ke baad 7 banks ne apni fixed deposit rates mein badhotri ki hai. Iske mutabiq aam investors ko 7.50% tak aur senior citizens ko 7.75% tak ka interest mil raha hai. Banks ne kuch special tenures par zyada return dene ke liye rates revise kiye hain."
     }
   ]
 }
