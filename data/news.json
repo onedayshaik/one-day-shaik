@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-11T00:05:18.491985+00:00",
+  "updated": "2026-12-11T01:56:34.929270+00:00",
   "items": [
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Stock Market Today: Gift Nifty, Tech Stock Rout To Gold Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 11 - NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRW94cXRQdkVUMnk4OWVjSjNPQjd6dXVzdXRqbmh3ZktKNk45VWE1bkNvTVZETHZzaUswSU1TTHltYTlodTNJeFlwZ1JkT1laVG0tNk9lYjRQQXRGbmtoYWhLbVNyLU5xVXd6R2xpOFQyLXBFa2RidkNNTW1MbmQ5TEQ5Q0pTZ0JDclhmN3E2NXFOWS16d1lQSl9FTWQtbzh3SGVfN3EwOXc4UjM4Q1BPZ1g1RGhnVkN1S2FDa1FFUGdNYktwWjZjTU5vR2tWbEFFVmpiaHVsaDM1TklTdllTUU9ib0VWQnRuQmpNQ3BkckxJbE9oR1NtaDRRc9IBgwJBVV95cUxNNHY4NVFQaDhxMTh0Vl82NkRsZVBKSGJBTW5sV1ZVbWc1a2Yxb3dqb0FyRFh5dGU2Uk83eHZjeVN1bEJ4N3RvQlhFVUg4enhPMzB5OE5BTHZLemdNRHhUTnBPTmlFN0ZSU05LQ0dxZ2xYVXZYQlBJdktaMTR0NWFJcEhDQm5PeWxJWGJUMy1KeUc0UkRtWTRyUHhFbjNGSnlaQ1BxakthWUFBUUpONGVGTVJXbVI1UWd2MDJaamJRQ0piVTc4Nk5fazgxeTZmSDFuQm55LUVXbXNsLVBNbjg3VkdPVV9zMGhYclJaNWFzaDBfWm9KX1FCTmljSzYzR2o2ODVN?oc=5",
+      "published": "2026-12-11T01:24:19+00:00",
+      "rss_summary": "Stock Market Today: Gift Nifty, Tech Stock Rout To Gold Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 11 &nbsp;&nbsp; NDTV Profit",
+      "hinglish_title": "December 11 ko Sensex aur Nifty par asar daalne wale 5 bade factors",
+      "explanation": "December 11 ko stock market ki chaal ko prabhavit karne ke liye paanch zaroori factors samne aaye hain. In factors mein Gift Nifty, tech stocks ki girawat aur gold prices ka rukh shamil hai. Ye cheezein Sensex aur Nifty 50 ko drive kar sakti hain. Zyada details ke liye original report dekhein."
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "Shravin Bharti Mittal's Unbound leads $30 million Series C round in TBX",
+      "link": "https://www.business-standard.com/companies/start-ups/shravin-bharti-mittal-s-unbound-leads-30-million-series-c-round-in-tbx-126121001523_1.html",
+      "published": "2026-12-11T00:35:29+00:00",
+      "rss_summary": "Corporate banking infrastructure startup TBX, formerly TransBnk, will use the funds to scale its trade finance and commercial cards businesses and expand into the US and Middle East",
+      "hinglish_title": "Shravin Bharti Mittal ki Unbound ne lead kiya TBX ka $30 million funding round",
+      "explanation": "Corporate banking infrastructure startup TBX, jise pehle TransBnk kaha jata tha, ne $30 million ka Series C round raise kiya hai. Is round ko Shravin Bharti Mittal ki Unbound ne lead kiya hai. TBX is funding ka istemal apne trade finance aur commercial cards business ko badhane ke liye karegi. Saath hi company US aur Middle East ke markets mein expansion karne ki yojana bana rahi hai."
+    },
     {
       "category": "Markets",
       "source": "Google News India Markets",
@@ -186,20 +206,10 @@
       "source": "Business Standard Markets",
       "title": "Equity MF inflows fall 79% to 42-month low as redemptions hit record high",
       "link": "https://www.business-standard.com/markets/mutual-fund/equity-mf-inflows-fall-79-to-42-month-low-as-redemptions-hit-record-high-126121001030_1.html",
-      "published": "2026-12-10T12:28:36+00:00",
+      "published": "2026-12-10T12:28:29+00:00",
       "rss_summary": "Equity mutual fund inflows fell to ₹6,929 crore in November as fresh investments declined 14 per cent and redemptions surged to a record ₹49,156 crore amid a market rally",
       "hinglish_title": "November Me Equity Mutual Fund Inflows 79% Gira, Redemptions All-Time High Par",
       "explanation": "Equity mutual funds me aane wala nivesh November ke mahine me 79 percent girkar ₹6,929 crore par aa gaya, jo pichle 42 mahino ka sabse nichla level hai. Fresh investments me 14 percent ki kami dekhi gayi. Market rally ke beech profit booking ke chalte redemptions record ₹49,156 crore tak pahunch gaye."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Markets Tumble Amid Broad-Based Selling; Investors Lose Rs. 4.24 Lakh Crore - Hindusthan Samachar English",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTGRtNVBpTzJOai1zSUlXUDJxN2lwTnNkOFJKblVkTVdPNU0wRHZBNWpweTE4U3JLQjJOeUYzQjlYeklrOUV3RzhoOWhPQ05INzlna0UwWUdKd3JxVmstYk95S0FhQVMwajViX1FLZlRycmdWdDY1NFJaaGhFZ0x0M3RVaGwwZ2lhYy1vazY1WEE?oc=5",
-      "published": "2026-12-10T12:09:53+00:00",
-      "rss_summary": "Markets Tumble Amid Broad-Based Selling; Investors Lose Rs. 4.24 Lakh Crore &nbsp;&nbsp; Hindusthan Samachar English",
-      "hinglish_title": "Bazaar Me Bhaari Bikwali Se Investors Ke Dube ₹4.24 Lakh Crore",
-      "explanation": "Stock market me chaaron taraf se aayi tezi se bikwali ke chalte indices me bada drop dekha gaya. Is crash ke dauran investors ko lagbhag ₹4.24 lakh crore ka nuksan uthana pada. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Companies",
@@ -348,8 +358,8 @@
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONmJnYnlUOG1XOW96YTJVelRUZnpxVUEtNV9ERlhyeWYzeVRXR0cxV2VLVWYyRjRIaXRKeDZ5dTljUzlKWGxpc0R6UUZrZl84TGh6aW9XOENMbUo4S0NaWGtnYnpwc2FDZVBBLUZ6NnpFLTl1YV9xU1k0VktvNVpWanhGZkRIQWpUMUdJT0Y5dFUzR2Q2eENYMUoyaW1KTWZ2SEJEVUU5UWNIVlJfanltNjVkZTI4elRMZGZLVUFoaG1hNF8tR3NLTXRudlRzR2xlaDNIaDdn?oc=5",
       "published": "2026-12-10T10:25:00+00:00",
       "rss_summary": "Nifty, Sensex close nearly 1% down as hawkish US Fed outlook weighs on investor sentiment &nbsp;&nbsp; ANI News",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "US Fed ke hawkish outlook se Sensex aur Nifty lagbhag 1% fisle",
+      "explanation": "Bazaar mein US Fed ke hawkish outlook ki wajah se investor sentiment kamzor hua hai. Iska asar Nifty aur Sensex par pada aur dono indices lagbhag 1% girakar band hue. Market mein investors cautious nazar aaye. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Companies",
@@ -368,8 +378,8 @@
       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQY3Rtd0dDeEdfSFMtcjVRYUptRHltZ0NkV2NzSlBNNUVQYjBPUmlvMmFpVnE1Ym91SV91MHpPcVJnbzA5Z2VvSUJXTmlYTTg0VkFwTHNMUnVLYzNINlloTkV6eG1NbDRPTWU4UXJxaDJEMzJLTEFFajg1cmN6SGxjT0wwX1JYVXk2TzE4RXlBcGhVNVJ3ZDBhVWp3LUZvcV8xT05BU0V3bzdzSE1NaDR0R3NRMFotVGhVSG9YeXNWcUlteXU1cTlXajZEbUlWX041MjVacnYzc01uVlVQT0VZYXB0MWdkQTlUeC1OZ1FvZVQ4RXBhM0tZSVh3NkJNUW5fNUNsc29kNmFUY3dtbE5z0gGUAkFVX3lxTE04ZkZ5SVhUNXB6THk2T0EzcDBXNnlHdkdCRWoyVlJGVW1tUWJ6ZUVncXlZVFlvTGE2ZkU2blFZN2dOcWo4NWtCTVBKWjg5Sk1DQ3NYNmlCZ3p4MVMzY1BCcDZvaHZlQjdZa05oeU0zcW00Z2dmdG1meURtOWlobFA0SzZQekRXOVBDcnBQOUQ3ZlNrZ2VMVkJaaWx5TnpUa2JsREtKb0lNTWRRWEY4ZVgxUmJROEs3RWp6dWcxX1JIaXBybkV3dnEwUG5aOFZBeEdxd0ZUb3RCWng0QVNUbEttOE9ZeEY3VXlnRjIzQ1hMVUhuVVBmdzhFZVNSMWVNc0d1UDNlMmR1eDVib1l4eEJ3S3RZaA?oc=5",
       "published": "2026-12-10T10:22:22+00:00",
       "rss_summary": "Sensex Today | Nifty 50 | Stock Market Highlights: Sensex tumbles 694 pts, Nifty ends below 25,750; RIL, JSW Steel fall 4% each &nbsp;&nbsp; The Economic Times",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Market Crash: Sensex 694 points toota, Nifty 25,750 ke neeche band",
+      "explanation": "Stock market mein aaj bhari bikwali dekhi gayi jisme Sensex 694 points tak fisal gaya. Nifty 50 bhi slip hokar 25,750 ke star se neeche band hua. RIL aur JSW Steel jaise bade stocks mein 4% tak ki girawat aayi. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Economy",
@@ -378,8 +388,8 @@
       "link": "https://www.business-standard.com/finance/personal-finance/dec-15-deadline-for-advance-tax-who-must-pay-75-who-is-exempt-126121000746_1.html",
       "published": "2026-12-10T10:11:49+00:00",
       "rss_summary": "Missing the deadline could cost you 3% interest on the shortfall. Check how much you owe, who is exempt and how to pay",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Advance Tax: 15 December hai aakhri tareekh, 75% tax bharna zaroori",
+      "explanation": "Advance tax pay karne ke liye 15 December ki aakhri tareekh tay ki gayi hai. Is dauran eligible taxpayers ko apna 75% advance tax bharna hota hai. Agar aapne yeh deadline miss ki, toh shortfall par 3% tak interest lag sakta hai. Isliye check karein ki aap par kitna tax banta hai ya aapko chhoot mili hai."
     },
     {
       "category": "Economy",
@@ -388,18 +398,8 @@
       "link": "https://www.business-standard.com/finance/personal-finance/7-banks-hike-fd-rates-general-investors-get-up-to-7-50-seniors-7-75-126121000718_1.html",
       "published": "2026-12-10T09:54:41+00:00",
       "rss_summary": "Deposit rates revised following the RBI's December policy move, with several offering higher returns on special tenures",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Economy",
-      "source": "Business Standard Finance",
-      "title": "Fund Review : HDFC Small Cap Fund",
-      "link": "https://www.business-standard.com/finance/personal-finance/fund-review-hdfc-small-cap-fund-126121000709_1.html",
-      "published": "2026-12-10T09:48:04+00:00",
-      "rss_summary": "Fund Review : HDFC Small Cap Fund",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "7 banks ne badhayi FD rates, senior citizens ko 7.75% tak return",
+      "explanation": "RBI ke December policy move ke baad 7 banks ne apni fixed deposit rates mein badhotri ki hai. Iske mutabiq aam investors ko 7.50% tak aur senior citizens ko 7.75% tak ka interest mil raha hai. Banks ne kuch special tenures par zyada return dene ke liye rates revise kiye hain."
     }
   ]
 }
