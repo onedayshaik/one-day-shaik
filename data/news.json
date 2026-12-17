@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:42:47.108218+00:00",
+  "updated": "2026-12-17T23:56:11.092367+00:00",
   "items": [
     {
       "category": "Markets",
@@ -8,8 +8,8 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWcxV0JqM3pUQThEZ0lFT3M0Q01KTFZUaU5sYzN1cVc0aXpCNEhlN3l6dFpvUEUzVHF1ZmdxZlhJWU1ZWVhGalNuOXEyTTVTanM2c3g0UldFMEhsWlc4UkdmS2Vqa0E3OU52bG9mT3hqVHduUXFSVGljM3M1NlBCQlU1RWJnZDkzdzVCQ2tjVGtYMjEyM0xaamktY3JMaDM4N3NTWHZiblRkZUJoRVE?oc=5",
       "published": "2026-12-17T18:04:08+00:00",
       "rss_summary": "Sensex, Nifty end flat after sharp intraday swing; pharma, PSU banks offset IT slide &nbsp;&nbsp; The Indian Awaaz",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Sensex aur Nifty utar-chadhav ke baad flat band; Pharma aur PSU banks ne sambhala",
+      "explanation": "Share market mein sharp intraday swing ke baad Sensex aur Nifty flat band huye. IT sector ke stocks mein slide dekhne ko mili, lekin pharma aur PSU bank stocks ne is girawat ko offset kar diya. Report mein is trading session ke baare mein itni hi jankari di gayi hai. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Companies",
@@ -28,28 +28,8 @@
       "link": "https://www.business-standard.com/finance/news/govt-releases-climate-finance-taxonomy-to-boost-green-investments-in-india-126121701356_1.html",
       "published": "2026-12-17T15:49:02+00:00",
       "rss_summary": "The framework classifies climate-related activities into climate-supportive and transition-supportive categories to facilitate greater domestic and international capital flows",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Ahead of Market: 10 things that will decide stock market action on Friday - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdTZoWER0SmwwZjFlS3VFLTBfbS03SzNxLUpIeTZnbU1kay1vZUpabWMxaldLLUpJWnBCUlpaSS1UMWZCakRQbGpDQ0NPeWFtTDNQRnJ0TkswbURna20tXzhPSGduNFdKaFN3Y2JSSjRPdWV3UV9vbDJGel80dE5RMXY5MkZtMVhRLXNNQlFOLTVnT1poRUhXVGJmZU9BTHMybmp6bDVXLUE2cXZnUXFUNkFVRzllTjJQdVVBUzRtRFNWbC0xTGVpQzFMSHFUR29XR25vVGloRXFtZjU5VVhj0gHkAUFVX3lxTE82S1FhY2pNNXJ3Vy1qTF91cnczUkFZS2pxRjR4dk5TT2VhaWU0dDlZdVBaOFJhSHN5WUtmNDhjcVI4LXZYc0hhZFhodmdwZ29KUGVOQVBQTmU5VnQ0QlFkSmU1SklRSk8tMG52X3hDdlpldEc4QWtCSnJKUEFsb3ZqeFBsQi0xWDNENkV1R25xR2VDb3d5OUxVVlZ3elpJQ3pQcXY4UUV5cnhzOW1kX3JreEFucW9MVkZYQUZmYm1VMXgyempWbTBkYVQ5OWN5dVZfWXNPMmpObE8zMHhmNDBKZEhWdA?oc=5",
-      "published": "2026-12-17T15:45:11+00:00",
-      "rss_summary": "Ahead of Market: 10 things that will decide stock market action on Friday &nbsp;&nbsp; The Economic Times",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Aavishkaar India Micro Venture Capital Fund settles Sebi case; pays Rs 10.87 lakh - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNU1BTYVRMZkM3Q0NKX0Y2LTBMSHJCdUlqZXFpdW9YMnpKOG55TzR5MGwzdm1oU0xESTRUUjVXMmZ0YmZSckxlNUJpM2d0M09hWGZJRTNoeFNqZm5sZ3V0NzVvVlVtTURCNWpDYWpSSGZsU1VURWNhckp1OUdwRVhGaTRHZFVKQUZ0SXYyYUZQY0NjWG9CNE9zbUw1d3k0TXpFX01lVWRzbTVpamo5Z1NVYkxPcDJuSGlmLXNMLWFWUlJhSjdLQmRKOHVocEVDcUdQOThNaHViR0tuY3FBcmhMQnRWRXg3eGFSNHRTajhPcjgzSUdRVk1qSEtsZWx0NlZ5b2lWdDRkdExVc3JSZnQ3YlZvbC10VFN4U1U5SU0tSnJNYTJMWm5ta3BQa2VqNWtCRmdwOFhuSVVCT25SQ09KVm44c0kzZV9ZbmxfSEh5T3lYbnfSAe8BQVVfeXFMUHFXbERlVkVnZjBuaWxhYnFsa1MxUVFndl81amxmampRZW5fVWNRdkhCYTdTRGhtYy1BTTI5bkxDY0lLRmRiOWMySUdwVDF6RGxxSWM2MWtpNTBNTmRENzJfVl85a1RQaE5Pa201WndMN0l4X2xlWlRvZHVUTThQalczakg2MlF6Tkh5MHZaWHZJTFU4MkI5N3lHQklrQUNPbzEzZWlHVFFWMDZwUnB1eEtXWEFkM2ZqSkxYOEg4QjE2VTlpSmR0UmJOdERrSHpvbWg1VnFUTGw1bDhxOWU1MC1NdGNFd0hkWWlRS0UzeUk?oc=5",
-      "published": "2026-12-17T15:33:25+00:00",
-      "rss_summary": "Aavishkaar India Micro Venture Capital Fund settles Sebi case; pays Rs 10.87 lakh &nbsp;&nbsp; The Economic Times",
-      "hinglish_title": "Aavishkaar India Micro Venture Capital Fund Ne Sebi Case Kiya Settle",
-      "explanation": "Aavishkaar India Micro Venture Capital Fund ne Sebi ke ek mamle ko settle kar liya hai. Is settlement ke liye fund ne Rs 10.87 lakh ka payment kiya hai. Zyada details ke liye original report dekhein."
+      "hinglish_title": "Sarkar ne climate financing ke liye two-tier classification rules kiye pesh",
+      "explanation": "Sarkar ne climate financing ke naye rules unveil kiye hain jinme two-tier classification rakhi gayi hai. Is framework ke tahat climate se judi activities ko climate-supportive aur transition-supportive categories mein baanta gaya hai. Iska maqsad domestic aur international capital flows ko behtar tarike se badhana hai."
     },
     {
       "category": "Economy",
@@ -142,6 +122,16 @@
       "explanation": "Mitsubishi Gas Chemical ne ACME ke saath Odisha me green methanol project ke liye ek technology agreement sign kiya hai. MGC apni proprietary e-methanol production technology license karegi aur catalysts supply karegi. Ye ACME ka pehla RFNBO-compliant green methanol project hoga."
     },
     {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Sensex snaps 3-day slide on buying in healthcare, bank stocks, optimism over EU trade deal - The Pioneer",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZmQ3RkdjSk9TTTJUU0RURlB2SldoRXpUMnh2UHp3MHBhNU5ENEtSY21SSTNVaDl4bW1UY1FzZ1ZjQkdVWEVDOFhwUjVlRFM0OGkzalc0REo3ZDh4SzJZTFZvQUdmbWk1QlhWbE5HaWFQQ3MwUEhXOHlTV1FETkdGMFozS1FTMWFTTFV2UDcxVk15R1R6bWVWU0JteEoxSzA5TlNfOW1yY1UtN3U4WUpkTC1EVml0QXdHSXZKTGlvb9IBzAFBVV95cUxNYWFqa3Z0SnREamJtWFkwOWJXS0dMVjJoUmJPS1NnWk4xOFI5elE2RUZ3eS05Ml8zdEtKWnlGYS1hbEYweXI1T2FUTzJDN283NFNKRjhPWlhFcmE0Tl9rOUR5eUI4UjBkS3hSQk1WMFFuYkw4cmVFcEV1d0dyVDQtZFJNMzA2ZEZyQUVPMDRwVDZzdUF2M3JEN3plQzRmUXdQLS1yNGFiMUYxMno2UW1udTRXcUFlaWVOU0h2QmNVODlsdHdaQWpsWURwNnQ?oc=5",
+      "published": "2026-12-17T13:28:02+00:00",
+      "rss_summary": "Sensex snaps 3-day slide on buying in healthcare, bank stocks, optimism over EU trade deal &nbsp;&nbsp; The Pioneer",
+      "hinglish_title": "Healthcare aur bank shares mein buying se Sensex ki 3 din ki girawat thami",
+      "explanation": "Sensex ne pichhle 3 dinon se chali aa rahi girawat par rok laga di hai. Market ko healthcare aur banking stocks mein hui kharidari se support mila. Iske sath hi EU trade deal ko lekar positive sentiment ne bhi market ko sahara diya. Zyada details ke liye original report dekhein."
+    },
+    {
       "category": "Companies",
       "source": "Business Standard Companies",
       "title": "ReNew to invest ₹13,000 crore in 2 GW renewable energy projects in Gujarat",
@@ -192,26 +182,6 @@
       "explanation": "Bima Sugam platform policy premium compare karna aur bachate banana asaan karta hai. Lekin retail buyers ko insurance lete waqt sirf daam nahi, balki coverage aur exclusions bhi dhyan se dekhne chahiye. Iske alawa insurer ka claim settlement record aur service quality check karna zaroori hai."
     },
     {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "India-EU Trade Deal lifts D-Street, Sensex, Nifty rebound after early weakness - The Statesman",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUUNUaDU1b0VTdjlsQ0N4UldHXzFHWjVHYWJKVl9IT0ZlLXE2OXJDajViSmllSHJyMXczV0RsZEtuZXhXRzZ5RXUtU3I1NEVld1RWTFdrMjlaVDFsdlloODB6ejdfNmxYTGNfeXh2ZjFRSWxlN0djdk1YSkc5TkxTT1FoODIyZ3hwTkJTUjZyQ0cyTXlBd3l5RG10dzdtU3pVV1A0MHgzQ2hvQVJlenlSdDdKdVFsMV9NQWVqaVNmcm1wZnh1NnZUZGRR0gHPAUFVX3lxTE84UWt3TEJHQ0RZSlNkX3dnZmtfMkVyWTVQQ1dBUTRwZjg4YWVqY2lSdHRhdUEtYW5lYUxlYXIxMlh5M3RuN2tLbjRYYno0M1J0QXV5LU84eFphV0hwZm9yck5rdlZIS3NjUmRqT3ZncHNGb29ncVVMSVdmeWcxQkRoR3BRMmg4RFNwd3UxMnBVRzZfQXhPVkF5U1JMcmRudWhiM04yQ1FJOEU5YUpPbnczcXVqa05wTGxLVXpxYktMcld3bW50WUEzdWpIUlJ3MA?oc=5",
-      "published": "2026-12-17T12:41:00+00:00",
-      "rss_summary": "India-EU Trade Deal lifts D-Street, Sensex, Nifty rebound after early weakness &nbsp;&nbsp; The Statesman",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Sensex Stages Dramatic Recovery, Surges 723 Points from Day’s Low; Nifty Nearly Erases Losses - Hindusthan Samachar English",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLWtleHRNT1ZUV3FnZmZQRHo4ZHk0OTJzRVJ2SWtpUkZOUUI0azg3eERMRjFBc3RZYUZJVXpLRHUzMGppZ0dhNUxqcDhCLUNjVklZYlY4UFJPSmlRcXpGT2VpMGxLTXdHa2JXX0lrQkhJeFBZSkVDT2pCLURkVGR1TG83WXQ1UQ?oc=5",
-      "published": "2026-12-17T12:26:02+00:00",
-      "rss_summary": "Sensex Stages Dramatic Recovery, Surges 723 Points from Day’s Low; Nifty Nearly Erases Losses &nbsp;&nbsp; Hindusthan Samachar English",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
       "category": "Companies",
       "source": "Business Standard Companies",
       "title": "Fortis Healthcare to add 400 beds in Mohali, eyes expansion across Punjab",
@@ -222,16 +192,6 @@
       "explanation": "Fortis Healthcare apne Mohali hospital me 400 naye beds jod rahi hai jisse total capacity 800 beds ki ho jayegi. Is expansion se Punjab aur aas-paas ke rajyo me tertiary aur quaternary health services behtar hongi. Company pure Punjab me apna network badhane par focus kar rahi hai."
     },
     {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Trent, Max Healthcare, TCS, Infosys top gainers and losers on Nifty and Sensex on Thursday - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPREdtMUJ2ODV2ZXQzNUJDcVRxRTZiNWxqRVBIWm5fZ3RXbF9pMnVPYms0YTlIa1J5QjZiRHJEelFKQ0FWZmJhbjRFeHJ2WXo1UlVsaEdFU0tQX0RLdlN6Y3ZDeWZyZS1FSG5TMjhwemRrRzZQVVNJMEhJOEt2OHB2NFhTcVhzdlg5MExKWEpCRkVDaXNZbUFSY05OaVZCTTNqaFZOSzBNOWUtTzZNMlZ0akhkc0NzVWtDUkEzU2hhNTZKVkszWmpXRGxBcXZ0a0tBX01XRThnMll5aUdwVWctTDNKUk55Q2ZvdUFZWmR2ZllBb1nSAfgBQVVfeXFMTVFLaHI0T0NWbFd6MVM0TklQQThHUUp5UXV4a09hbGx2eGxCNG8yWXdhYng5T0JEa190RmhDZ2FzdE1pUFU4QmRLakJiVWFZd3UtcllyeHlYZ1RET2Q4RzVuUWhLMzQzWVI4NVdwWS1lSDJOekh1VXhYSE1Vam9yUG9idU5HMjBCSWhZSEp1TEgzZ1piN3pna3ZxYlBZWldJc2FwS01iWGsxb1RsQmI5M3JNclBoazhhaDhpSmNkcTNYNEpwTEVZbl9zS0pEMEJua3IxNTBSUUhTXzBRSFg0X0F6Uk5kYnhHWW8yUzBpcG5EcVJUbUloa0Y?oc=5",
-      "published": "2026-12-17T12:07:39+00:00",
-      "rss_summary": "Trent, Max Healthcare, TCS, Infosys top gainers and losers on Nifty and Sensex on Thursday &nbsp;&nbsp; The Economic Times",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
       "category": "Economy",
       "source": "Business Standard Finance",
       "title": "Higher car prices, borrowing costs loom: Is it time to buy a new car?",
@@ -240,16 +200,6 @@
       "rss_summary": "With automakers preparing to raise vehicle prices in January 2027 and further RBI rate increases possible, prospective car buyers may benefit from comparing current loan offers",
       "hinglish_title": "Car Ke Daam Aur EMI Badhne Ke Asar, Kya Nayi Gaadi Lene Ka Sahi Waqt Hai?",
       "explanation": "Car companies January 2027 se apne vehicles ke prices badhane ki tayari me hain. Saath hi RBI ki taraf se interest rates badhne ki sambhavna se auto loans mehnge ho sakte hain. Nayi car lene ki soch rahe grahak current loan offers compare karke faisla le sakte hain."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Sensex snaps 3-day slide on buying in healthcare, bank stocks, optimism over EU trade deal - The Hans India",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZjNNM1FCUjUxZ1h4ZEVyX0NBTlF1YnllczVRQms4TVFSc1gzQWZLUWR4WDhFUWczakFweGtlSTR0bWpyQzFNdVpFUlljNEd0VE1BX2JZM0ktUExHMkhRNXR5aXlNdFhXWDVkekxhYTVaaWVlX0NraDI1UlBzLU5NOGdxQnk5dk9EMVJGNmdKSHZybWlYcmcyenFKQzdpZUZoYVBYXzE3ZjVpeDRhRktCNzRkSTZmUko3eFp1TnJoUEZWY3BfaHJwQk53UGRjSXPSAdQBQVVfeXFMUEpxdU9nN0s4aElsTERXdWpONUhJblY5aGhGR3RQSHVhQTVTOXNBNGRxNFpKeHNDcms5cXFycDdIYmVHc2tEM0pkb19tRWptYmdMT3R1b2FoNk9qRVYtUHRLRmpCZGNteFRIRklZbURRY0FNdFA3alZMUFZibk9tUXZ4SnRnQkp4T1NnSFBoM0VXU05vU3FCNTBEa2RKay15RkxETWw2MkIxQUYzdkFLNER1LVRnTDZSelMtcmkxY056Qmp0Yy1Pa2MxU2psaHE1ekNaOWQ?oc=5",
-      "published": "2026-12-17T11:51:52+00:00",
-      "rss_summary": "Sensex snaps 3-day slide on buying in healthcare, bank stocks, optimism over EU trade deal &nbsp;&nbsp; The Hans India",
-      "hinglish_title": "",
-      "explanation": ""
     },
     {
       "category": "Markets",
@@ -317,7 +267,7 @@
       "title": "Stock Market Today Highlights: Sensex, Nifty end flat after trimming losses on banking support; FMCG, Pharma end in green - BusinessLine",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVE5xZ2ZLMmZFYWEwdGZOdndpa2pCa2piaklRRW5ONEt6NVRwQUUyWE9oOWRQVy11RG1UeGd3QklQUUpBOVIzeGoxV0xrUHF0UC1kdlpKWjBicW9qQ2Q5cmVJWXE2YWJhZ2VfcGp1V3R3d3pDNEF0QkR6dy1ONjUwMi0wYmZZTW94NUVwOVpuWnU4YUpMWVE1SU5iaU5oYndLT2szTUVqLWF6dmtPLWY3N1JrRzNGSW1IVUZ5RFVTZ3hnVl9Ecklz0gHOAUFVX3lxTE5sWEtsLXVsYTI4c2l1dE1STkJRQ0NvMzdLTXFrY3JHWXhlTUxrTzJRSVoxSEg2U2FEVUphVjNzVWZjeHl4S0lUTThKYWJpTkk1MXV5azNIUk5icUU2Z3hQcndFNGxJNVhISUhVa1hObXJuNFg3cGJuRk04NzNNT3g1Y3BnRzdxZ2RCMU93aDNFVWxZb1k0LU9zREowY3FuZkE0ZTE2Y3FuWVhPM2FRU1hBd09Pd1VCWFJycjZ3TUc4TUxPTUlVUzFFVEZsU1Z3?oc=5",
       "published": "2026-12-17T11:12:00+00:00",
-      "rss_summary": "Stock Market Today Highlights: Sensex, Nifty end flat after trimming losses on banking support; FMCG, Pharma end in green &nbsp;&nbsp; BusinessLine Stock market outlook today, 17 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues &nbsp;&nbsp; Livemint Stock Market Close: Sensex falls 923 pts, Nifty ends at 25,668; FMCG, metal sectors defy slump &nbsp;&nbsp; Business Standard Stock Market Highlights: Sensex Ends Flat, Nifty At 25,660; Trent, ITC Gain, Infosys, Wipro Drag &nbsp;&nbsp; NDTV Profit Closing Bell: Nifty at 25,650, Sensex up 49 pts; auto, IT drag, pharma, banks shine &nbsp;&nbsp; Moneycontrol.com Stock Market Today Highlights: Sensex plunges 923 points, Nifty settles below 25,700 &nbsp;&nbsp; The Times of India Stock Market Highlights: Sensex ends 49 pts higher post CAS, Nifty near 25,650; Trent rises 2%, BSE drops 2% &nbsp;&nbsp; The Economic Times Stock Market Crash Today: Why Are Sensex And Nifty Falling On December 16? Check Key Reasons Behind the Market Decline &nbsp;&nbsp; Jagran Josh Stock Market Highlights: Sensex falls 143 pts, Nifty holds above 25,900; oil & gas, media drag, auto and pharm &nbsp;&nbsp; CNBC TV18",
+      "rss_summary": "Stock Market Today Highlights: Sensex, Nifty end flat after trimming losses on banking support; FMCG, Pharma end in green &nbsp;&nbsp; BusinessLine Stock market outlook today, 17 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues &nbsp;&nbsp; Livemint Stock Market Close: Sensex falls 923 pts, Nifty ends at 25,668; FMCG, metal sectors defy slump &nbsp;&nbsp; Business Standard Stock Market Highlights: Sensex Ends Flat, Nifty At 25,660; Trent, ITC Gain, Infosys, Wipro Drag &nbsp;&nbsp; NDTV Profit Stock Market Today Highlights: Sensex plunges 923 points, Nifty settles below 25,700 &nbsp;&nbsp; The Times of India Stock Market Crash Today: Why Are Sensex And Nifty Falling On December 16? Check Key Reasons Behind the Market Decline &nbsp;&nbsp; Jagran Josh Closing Bell: Nifty at 25,650, Sensex up 49 pts; auto, IT drag, pharma, banks shine &nbsp;&nbsp; Moneycontrol.com Stock Market Highlights: Sensex falls 143 pts, Nifty holds above 25,900; oil & gas, media drag, auto and pharm &nbsp;&nbsp; CNBC TV18 Stock Market Highlights: Sensex ends 49 pts higher post CAS, Nifty near 25,650; Trent rises 2%, BSE drops 2% &nbsp;&nbsp; The Economic Times",
       "hinglish_title": "Market Wrap: Bank Support Se Sensex Aur Nifty Flat Band",
       "explanation": "Banking shares me aayi buying ke chalte Sensex aur Nifty din ke losses recover karke flat band huye. FMCG aur Pharma sectors me bhi hariyali dekhne ko mili. Halanki IT aur auto stocks ne market par dabav banaye rakha."
     },
@@ -400,6 +350,56 @@
       "rss_summary": "Closing Bell: Sensex Recovers Over 600 Points from Day's Low, Nifty 50 Ends Flat at 25,660; IT Stocks Fall 2.10% &nbsp;&nbsp; Dalal Street Investment Journal",
       "hinglish_title": "Sensex Low Se 600 Points Sambhla, Nifty 25,660 Par Flat Band",
       "explanation": "Sensex ne din ke nichle level se zabardast wapsi karte huye 600 points se zyada ki recovery ki. Nifty 50 aakhri me flat hokar 25,660 par band hua. IT shares me 2.10% ki girawat dekhne ko mili. Zyada details ke liye original report dekhein."
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Sensex gains 49 points, Nifty ends flat as IT stocks drag market - India Today",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVEZsSElFcXNKb01DaDMtNjJialJGTFlXaTdMZ3p6QldtU2tkQkIyVUJGMURLX1RqbWxFMEt3bVR1c2czXzZBLVI4T3NlWGhoZHVOVFVWanNpQUE5OXI3RzVEcHpka19ZNW1VeEZRMHJCell5VkNfemFIbXR3bGJZTUJWNU56OW1ic1ZKckJiY2k5M0wzbE1aNmtTdFBRdmxjTWh1ellDTWJ0bWVzQkUydWRYRXhNQUtIUXJwZ1l2MNIBxAFBVV95cUxQUmRpZDFpdHI0c1dRXzNlVHFTcXNKOGFhbVgwb0hLc0tpbDhoQW9zTDhnOS1fUlBlVzQ2TTRObXAtQXJEN1pyMmhPa1duU0N1SjN3eGNLQ2JNMEJ1eEh6eXBQWTR1U0locmtWS1RtWlRvQ2d0TFozVnprbTVaTEJNTUJZNlh6bHQzTlpqamgzX2RJZE91WDM2NlE1UkN5cmZBa201MkpqSlBQUkUzUUVwd2tfdVhmalcyejVOSXVhS3RYQ3RH?oc=5",
+      "published": "2026-12-17T10:37:38+00:00",
+      "rss_summary": "Sensex gains 49 points, Nifty ends flat as IT stocks drag market &nbsp;&nbsp; India Today",
+      "hinglish_title": "Sensex 49 Points Chadha, IT Stocks Ke Asar Se Nifty Raha Flat",
+      "explanation": "Sensex 49 points ki tezi par band hua jabki IT shares me bikwali ke chalte Nifty me koi bada movement nahi dikha aur wo flat raha. IT companies market gains ko limited karti dikhi. Zyada details ke liye original report dekhein."
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Sensex Today Ends Flat | Nifty Below 25,700 | Patanjali Foods Down 5% - Equitymaster",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeDJYVWtzSWs2b20tamNUR1J0SktYWVRmY3pBelhTTTYzdmNaSEFtdE5kSVpDOWFNZmdpcUoweWxVR18ydVVqV0pRYzhhWUhNTG04dmFCcWowWl82MUFHV09SNHFfUE82SG9OcVV4aHgzUEtJWUpFckpBSmUwYW0tODlEV1hVbURlV3N3aWk4X1d1aFZfRERhaW1JZmk2TlY5LXVXNDR2cWxFQ0g3YjN2XzdkR0ZQZDJHWmpZTnZZeUpzdVdw?oc=5",
+      "published": "2026-12-17T10:36:05+00:00",
+      "rss_summary": "Sensex Today Ends Flat | Nifty Below 25,700 | Patanjali Foods Down 5% &nbsp;&nbsp; Equitymaster",
+      "hinglish_title": "Sensex Flat Close, Nifty 25,700 Ke Niche Aur Patanjali Foods 5% Fisla",
+      "explanation": "Trading session ke ant me Sensex flat hokar band hua aur Nifty 25,700 ke level se niche aa gaya. Patanjali Foods ke share me 5% ki badi girawat darj ki gayi. Zyada details ke liye original report dekhein."
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Taking Stock: Sensex, Nifty end flat in volatile session; IT drags, pharma shines - Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeE1LcXlCeDhURWxOdHVabk1zSjI5cm90QnNCaU1HUGNPOERwalFCbmphTl9FcmROQ0dlTXJOdnprLS14bC1NZWdxVmxfRVd0d29NYUlkcjBVcjZuR1FINWgwTVVITE10U2NqSUQwd1l5eVB2c3ZEYktzTGRlNlhfQXh2WjcwdTJSajVTOHdfNENTMzd4Y1p5bzVUaHZOYi1JUG9oTUxZZlJUZmpPdlJHNXU1WmFwT0RSZE5sVHp1alZ4eVlkRTNPNllsSVd4cFUteVlJQUl1bWREQdIB3wFBVV95cUxPUTZ0a3dZWElGR28tcDhFcDJTcTIwRjI5aVN4cUY4Y1dnX2Yzb2EzMnBnVUNMWlNhWVlkalJzaHFBRFJ4TWNuSzFCamM2U0otYXNmb25HNlJ1WkRNalBGVks5bXl4MHBIcjY5cV8yVzBtS2tkVl9hMC1meVlpazNJZzJXV0k5bVdPenlKMFVZMW5kS1pwTU9BLXBCa3N3cmxHTEhzMWdOcUpnT0hQZVl3TWxoZnVDeWxFVnFVb2tNc1dCQ1J3MGdnMUVYeGwyNTlOamVGZ0ZPaTk5VDAtTnhV?oc=5",
+      "published": "2026-12-17T10:23:07+00:00",
+      "rss_summary": "Taking Stock: Sensex, Nifty end flat in volatile session; IT drags, pharma shines &nbsp;&nbsp; Moneycontrol.com",
+      "hinglish_title": "Volatile session ke baad Sensex aur Nifty flat band; IT gira par Pharma chamka",
+      "explanation": "Volatile trading session ke dauran Sensex aur Nifty lagbhag barabar ya flat level par band huye. Bazar mein IT stocks ne index ko niche khinchne ka kaam kiya, jabki pharma stocks mein mazbuti dekhi gayi. Source mein is utar-chadhav ke figures ya mazeed data nahi diye gaye hain. Zyada details ke liye original report dekhein."
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Market wrap, Dec 17: SENSEX closes 0.12% higher, NIFTY50 ends flat amid selling pressure; TCS, Infosys, among top losers - Upstox",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQM2JfbEhlMDlyaGI5UWU2NGxKRG1SZ2tmd0J2QVE5YkxoTUUwcm4wQ0huMl9HamNPQzhiclFyeDdiSDN0SWhyc0p3bGF1MGkwNElINXBQQWhyT0pWemtkTHlXUGg0ZEFyR2VkVkd1X3BqU0dRT2piZGFfQ09EYTBuQjg3S2RkZkhmTjFrR1dPd2l4RmNRZm9aWVNfMUY0eXBZanl5MEJyZXN6UEZkRUtVdGRibHFQOHNGZGFlT21pWWQ2TlRPenlHVnFObW9lMlk2RzcxQjliVzF2YjVLSHBsRTU3ZVZTYmJGTTZiWlZKRGIzSVMzUWo4LWxUUkF1YVFmZzVj?oc=5",
+      "published": "2026-12-17T10:13:59+00:00",
+      "rss_summary": "Market wrap, Dec 17: SENSEX closes 0.12% higher, NIFTY50 ends flat amid selling pressure; TCS, Infosys, among top losers &nbsp;&nbsp; Upstox",
+      "hinglish_title": "17 Dec Market Wrap: Sensex 0.12% Chadha, Nifty Flat Aur IT Losers Me Shamil",
+      "explanation": "17 December ko Sensex 0.12% ki mamooli badhotri ke saath close hua jabki Nifty50 bikwali ke pressure me flat band hua. TCS aur Infosys jaise IT stocks trading day ke top losers me rahe. Zyada details ke liye original report dekhein."
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Quick Heal zooms 115% in 2 weeks; Greaves Cotton soars 113% in 8 weeks",
+      "link": "https://www.business-standard.com/markets/news/buzzing-stocks-quick-heal-zooms-115-in-2-weeks-greaves-cotton-soars-113-in-8-weeks-126121700680_1.html",
+      "published": "2026-12-17T10:06:52+00:00",
+      "rss_summary": "Greaves Cotton hit a new high of ₹384.55, soaring 9%; while Quick Heal Technologies hit a 52-week high of ₹318.40, gaining 5% on the BSE in Thursday's intraday trade.",
+      "hinglish_title": "Quick Heal 2 hafte mein 115% chala; Greaves Cotton ne 8 hafte mein lagai 113% ki chhalang",
+      "explanation": "Thursday ke intraday trade mein BSE par Greaves Cotton 9% badhkar ₹384.55 ke naye high par pahunch gaya, jo 8 hafton mein 113% chadha hai. Wahin Quick Heal Technologies ne 5% ki badhat ke sath ₹318.40 ka 52-week high touch kiya. Quick Heal ke share pichhle 2 hafton mein kul 115% tak zoom kar chuke hain."
     }
   ]
 }
