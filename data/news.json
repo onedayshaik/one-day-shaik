@@ -1,26 +1,6 @@
 {
-  "updated": "2026-12-17T01:30:29.750042+00:00",
+  "updated": "2026-12-17T02:25:56.716134+00:00",
   "items": [
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Stock Market LIVE Today: Nifty, Sensex Updates & Business News - NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNm5pUjkzYi15SHdrYW5vd3J1OGF1ZmVUdmtDd3J5am1FVk42UGY2R1B6WjcwcGpHMzBrVnh2b3BTSmRvMlViLThB?oc=5",
-      "published": "2026-12-16T23:03:11+00:00",
-      "rss_summary": "Stock Market LIVE Today: Nifty, Sensex Updates & Business News &nbsp;&nbsp; NDTV Profit",
-      "hinglish_title": "Stock Market LIVE: Sensex, Nifty Aur Business News Ke Taaza Updates",
-      "explanation": "Share market me aaj ke trading session ke live updates track kiye ja rahe hain. NDTV Profit ne Nifty, Sensex aur badi business news par taaza coverage di hai. Diye gaye update me stock specific zyada data uplabdh nahi hai. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Stock Market Bloodbath Today: BSE Sensex Tanks 923 Pts, Nifty Falls Below 25,700 in Massive Sell-Off - APAC Media",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd1ZqTjRRZFVfNFBNYlpBcHFIT3U1MVIteFl6WDdxbnNtallJSXRJLTA4SWptQnJTY3prczlHVk14bFpBR2ZFcmFXMUpIY0NlZzZOeUFJaG9pSWdwQkVaQjdoUzU5enp0VTg2VXpQLXZ2R2dVVF95c1d3OEdxWElTZDhIazVxcFJ1MDZERm5fRzR3Vl9TVUNYTA?oc=5",
-      "published": "2026-12-16T22:46:11+00:00",
-      "rss_summary": "Stock Market Bloodbath Today: BSE Sensex Tanks 923 Pts, Nifty Falls Below 25,700 in Massive Sell-Off &nbsp;&nbsp; APAC Media",
-      "hinglish_title": "Share Market Mein Bhari Bikwali: Sensex 923 Points Toota",
-      "explanation": "Stock market mein aaj bhari sell-off dekhne ko mila, jisme BSE Sensex 923 points gir gaya. Nifty bhi girawat ke baad 25,700 ke level se neeche chala gaya. Zyada details ke liye original report dekhein."
-    },
     {
       "category": "Companies",
       "source": "Business Standard Companies",
@@ -30,16 +10,6 @@
       "rss_summary": "The acquisition marks Kwality Wall's India's entry into the fast-growing wellness ice cream segment, with Go Zero expected to clock a turnover of ₹200-220 crore in FY27.",
       "hinglish_title": "Kwality Wall's India khareedegi Go Zero mein 63.7% hissedari, 600 crore ka valuation",
       "explanation": "Kwality Wall's India wellness ice cream segment mein entry lene ja rahi hai. Iske liye company Go Zero mein 63.7% stake khareed rahi hai, jiska valuation lagbhag ₹600 crore aanka gaya hai. Reports ke mutabiq, Go Zero ka turnover FY27 tak ₹200 se ₹220 crore pahunchne ki ummeed hai."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today’s Trade - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
-      "published": "2026-12-16T19:18:18+00:00",
-      "rss_summary": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today’s Trade &nbsp;&nbsp; Kotak Neo",
-      "hinglish_title": "Kyu Gira Aaj Stock Market? Benchmarks Mein Rahi Badi Girawat",
-      "explanation": "Aaj trading session ke dauran dono benchmark indices Sensex aur Nifty mein bhari kami dekhi gayi. Market analysts ne is girawat ke peeche kuch ahem reasons bataye hain. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Economy",
@@ -62,16 +32,6 @@
       "explanation": "Anthropic lenders ke saath lagbhag $17 billion jutane ke liye baat kar rahi hai. Is fund ka istemal Nvidia ke AI chips khareedne ke liye kiya jayega. Yeh deal Nvidia ki $500 billion AI infrastructure initiative ke tehat pehla bada financing deal ho sakta hai."
     },
     {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "US, EU trade deals fail to lift market sentiment as investors await details - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc2hQRGdJM19qMUxqdEpybTRrSm14MXpQbC1mVEFYSnk4bzROQW5sSWlYN0VRcVdtSW5EQ2tLd20wSk5FXzVwZnF0THk5YXhQQjN6ZTRReWZ3Y3hSUzNrcGZrZDBIUzJaZ2luMjFwSXlscnpaWTRrYks4eWFvMW5BN3RIN0tLSmgtU1RXVG90aDhKWDQ5Qzc2eWZ3dnE1Ukd1NHNKcXV4NFhFcTliN0hKcEZHcTVVXzNkeHNleVhPaHo4c2VadEx4YjF6WlhiUFowWFBqbTNYUTbSAd4BQVVfeXFMUDVFa2Q5TjdoV29xdTFhdUxnN1pkbmFQT3NrZ1ZELW0yU0s3WTVjZHVEenBmZlhqYjdncTljUzFiLVg4dklmMG9HU195YlQ4NTNiQXRxSWM2TlBib1JYVE13S1dfX0hhMGtTbjJQcFRkb0xuU1Fld1N0a1dCdjdEWjRla2t6TE9IekxQZnA2UGhwenZZNWxucFhCYmczbHJqUWIwUHBjYUtsMU5zRkxBWk1YNDZmNi1Kb1MtOGZhM2ZyRk1RNzNiaWdxeVBLdmoydGtRZ3NmWmliYXp3R3lR?oc=5",
-      "published": "2026-12-16T17:18:36+00:00",
-      "rss_summary": "US, EU trade deals fail to lift market sentiment as investors await details &nbsp;&nbsp; Business Standard",
-      "hinglish_title": "US Aur EU Trade Deals Market Sentiment Ko Sudharne Mein Asafal",
-      "explanation": "US aur EU ke trade deals ke bawajood share market ke sentiment mein koi bada sudhar dekhne ko nahi mila hai. Investors is samay deals se judi baaki details ka intezar kar rahe hain. Zyada details ke liye original report dekhein."
-    },
-    {
       "category": "Economy",
       "source": "Business Standard Finance",
       "title": "Annual insurance review: Plug gaps in your family's term and health cover",
@@ -82,26 +42,6 @@
       "explanation": "Apne parivar ki zarooraton ke hisab se term aur health insurance ka regular review karna behad zaroori hai. Parivar ki badalti zarooratein aur financial zimmedariyan policy coverage ko prabhavit karti hain. Saath hi, badhte medical kharche ke beech cover ko upgrade rakhna faydemand hota hai."
     },
     {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Indices fall as Fed rate-hike fears hit IT, banking sector concerns mount - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQLWdxQ20tSnQzbHdiSncyOWw4T2tuOURkQmFlQUltNmluNUE3eXlVSDJDdHhWRWlvYkNZZjNrWS16dWV5NUIyelZCczFMSzJpclliUUpkSlV6eFNfdmYtMC14VGtwM3RTRGNQa3RHWi11T19ZSUlrdUZYaWZUUm9sRi1nVW55NDdQZEs3UUQyM0pfdW91cmpJajFQWG9PQ0NqUHVkdEIybS1EXzJpTUNWZGtvNkNvamJpOVBQUWN3dDJYNmpPeURCelNJUmUxQzV6eXlYUWln0gHbAUFVX3lxTFBFcndiVGhyMjJOR2l6aXhWVmxycEd2dnkxTl9ndXpsSGttTi1tNFlBRkFXTzJDc2pMUkJSZUNGMGVNb0NfYUVmcFdfQ0xINHRtY3hGX1BsdERiTkQ0a2VEbE9ST2NYamRuN243X0xoaEsyU2FRcXdFVlZYMEhDR2JRNnp0LTBLUUJRalc4VFg5Y3dLaVB3OFJNM2VXRkpORkRGaVU4MEN1U3lFbEE2T2kwb0VwOHVlNjZkR3JjWFdoWUxXUmVJaUlpV3d2QXNNa0l4elVseXRhRWQyaw?oc=5",
-      "published": "2026-12-16T17:11:35+00:00",
-      "rss_summary": "Indices fall as Fed rate-hike fears hit IT, banking sector concerns mount &nbsp;&nbsp; Business Standard",
-      "hinglish_title": "Fed Rate-Hike Ke Darr Se IT Aur Banking Stocks Mein Girawat",
-      "explanation": "Federal Reserve dwara interest rates badhaye jane ke darr se share market ke indices mein girawat aayi hai. Is darr ka seedha asar IT aur banking sectors par dekhne ko mila hai. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Sensex Plunges 922 Points as Banking and Technology Stocks Drag Indian Markets Lower - INDIA New England News",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ0NqajN0N3pwOE56ejJqdk5UaC12Qm1OTXZjcjd2SWZYQ05wZGVDczlkSll4RXFVVG9xX19XMWJEeW03TmtPc2xlQlVFY2F2UzJDMW9keTZOWTl6c3lOdkg3Skk2VTR1TXNUWXdJT2pZUWx3ckdjeDF6ckpsVF9SUEEzMm5XMG9yOVluZEt4dmRTb1VBY05icDh1S0hXYUVxU2hJSkFZWk5Jb0YzXzlUMFlZOA?oc=5",
-      "published": "2026-12-16T16:44:30+00:00",
-      "rss_summary": "Sensex Plunges 922 Points as Banking and Technology Stocks Drag Indian Markets Lower &nbsp;&nbsp; INDIA New England News",
-      "hinglish_title": "Sensex 922 Points Fisla, Banking Aur Tech Stocks Mein Girawat",
-      "explanation": "Indian stock markets mein banking aur technology shares ke girne se Sensex 922 points fisal gaya. Dono sectors ne pure market ko neeche khinchne ka kaam kiya. Zyada details ke liye original report dekhein."
-    },
-    {
       "category": "Companies",
       "source": "Business Standard Companies",
       "title": "L&T Finance eyes returns on AI investments through cross-selling, cost cuts",
@@ -110,16 +50,6 @@
       "rss_summary": "The lender expects its Hercules AI platform to enable a 3-5 per cent first-year conversion rate among 7.6 million pre-approved customers and cut acquisition costs by 70 per cent.",
       "hinglish_title": "L&T Finance AI Par Laga Rahi Hai Daav, Cost Cutting Ka Target",
       "explanation": "L&T Finance apne Hercules AI platform ke jariye acche returns ki umeed kar rahi hai. Company ka manna hai ki isse 7.6 million pre-approved customers ke beech 3 se 5 percent ka conversion rate milega. Saath hi, customer acquisition costs mein lagbhag 70 percent tak ki kami aane ka anuman hai."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Markets Sink on Global Headwinds, Trade Uncertainty; Nifty Ends Below 25,700 as PSU Banks Lead Fall - The Indian Awaaz",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSjJoUlNQS09Rck14TUZ5enBPSnhkdFdsRGNwYk5fN2FPSjBWZlRSS0pYSDZvM1E0SUdOU192WndGREF3OUJxbVZKY1VTaVl4c3hoa0tYcjZSY2p3dDZTOUlsN3ZDY1A3Z2k4N010SmtjOFJIaFZiZE9BZ2U3Q0hiQzdmdWZDWEc5Rmw5eU8yZ0hTRFJ3UkhBeHdYckdYaWRtQkdkeENLX2ZRUlRlazB0T3hjTjlPaE9YSl9FeEhMbnhPZw?oc=5",
-      "published": "2026-12-16T16:04:30+00:00",
-      "rss_summary": "Markets Sink on Global Headwinds, Trade Uncertainty; Nifty Ends Below 25,700 as PSU Banks Lead Fall &nbsp;&nbsp; The Indian Awaaz",
-      "hinglish_title": "Global d दबाव se market gira, Nifty 25,700 ke neeche band",
-      "explanation": "Global headwinds aur trade uncertainty ke chalte share market mein girawat aayi hai. PSU bank stocks mein sabse zyada bikwali dekhi gayi, jisse Nifty 25,700 ke neeche slip ho gaya. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Economy",
@@ -172,16 +102,6 @@
       "explanation": "Larsen & Toubro (L&T) ko global giant banane wale Anil Manibhai Naik ka Wednesday ko nidhan ho gaya. Lambi bimari ke baad 84 saal ki umar mein unhone aakhri saans li. Unhone lagbhag 58 saal company ko aage badhane aur grow karne mein bitaye."
     },
     {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Inflation concerns continue to drag Indian markets; Sensex plunges, Nifty loses 234 points - The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUWF2eGNOejZTY3E3U0x0T2pRdmxIYkNCZVZiWlpDRldpSjgwbTRiWFlmNno3N3pyNTJaV1R6NkllTEZycWNVLWQxQjgxZlBBV2R0U1lIZjBrZlp5TzJkSXUwYmdrN1E1NEtSZVlOQ2FhY0xiaWxjdldBUVdvU0t2dDI0Y0F5Y3c2ckZKMlNxdzhMTUVnY19VRWptc1p4TGxzVTNfdHpYd05YMTU4RmVvdEFlblVFSUNQcG91VUFTUG1RRTlCTmJRMlFmenZPbUxINGEtaVB1LVB6d9IB5wFBVV95cUxNNUZqaGJWMjhyRk9tbi0zOWtBWkVPZC14eWtiWmduOFE4TXVCYzk4MVZiRUF6T2xydTdaZmZ1ZzBRVENvVDhDMHNoWVBfeFlVTmVEdmw4Z3o2cW5RVkgzN0piMEVpREtodktpWUwwX2RXTW5oajFlZXVrNUNwNUxMalFzMFVoLUpvNlI3Y1lwLURXeC1nblczQW00YUdDUjhiTjJzc2NJaXZIYTl2YzFkTU10cndOM3IyVVphQlJVMlV3dURuTXVaUy1USFdIcHU5bzU1Wlo2VDRYM2JYMkR2Mks3MjQxcGM?oc=5",
-      "published": "2026-12-16T13:33:09+00:00",
-      "rss_summary": "Inflation concerns continue to drag Indian markets; Sensex plunges, Nifty loses 234 points &nbsp;&nbsp; The New Indian Express",
-      "hinglish_title": "Inflation Ke Darr Se Sensex Plunge Hua, Nifty 234 Points Gira",
-      "explanation": "Mehangai ki chintaon ne Indian share bazaar par lagatar dabav banaye rakha hai. Nifty mein 234 points ki kami aayi aur Sensex bhi kaafi tezi se neeche fisal gaya. Zyada details ke liye original report dekhein."
-    },
-    {
       "category": "Companies",
       "source": "Business Standard Companies",
       "title": "Motherson to acquire stakes in two overseas firms valued at up to $533 mn",
@@ -200,26 +120,6 @@
       "rss_summary": "The company plans to scale up its workforce to over 4,000 and expects AI-led services to contribute at least 25 per cent of its overall business over the medium term.",
       "hinglish_title": "Anaptyss Kolkata Mein March 2027 Tak Kholega Naya Delivery Centre",
       "explanation": "Anaptyss Kolkata mein ek naya 200-seater delivery centre kholne ki planning kar raha hai jo March 2027 tak taiyar hoga. Company ka irada apni overall workforce ko badhakar 4,000 se zyada karne ka hai. Medium term mein AI-based services se business mein kam se kam 25 percent hissa aane ki umeed hai."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Dalal Street Bloodbath: Sensex Tanks Over 500 Points, Nifty Slips Below 25,800 as IT Stocks Drag - APAC Media",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVUtNZVF5LUlpeDg5Znl2YVVlX1FjYTZEbUpSaXNCRnExb1ZjYU8wM3Fpd2Q2Q3g5cFJiUHA0NGlZRE8yNTBHbjlvMTU1d0tCMThiWkpnN2dkbE9Pa0FTMVZVZzhoVWZjVzFINDdPZFd5bjRySXpvTzJfWFItMnJWQ1AwY1pDWndNWkxB?oc=5",
-      "published": "2026-12-16T12:41:03+00:00",
-      "rss_summary": "Dalal Street Bloodbath: Sensex Tanks Over 500 Points, Nifty Slips Below 25,800 as IT Stocks Drag &nbsp;&nbsp; APAC Media",
-      "hinglish_title": "Dalal Street par bhari bikwali, Sensex 500 se zyada points toota",
-      "explanation": "IT stocks mein aayi girawat ke chalte Dalal Street par dawaye dikha. Sensex 500 se zyada points gir gaya aur Nifty 25,800 ke level ke neeche chala gaya. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Dalal Street Ends Deep in the Red as Sensex, Nifty Slide Nearly 1 Per Cent - Hindusthan Samachar English",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS2w4OTYtRmNqdlM0d3lNQlJLSkJfN2kxVGVnQnNYd2dYWjc3MVpubTQ5NzFsRFBNSkJWdHA4SmRUX3lZa0hCbl9nNXdJRXBKbVVuOUh3bnBZeHFfR0prLWZNdGdCUWZLaGV4Y2dwOVNqbmdQY3dhTTIwaExHaUdfN0FkZHJzdw?oc=5",
-      "published": "2026-12-16T12:24:02+00:00",
-      "rss_summary": "Dalal Street Ends Deep in the Red as Sensex, Nifty Slide Nearly 1 Per Cent &nbsp;&nbsp; Hindusthan Samachar English",
-      "hinglish_title": "Bazaar laal nishaan par band, Sensex aur Nifty lagbhag 1% gire",
-      "explanation": "Dalal Street par trading session ke dauran sharp decline dekhne ko mila. Sensex aur Nifty dono lagbhag 1 percent fisal kar red zone mein band hue. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Companies",
@@ -242,46 +142,6 @@
       "explanation": "Festive season ke doran temporary workers ki median CTC 12 percent badh kar ₹22,913 tak pahunch gayi hai. E-commerce, quick commerce aur logistics sectors ne sabse zyada ₹27,000 ki median salary offer ki. Warehouse aur last-mile delivery roles ne total hiring ka lagbhag 55 percent hissa cover kiya."
     },
     {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Sensex, Nifty crash: Why banks and IT stocks failed to hold gains - The Week",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaXFLUXV5MUJHZkZjV2VtcHVsRTJnekpkZEE1YnktbTBKTDJnYUUyZDBBbzhleE1CSURVOEpTeVlCc2RmaThscWM4Yi1oV0tJZ19sTmhSaDQtWjl5eHA1OE85TU9fQ3NjVFJQY0w2cUt6X2RFR3FqVmkwYUdGcFJPR0Jyd3gyYnNyYnpWZWp2bFdmZjYzbUVXZTVyUkdtS29vdHdGbDFfaUxrR19SNXFKcHM2Q1pXSm_SAbwBQVVfeXFMT1lOUWZlZHFLY3ExX25MQzhlRUFoZUhSYmlCUThaOV9TeFRyRDlBazk4THlkb0FiUV9qQ1A0Um5ZZE9qVEpDOVBOM3hPektWakVfMk5wNXI1MXVZNmF6OTE3NzU4OTRqaGJuemMzQUlZd2pfSW9kcll0N2szY1Q3R01sTzVfNS1CWkNWT1UwbFJVNmRRZTYyUVJmMDVGaWlqQmNqNGx2b3paVUtwakJMUXQ4eWdtNUJvZjJFaEM?oc=5",
-      "published": "2026-12-16T11:28:09+00:00",
-      "rss_summary": "Sensex, Nifty crash: Why banks and IT stocks failed to hold gains &nbsp;&nbsp; The Week",
-      "hinglish_title": "Sensex Aur Nifty Mein Crash: Banks Aur IT Stocks Fisale",
-      "explanation": "Stock market mein dono pramukh indices Sensex aur Nifty crash ho gaye. Banking aur IT shares apni shuruati badhat ko barkarar nahi rakh paye aur girawat ke mukhya karan bane. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Sensex and Nifty 50 Plunge: 5 Key Reasons Behind Today's Stock Market Fall - FlipItMoney",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNWNVT2MtOG5hMEs5a2xyakMxeHE1S19PaEJnUjBnV0FMZzBpNzdmRlhmazdPbnV4U0s1R0NXZjdwbHdIdFRLXzNxTWNzaW1qSVhWT0JXTmZwNW1PcjViQmcybi1iUDJRa0szZWhLMlFHM3BRR3pScDVlXzZidTVfZ2VFUDJJOHNyRWJVb1BLWWdacFBDVncxemdQb3NZN3dQ?oc=5",
-      "published": "2026-12-16T11:22:59+00:00",
-      "rss_summary": "Sensex and Nifty 50 Plunge: 5 Key Reasons Behind Today's Stock Market Fall &nbsp;&nbsp; FlipItMoney",
-      "hinglish_title": "Sensex aur Nifty 50 mein sharp fall, dekhein market girne ke reasons",
-      "explanation": "Stock market mein Sensex aur Nifty 50 dono hi tezi se neeche slip hue hain. Is girawat ke peeche 5 mukhya kaaran bataye ja rahe hain. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Share Market Today: Nifty 50, Bank Nifty | Dec 16, 2026 - Liquide Blog",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYWU5eEZLNTl3Qk1yV0dVb0k3QzJFQnFjQXFkQ2lvMVNuT0Q5eXA2aG9YS2s5eU01TU9rcFRjbWZTWGlyUE8xODhxMlRQNkZsWVpNRVJaS3hhNUh5UlZ4Q0M5aWxnaHFYbno4Z2VIdU9vMmZ6VDAzdWR4SFhSUXBVdjNNU1VKMEJWbE9pQXg5aEg3b2Q1TmRXMTAweXhwdk50RG1Ud0FOUXlsWUltRTloVTJDLW9ienFzZ0RLQ3RTOUdobUVYendlSUdRMVMzTURXNFRGeQ?oc=5",
-      "published": "2026-12-16T11:15:03+00:00",
-      "rss_summary": "Share Market Today: Nifty 50, Bank Nifty | Dec 16, 2026 &nbsp;&nbsp; Liquide Blog",
-      "hinglish_title": "Share Market Today: Nifty 50 aur Bank Nifty par focus",
-      "explanation": "Trading session mein Nifty 50 aur Bank Nifty key indices focus mein bane hue hain. Yeh update 16 December 2026 ke market movement se judi hai. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Gift Nifty Signals Gap-Up Opening; Sensex, Nifty in Focus - HDFC Sky",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPblJEMkhoMDFBcHpqOVdXQWViX2RhY1lrZGxHRktxSXhaRkE2M3VnbDVnc2QzSFJJWkJWNkExOWJXd1BlUFBGQkhGTEpzYmdGTmh6NTBVbkZ3S25yQjdBVWd6dGlBSEx0SzIzUFk5ajVEYWZJbUt5M2FCUGU0OGRWaWhCZDBaTmdIR2JPbXVyVjg4UQ?oc=5",
-      "published": "2026-12-16T11:05:05+00:00",
-      "rss_summary": "Gift Nifty Signals Gap-Up Opening; Sensex, Nifty in Focus &nbsp;&nbsp; HDFC Sky",
-      "hinglish_title": "Gift Nifty se gap-up opening ke sanket, Sensex aur Nifty par nazar",
-      "explanation": "Gift Nifty ne market ke liye positive aur gap-up opening ka ishara diya hai. Iske chalte Sensex aur Nifty 50 focus mein bane hue hain. Zyada details ke liye original report dekhein."
-    },
-    {
       "category": "Economy",
       "source": "Business Standard Finance",
       "title": "Moody's opens GIFT City office, eyes rising overseas funding demand",
@@ -290,46 +150,6 @@
       "rss_summary": "The credit rating agency expects infrastructure, energy transition and large corporates with overseas operations to drive demand for international financing from India.",
       "hinglish_title": "Moody's Ne GIFT City Mein Kholi Nayi Branch, Funding Par Nazar",
       "explanation": "Credit rating agency Moody's ne GIFT City mein apna naya office shuru kiya hai. Agency ko lagta hai ki infrastructure, energy transition aur badi Indian companies ki international financing demand badhegi. ISI badhti requirement ko support karne ke liye agency ne yeh branch open ki hai."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Sensex Crashes 900 Points, Nifty Falls Below 25,700 - HDFC Sky",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUUNPU09uSEZuM3c3ekg2OWdEUTZmUjQtckJmc2dnTFJlQ19KUlpBU1N4dDVHeVNTR0xoV01EQndtNE9yZ3F4ZkJVMlNwckFMankxR2pvOE5nNTdyYnQwbHpvQm4wZFNpVmhiaEQxOTV1WXZtSlNycDk0ZGhOczh6NV9jemRjdzdmcDhlc3d1VlNiUjJqNTBxaXEyWWZsSW9OMDF3aWdqS0Q0Mzg?oc=5",
-      "published": "2026-12-16T11:01:09+00:00",
-      "rss_summary": "Sensex Crashes 900 Points, Nifty Falls Below 25,700 &nbsp;&nbsp; HDFC Sky",
-      "hinglish_title": "Sensex 900 Points Crash, Nifty 25,700 Ke Level Se Neeche Band",
-      "explanation": "Aaj trading ke doran Sensex 900 points gir kar band hua. Wahi Nifty bhi slip hokar 25,700 ke ahem level se neeche chala gaya. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Stock Market Today: Nifty slips 0.12%, Sensex loses 143 points - Multibagg AI",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObm1LX05vdFFxM2JScGJRWEMtbEJ5b0UzWUFyRHdwbzlNb01ySkNsQXcyQTBrMWcyZThrZndWckx2S1hNcVdYcTExdDByU3VYS1FZbkVjaUhNVjJmQkVYblQ4ZmdlV1JuTm1qQ0VGdU9MT1pKSGZ1THhHYWVoTFNoaW1xVWxwVThj?oc=5",
-      "published": "2026-12-16T11:00:26+00:00",
-      "rss_summary": "Stock Market Today: Nifty slips 0.12%, Sensex loses 143 points &nbsp;&nbsp; Multibagg AI",
-      "hinglish_title": "Stock Market Ka Haal: Sensex 143 Points Gira, Nifty Bhi Slip",
-      "explanation": "Trading session ke dauran Nifty 0.12 percent niche gira jabki Sensex mein 143 points ki kami aayi. Pure market mein thoda thanda trend dekhne ko mila. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Sensex Today Tanks 923 Points | Nifty Below 25,700 | 4 Reasons Why Indian Share Markets Are Falling - Equitymaster",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRFZuaHZaQTUwY2lVbDZMSkVFRDJFX0ozaUUxM0RPZmc5QUlVMjRFSHkxcmNQWUN0SkRLTGJZWF9EVHFuM1MxZk5EMHNoLVhNajlKckJ1M2phekI3Yl9tdzQ2blVTTDdaSWhEOFZ2bkdhbUhkUWxlazZwUXYwWTF1RVBQbmtwb0dRaU9aVzcwYnh2RzVWQl9WdEZqNW5acTRvWHdrVlVRdG9YRFhWOURnUEF6LS1kUlE1U1l5QzkyRVRMMnFGeFliV3VtSlF0SWhGNHVaX2dnTlJPQ1JnazRrdHh3T0xVOGhGelVfMnJ3?oc=5",
-      "published": "2026-12-16T10:50:39+00:00",
-      "rss_summary": "Sensex Today Tanks 923 Points | Nifty Below 25,700 | 4 Reasons Why Indian Share Markets Are Falling &nbsp;&nbsp; Equitymaster",
-      "hinglish_title": "Sensex 923 Points Toota, Nifty 25,700 Ke Paar Nahi Tik Saka",
-      "explanation": "BSE Sensex mein aaj 923 points ka bada cut aaya aur Nifty 25,700 se neeche chala gaya. Report ke mutabiq Indian stock market mein is girawat ke peeche 4 mukhya reasons hain. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Stock Market Today Highlights: Sensex plunges 923 points, Nifty settles below 25,700 - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPbmQyNmx3cTkzajAwTTZNdHdPOGx1ZndSc3EtaEZ1NmpUem5KbjJmdnNHRnBZMVRHZzZJaDNmRG1IS18yVnZORXEwaFZESmdEX1JydkU3YVNqYnpKMGxVR0dvckF0c1E5TEIyYl9QTk1ZUWJpelQxbVM3bWFWX3AzcUw1OUNIbE5pbWczN21wSU9idlN6N1FhZFhwRFlPLWZMdHlrSzZ5VVBBTDVrcjBiZUd1VWFLR3RMYVVTQ3VaSkFyRUx0M3hLemw3U2JncEtWRmdnOXBvai1rSm1hLUItZXMyMm16RmtZajZKTVBzRk1hVE5DZmR5ZGM0Y0pxMWdPQXluLUlZSllQS2h0M2NXRHlZbnFBaktjcklod0p5OEltbHdmSUR0aC0wR1NPQ2RnQXB4bGVtT2VEQdIBvwJBVV95cUxPUzcyMlFlQk5GaG5vZ0lReVZfUXZyNzFFdDhGSndZaWYwelMzNFdKMEp2MXR4dUFySDVFazV6N3J4UG1hZml6SzF4Yzd2MlNLNTJWMjRLNDJBc0Y1VXd6TFNLYmpzSmJ0LXFHSUNFT0tVUEg0WnB0OV9ybnNqX1ZZbE9zYkJRZGVya1JpTTRTVzhPaEVqYjRFZlFMWGUtVVpmRjVuWHpBX2hSMExycUxHQnp6SkJKV3ZKMTNzN0w4bHlvbnhlcVhVNVVFZVBXbjUtdXNQdWhSc1VSUWFINVlwN0kzX050WmplOUZHWVFoWGszeGtSMjBvX3dGejRQOFk5d1VvbUNzdlI2dXMxTnI3MUtjN2hFSk4yd1V5aXh3MXg4bTVqY1ZKZlF0R0M3N0hBdjNsVWNLaXZ0cmQ4QjZ3?oc=5",
-      "published": "2026-12-16T10:50:05+00:00",
-      "rss_summary": "Stock Market Today Highlights: Sensex plunges 923 points, Nifty settles below 25,700 &nbsp;&nbsp; The Times of India Stock Market Highlights, December 16: Sensex tanks 922 pts, Nifty slips to 25,666 led by IT stocks, financials &nbsp;&nbsp; BusinessLine Stock Market Close: Sensex falls 923 pts, Nifty ends at 25,668; FMCG, metal sectors defy slump &nbsp;&nbsp; Business Standard Why Markets Are Falling Today? Sensex Slides Over 900 Points, Nifty Near 25,650; Three Reasons &nbsp;&nbsp; NDTV Profit Why is market falling today? Sensex tumbles over 900 points, Nifty ends below 25,700. 4 key factors behind &nbsp;&nbsp; The Economic Times Closing Bell: Nifty slips to 25,650, Sensex crashes 929 pts; IT, PSU banks, auto top drag &nbsp;&nbsp; Moneycontrol.com Stock Market Crash Today: Why Are Sensex And Nifty Falling On December 16? Check Key Reasons Behind the Market Decline &nbsp;&nbsp; Jagran Josh Stock market crash: Nifty 50 dips 200 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags &nbsp;&nbsp; Livemint Stock market crash today: BSE Sensex plunges over 900 points, Nifty50 goes below 25,700; top reasons for &nbsp;&nbsp; The Times of India",
-      "hinglish_title": "Market Highlights: Sensex 923 Points Plunge, Nifty 25,668 Par Band",
-      "explanation": "Stock market mein bhari bikwali ke chalte Sensex 923 points gir gaya aur Nifty 25,668 ke aas-paas settle hua. IT, PSU banks aur auto stocks mein sabse zyada girawat dekhi gayi, jabki FMCG aur metal sectors ne is dauran thoda support dikhaya. Kaafi saare factors ki wajah se market mein widespread profit-booking rahi."
     },
     {
       "category": "Economy",
@@ -342,16 +162,6 @@
       "explanation": "CBRE ki report ke anusaar, India ke paas duniya ka sabse bada AI talent pool hai jisme lagbhag 729,100 professionals hain. Bharat ke 6 bade shehar jaise Bengaluru, Chennai, Delhi-NCR, Hyderabad, Mumbai aur Pune top categories mein shaamil hain. In shehron mein se har ek ke paas 500,000 se zyada tech workers maujood hain."
     },
     {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Closing Bell: Sensex Plunges Over 900 Points, Nifty 50 Falls Below 25,700; PSU Bank Stocks Tumble 3.75% - Dalal Street Investment Journal",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVmRLUE1fSmFhcjR5bThyNnM3ckVJOUVHTXFrOFFEYUZ2Q3gtVDg0OFk0OFotUzJYMjM0WWRoeTdmRjBFdmlMMUozOXk3c2c5czVfcC1taFVZNFloU1FjSnhzQlFSTmlVQUVldmw5Y19PU0ktc09TdXo1U2YzS3g0NlhvVW1vOEM0QmpxRWVXYWRyd2pTSGdvdy1yUXNidVRSY3lJaHZOcFlxUlExaE9rak9MSG9TNEYtUW9uUDBGZEFQeU5icWJOTzhxRDRERFNEeklhdHlmbWVSbmpnZmNF?oc=5",
-      "published": "2026-12-16T10:40:36+00:00",
-      "rss_summary": "Closing Bell: Sensex Plunges Over 900 Points, Nifty 50 Falls Below 25,700; PSU Bank Stocks Tumble 3.75% &nbsp;&nbsp; Dalal Street Investment Journal",
-      "hinglish_title": "Closing Bell: Sensex 900 Points Gira, PSU Banks 3.75% Toote",
-      "explanation": "Trading day ke aakhiri ghante mein Sensex 900 points se zyada fisal gaya aur Nifty 50 25,700 ke neeche band hua. PSU Bank ke shares mein sabse zyada nuksan raha, jisme lagbhag 3.75 percent ki girawat dekhi gayi. Zyada details ke liye original report dekhein."
-    },
-    {
       "category": "Companies",
       "source": "Business Standard Companies",
       "title": "VyomIC raises $11.5 mn to develop GPS-jamming-resistant satellite network",
@@ -362,44 +172,234 @@
       "explanation": "Indian startup VyomIC ne $11.5 million ki nayi funding round complete ki hai, jiska lead Rainmatter ne kiya hai. Yeh funding GPS-jamming se surakshit satellite network banane ke liye use ki jayegi. Company ka pehla launch 2027 mein planned hai aur 2033 tak 250 satellites ka constellation taiyar kiya jayega."
     },
     {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Sensex plunges 923 points, Nifty drops 234 points as IT, bank stocks drag markets - Telegraph India",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM0E2amxBTWtNeVBKbDl1OVgwVVdHYVR5d05rcUNBUGl0OW9xNTQ4LUczTVJCeVFwNk1vWVB6QVc5R0cwR2FmMFdjb1IzckpuZkZmT1dnUDQ1blNvdjFJNllaNnN1LWg3UFhLcXdjWEYzUzlMMnpRVVRjd08yNDRsSU5fcnpnd29HNVRzMEFna1VxbHEtRXlfdEctaTRyN2ZsLWpRN05lM23SAa4BQVVfeXFMT080SzdTWDN1QzFFU1R5UHFCeWYtSm4tZXVKVVY3WVR4MW9aRnplOFMzaHJ5b1Z4bTlJM3JRVkYwMFhOYkYwOTFsWm5ZdlpOWDV6LWlISFhNRGdBVGJRN3l4cUQ0LTFST3JVOG5oWmdGYkFwMlNCWnlOS2Z0VlhjS1lzblE0aWFLX1cxeXpPUmtVYnlWc1VxRWVYdUlLV1Vfc1dLTmUwa0dYX1cwM2Z3?oc=5",
-      "published": "2026-12-16T10:29:29+00:00",
-      "rss_summary": "Sensex plunges 923 points, Nifty drops 234 points as IT, bank stocks drag markets &nbsp;&nbsp; Telegraph India",
-      "hinglish_title": "IT Aur Bank Shares Mein Sell-off, Nifty 234 Points Gira",
-      "explanation": "IT aur banking shares mein achanak aayi bikwali ke karan Sensex 923 points niche ludhak gaya. Saath hi Nifty 50 bhi 234 points ki kami ke sath band hua. Zyada details ke liye original report dekhein."
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "INOXAP expands SAIL partnership with new gas supply deal for Bhilai plant",
+      "link": "https://www.business-standard.com/companies/news/inoxap-expands-sail-partnership-with-new-gas-supply-deal-for-bhilai-plant-126121600754_1.html",
+      "published": "2026-12-16T10:05:51+00:00",
+      "rss_summary": "Under the agreement, INOXAP will build, own and operate a cryogenic air separation unit to meet the industrial gas requirements of SAIL's Bhilai facility",
+      "hinglish_title": "",
+      "explanation": ""
     },
     {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Stock Market Highlights: Sensex Ends 923 Points Lower, Nifty 50 At 25,667; Bank of Maharashtra Cracks 9%, Sun Pharma Up 2% - NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQRF9CVUtvZ2k5NG9VdXh1ZGYtcVVTMlAyeWtTOHE5OW9MQ3ozS1Z4eE1pTVV0ZFFCNjk1MUhIaEd6NmVGVXI3bG91cWdWQ1VROHdMSFNvWTk5djBNT1p0MHJZcS1Rb3F0MldJV1RjaDk2WVpUSU1yZThMTHM5eWQtcDhMd25FX2NtaEdqUXBwdDJfVENTT3BXbHBFc3RBdkF5TVd1enNlWUlNQW5JT010anhOMWR5bEZSY0lTS3QwVFBTcUxjaHNJYlphOXpFOFY5cHA1b3plWERMZGlBbEdaNlNMd2RTRC1BX0lQU3VsclBzUDl1dF83MHJsa3E5d05wZDdpWVNXR0RBcUtw0gGUAkFVX3lxTE1FLURrOWkwbjZqaXNzbEpWQlViSFhITmVpc2s3VzhES0JFcWxCdVA3VGdIbXVyemZKRjZxMVpKOUd3QmdZQmZ0Q1paSklyZGhOYWIzQ1ZjTldpaTgxeV8wWmZGSWduQS1LVVhRNTNxT2JGWmJrWlVLTUxha01kdTJveE9ZQnc2WFhtTE9CYXZpLXVaMmc5cE91WldJOWpQSVZsaWRqdGdpTkhQd1AzRWtOMEdlQ2dsMEI5eU9VMXJMcjJ0ZVhkYUx5WjlLZ2VqcGVwZDJsVm1GTmo3TER6d081aXNCb21iT0luN3ZuQlNBUkFhaFY0SU1Bc0FUN2gxYW51VWk0cnN4SG5HNTdPdi1JT3FENQ?oc=5",
-      "published": "2026-12-16T10:29:06+00:00",
-      "rss_summary": "Stock Market Highlights: Sensex Ends 923 Points Lower, Nifty 50 At 25,667; Bank of Maharashtra Cracks 9%, Sun Pharma Up 2% &nbsp;&nbsp; NDTV Profit",
-      "hinglish_title": "Sensex 923 Points Fisla, Bank of Maharashtra 9% Gira, Sun Pharma Tezi Par",
-      "explanation": "Stock market mein tezi se bikwali aayi jisse Sensex 923 points girkar band hua aur Nifty 50 25,667 par settle hua. Bank of Maharashtra ke shares lagbhag 9 percent tak fisal gaye. Wahi dusri taraf Sun Pharma ke share mein lagbhag 2 percent ki badhotari dekhi gayi."
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "PNB launches annuity deposit scheme with assured fixed monthly payouts",
+      "link": "https://www.business-standard.com/companies/news/pnb-launches-annuity-deposit-scheme-with-assured-fixed-monthly-payouts-126121600633_1.html",
+      "published": "2026-12-16T09:21:24+00:00",
+      "rss_summary": "Punjab National Bank (PNB), the country's second-largest public sector lender, on Wednesday launched an annuity deposit scheme that allows customers to make a one-time lump-sum investment and receive fixed monthly payouts. Each monthly payout comprises both principal and interest, giving customers with a steady and predictable income source backed by the safety of a bank deposit, PNB said in a statement. The scheme is designed to meet the financial needs of customers across age groups looking for assured returns with safety of funds. It is aimed at individuals with specific financial goals, parents looking to arrange regular funds for their children's education expenses, and senior citizens, pensioners and retirees seeking financial stability, it said. Highlighting key features, PNB said the scheme offers guaranteed monthly payout of principal and interest with the fully protected deposit. The scheme allows a one-time lump-sum investment starting at Rs 1 lakh, in multiples of Rs .",
+      "hinglish_title": "",
+      "explanation": ""
     },
     {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Sensex plunges 923 points, Nifty falls 234 amid global risk aversion; IT stocks drag - ANI News",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObFN4RklXRW02d0hMRWdHZFdBNUR3c2hOeWVVOFphWGw1aU1uOXdHRUVjVTAtcklFZmVuMDFrYzdXV3h4Z29KeGhxQUlxczlmZ0NGdm5KZmxFazdkZHFaODlZVHhDVGNuemZ1Vm95TTloaXkwd1VJX0RVa0ZyNzVrWGxmMXNWb245eG5xblRxRVdWLWg1cGNaODMwVjlfVElFQllWNnpTQk1WVE9UN2ZnRTVrOGU3S003OUxmVFE0N3hvTEpMOHlpeTQ0LVBrNlU?oc=5",
-      "published": "2026-12-16T10:27:00+00:00",
-      "rss_summary": "Sensex plunges 923 points, Nifty falls 234 amid global risk aversion; IT stocks drag &nbsp;&nbsp; ANI News",
-      "hinglish_title": "Market mein tezz girawat, Sensex 923 points toota aur Nifty 234 points fisla",
-      "explanation": "Global risk aversion ki wajah se stock market mein bhari girawat darj ki gayi. Sensex 923 points aur Nifty 234 points slip ho gaya. IT sector ke shares mein aayi kami ne bazaar ko sabse zyada neeche kheencha. Zyada details ke liye original report dekhein."
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "Hyatt strengthens India leadership with two senior-level appointments",
+      "link": "https://www.business-standard.com/companies/news/hyatt-appoints-shrikant-wakharkar-sujatha-kumar-to-senior-leadership-roles-in-india-126121600654_1.html",
+      "published": "2026-12-16T09:12:15+00:00",
+      "rss_summary": "Hyatt has appointed Shrikant Wakharkar as vice-president of operations and Sujatha V Kumar as regional vice-president of brand and marketing for India and Southwest Asia",
+      "hinglish_title": "",
+      "explanation": ""
     },
     {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "India VIX Rises 2.11% to 14.55 as Sensex, Nifty Fall - HDFC Sky",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSmpCRDJQMGdMQXN0cjJWdWN6VkhtNnZkT1Q1M2gzWXlIbHdvOEdaTEdRdUZSRGY3Ulh5N3VYWFY2eWVQYko3MUhlSGN1dlRTRHY5R2dEYTkwRTFmamN6YndsRzVkeml6RXAwT0xjbC1VWUhrTGoyTEU4aGRDZUpWaG05b3VHcC1ORDdnVTJXdkdtSW1zaFl2cGtqQUlJM0gwcDc0aXhIa2NBMFRJd01XcHRaM3FKdi0xczRUSEJiMTNjbWtXR0E?oc=5",
-      "published": "2026-12-16T10:24:35+00:00",
-      "rss_summary": "India VIX Rises 2.11% to 14.55 as Sensex, Nifty Fall &nbsp;&nbsp; HDFC Sky",
-      "hinglish_title": "India VIX 2.11% badh kar 14.55 par pahuncha, Sensex aur Nifty mein girawat",
-      "explanation": "Sensex aur Nifty mein fall aane ke beech India VIX mein badhat dekhi gayi hai. India VIX 2.11% badh kar 14.55 ke level par pahunch gaya. Zyada details ke liye original report dekhein."
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "Motherson to acquire stakes in two overseas firms valued at up to $533 mn",
+      "link": "https://www.business-standard.com/companies/news/motherson-to-acquire-stakes-in-two-overseas-firms-valued-at-up-to-533-mn-126121600532_1.html",
+      "published": "2026-12-16T08:29:10+00:00",
+      "rss_summary": "Auto components major Samvardhana Motherson International Ltd on Wednesday announced acquisitions of the Philippines-based Integrated Micro-Electronics Inc (IMI) and Japan's Akebono Brake Industry, with the combined valuation of the two companies pegged at USD 511-533 million. The company, through its indirect wholly-owned subsidiary Motherson Global Investments BV, has signed definitive agreements to acquire a majority stake in IMI and take control of Akebono through a cash tender offer. Motherson has entered into a share purchase agreement to acquire approximately 52.7 per cent stake in IMI held by its existing shareholders. It will also make a mandatory tender offer to the remaining shareholders, with the intention of acquiring up to 100 per cent of company and subsequently delisting it. The transaction values IMI at USD 269-291 million, corresponding to an offer price of Philippine peso (PHP) 7.74-8.37 per share, subject to adjustments before the launch of the tender offer. Th",
+      "hinglish_title": "Motherson Karegi Do Videshi Companies Mein Hissedari Ka Sauda",
+      "explanation": "Motherson do overseas firms mein hissa khareedne ja rahi hai jinki value $533 million tak aanki gayi hai. Is deal ke jariye company India ke electronics manufacturing services aur global braking systems market mein entry karegi. Isse Motherson ka presence non-auto segment mein aur mazboot hoga."
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "IDFC First Bank board approves appointment of two independent directors",
+      "link": "https://www.business-standard.com/companies/news/idfc-first-bank-appoints-durgesh-pandey-joydeep-dutta-as-independent-directors-126121600554_1.html",
+      "published": "2026-12-16T08:08:07+00:00",
+      "rss_summary": "IDFC First Bank has appointed Durgesh Pandey and Joydeep Dutta as additional non-executive independent directors for four years",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "Delhi circle rate hike explained: Will buying a home become more expensive?",
+      "link": "https://www.business-standard.com/finance/personal-finance/delhi-circle-rate-hike-explained-will-buying-a-home-become-more-expensive-126121600250_1.html",
+      "published": "2026-12-16T07:30:28+00:00",
+      "rss_summary": "Agricultural land rates nearly quadruple to Rs 2 crore per acre, construction costs rise 40-50%; new valuation rules also affect DDA flats, private apartments and commercial properties.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "Year-ender review: Experts on how much life insurance cover you really need",
+      "link": "https://www.business-standard.com/finance/personal-finance/year-ender-review-experts-on-how-much-life-insurance-cover-you-really-need-126121600358_1.html",
+      "published": "2026-12-16T06:15:50+00:00",
+      "rss_summary": "Experts recommend reassessing protection needs, checking policy gaps and understanding tax and regulatory changes that could affect insurance decisions",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "Aditya Birla Renewables to get another ₹1,500 crore from BlackRock",
+      "link": "https://www.business-standard.com/companies/news/aditya-birla-renewables-to-get-another-1-500-crore-from-blackrock-126121600267_1.html",
+      "published": "2026-12-16T05:14:24+00:00",
+      "rss_summary": "BlackRock's infrastructure fund will invest another ₹1,500 crore in Aditya Birla Renewables, while parent Grasim Industries will separately infuse ₹600 crore into the renewable energy company",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "Rupee falls by 11 paise to 92.10 against US dollar during early trade",
+      "link": "https://www.business-standard.com/finance/news/rupee-falls-by-11-paise-to-92-10-against-us-dollar-during-early-trade-126121600231_1.html",
+      "published": "2026-12-16T04:53:13+00:00",
+      "rss_summary": "The rupee depreciated 11 paise to 92.10 against the US dollar in early trade on Wednesday due to a stronger dollar and elevated crude oil prices, a day after hitting its 9-month high, buoyed by optimism over the India-US interim trade deal. However, Foreign Institutional Investor (FII) inflows and optimism surrounding the trade deal cushioned the rupee's fall, forex traders said. At the interbank foreign exchange market, the rupee opened stronger at 91.90 against the dollar and moved in a range of 91.90 to 92.11 before touching 92.10, registering a fall of 11 paise from the previous close. The local currency gained 18 paise to hit a nine-month high of 91.99 against the dollar on Tuesday, buoyed by softer crude oil prices and positive sentiment after the conclusion of India-US interim trade deal. \"The rupee was slightly weak on a strong dollar and expectations of a weak opening in the domestic markets. We expect the rupee to trade with a slight negative bias. Elevated US treasury ..",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "Delhi hikes circle rates by 20%: What it means for homebuyers and sellers",
+      "link": "https://www.business-standard.com/finance/personal-finance/delhi-hikes-circle-rates-by-20-what-it-means-for-homebuyers-and-sellers-126121600214_1.html",
+      "published": "2026-12-16T04:30:52+00:00",
+      "rss_summary": "The revision comes after more than a decade, with Delhi's residential circle rates last revised in 2014.",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "Rapido's Ownly targets 10-fold order growth in 2027, expands to 8 cities",
+      "link": "https://www.business-standard.com/companies/news/rapido-ownly-targets-10-fold-order-growth-in-2027-expands-to-eight-cities-126121600215_1.html",
+      "published": "2026-12-16T04:28:31+00:00",
+      "rss_summary": "After crossing 10 million orders in Bengaluru, the platform is focusing on customer adoption and restaurant onboarding, while betting on its zero-commission model and Rapido's mobility network",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "Mettle Capital closes $335 million debut fund to back AI startups",
+      "link": "https://www.business-standard.com/companies/start-ups/mettle-capital-closes-335-million-debut-fund-to-back-ai-startups-126121600129_1.html",
+      "published": "2026-12-16T03:03:03+00:00",
+      "rss_summary": "Mettle plans to write checks of $5 million to $30 million to about 20 startups, participating in seed to Series B rounds",
+      "hinglish_title": "",
+      "explanation": ""
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "GrowthCap Ventures launches ₹1,000 crore fund for deep tech, AI, fintech",
+      "link": "https://www.business-standard.com/markets/mutual-fund/growthcap-ventures-launches-1-000-crore-fund-for-deep-tech-ai-fintech-126121501272_1.html",
+      "published": "2026-12-16T00:35:39+00:00",
+      "rss_summary": "GrowthCap Ventures plans to back 30 early-stage Indian startups with initial investments of ₹10-15 crore each, reserving half of its ₹1,000 crore fund for follow-on investments",
+      "hinglish_title": "GrowthCap Ventures Ne Deep Tech, AI Aur Fintech Ke Liye Launch Kiya ₹1,000 Crore Ka Fund",
+      "explanation": "GrowthCap Ventures ne early-stage Indian startups ke liye ₹1,000 crore ka naya fund shuru kiya hai. Is fund se lagbhag 30 startups ko ₹10-15 crore ka initial investment milne ki umeed hai. Saath hi, is fund ka aadha hissa aage aane wale follow-on investments ke liye reserve rakha gaya hai."
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "'Typing error' stalls production, sales at India's biggest power bank maker",
+      "link": "https://www.business-standard.com/companies/news/typing-error-stalls-production-sales-at-india-s-biggest-power-bank-maker-126121501455_1.html",
+      "published": "2026-12-15T19:10:14+00:00",
+      "rss_summary": "Ambrane, which makes over 2.5 million power banks a year, leads the market ahead of electronics giants such as China's Xiaomi and India's boAt, according to Counterpoint Research",
+      "hinglish_title": "Typing Error Ki Wajah Se Desh Ke Sabse Bade Power Bank Maker Ka Production Ruka",
+      "explanation": "Ek typing error ki wajah se India ke sabse bade power bank maker Ambrane ka production aur sales ruk gaya hai. Counterpoint Research ke mutabik Ambrane saal me 25 lakh se zyada power banks banata hai. Ye company Xiaomi aur boAt jaise bade electronics brands se aage market lead karti hai. Zyada details ke liye original report dekhein."
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "Early settlement of FCNR(B) claims on depositor's death allowed by RBI",
+      "link": "https://www.business-standard.com/finance/news/early-settlement-of-fcnr-b-claims-on-depositor-s-death-allowed-by-rbi-126121501573_1.html",
+      "published": "2026-12-15T16:54:43+00:00",
+      "rss_summary": "RBI clarifies that banks can settle claims on deceased FCNR(B) depositors before the one-year lock-in ends, but cannot cancel the corresponding swap with the central bank.",
+      "hinglish_title": "FCNR(B) Depositor Ki Death Par Early Claim Settle Karne Ki RBI Ne Di Manzoori",
+      "explanation": "RBI ne clarify kiya hai ki agar kisi FCNR(B) depositor ki death ho jaye, toh banks ek saal ka lock-in period pura hone se pehle claim settle kar sakte hain. Lekin banks central bank ke sath kiya gaya corresponding swap cancel nahi kar sakenge. Ye niyam FCNR(B) depositors ke settlement process ko aasan banata hai."
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "Bima Sugam's motor insurance goes live for new private cars, 2-wheelers",
+      "link": "https://www.business-standard.com/finance/insurance/bima-sugam-rolls-out-motor-insurance-for-new-cars-two-wheelers-in-beta-126121501513_1.html",
+      "published": "2026-12-15T16:15:38+00:00",
+      "rss_summary": "Bima Sugam's motor insurance offering, Bima Vahan, allows customers to compare premiums, customise coverage and purchase policies directly from 12 participating general insurers",
+      "hinglish_title": "Bima Sugam Ka Bima Vahan Hua Live, Nayi Cars Aur 2-Wheelers Ke Liye Shuru",
+      "explanation": "Bima Sugam ka motor insurance offering Bima Vahan ab nayi private cars aur two-wheelers ke liye live ho gaya hai. Is platform par customers alag-alag premiums compare kar sakte hain aur coverage customise kar sakte hain. Saath hi 12 participating general insurers se direct policy khareedne ki suvidha bhi mil rahi hai."
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "RBI overhauls business correspondent norms, prohibits credit risk-sharing",
+      "link": "https://www.business-standard.com/finance/news/rbi-overhauls-business-correspondent-norms-prohibits-credit-risk-sharing-126121501443_1.html",
+      "published": "2026-12-15T15:28:24+00:00",
+      "rss_summary": "The revised framework, effective April 1, 2027, mandates fixed and variable remuneration for business correspondent banking outlets and prohibits credit risk-sharing with lenders",
+      "hinglish_title": "RBI Ne Badle Business Correspondent Ke Niyam, Credit Risk-Sharing Par Lagai Rok",
+      "explanation": "Reserve Bank of India ne business correspondent ke norms me bada badlav kiya hai. Naya revised framework 1 April 2027 se lagu hoga. Iske tehat business correspondent banking outlets ke liye fixed aur variable remuneration mandatory hoga aur lenders ke sath credit risk share karne par pabandi lagayi gayi hai."
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "RBI asks banks to settle FCNR claims if depositor dies during lock-in",
+      "link": "https://www.business-standard.com/finance/news/rbi-asks-banks-to-settle-fcnr-claims-if-depositor-dies-during-lock-in-126121501418_1.html",
+      "published": "2026-12-15T15:21:36+00:00",
+      "rss_summary": "The Reserve Bank of India on Tuesday clarified that banks must settle claims on FCNR (B) deposits mobilised under the swap scheme if a depositor dies within the one-year lock-in period. In a notification, the central bank said the swap undertaken by the bank with the RBI against those deposits will not be cancelled. As per the RBI's guidelines, FCNR (B) deposits mobilised under the swap scheme have a one-year lock-in period. Prior to this notification, the central bank's norms stated that banks might allow premature withdrawal of such deposits after one year, at their discretion and according to their internal policy. However, swaps undertaken with the RBI cannot be cancelled. In June, the central bank introduced special dollar-rupee swap facilities to attract foreign currency through fresh Foreign Currency Non-Resident (Bank) deposits, external commercial and overseas foreign currency borrowings. The scheme offered banks incentives to mobilise fresh FCNR (B) deposits with a minimu",
+      "hinglish_title": "Lock-in Ke Dauran Depositor Ki Maut Par FCNR Claims Settle Karein Banks: RBI",
+      "explanation": "RBI ne banks ko nirdesh diya hai ki swap scheme ke tehat jama FCNR (B) deposits par agar depositor ki ek saal ke lock-in me death hoti hai toh claims settle karein. Halanki central bank ke sath ki gayi swap deals cancel nahi hongi. June me RBI ne foreign currency aakarshit karne ke liye special dollar-rupee swap facilities shuru ki thi."
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "Aktoria raises $6 million to scale real-world data collection for robots",
+      "link": "https://www.business-standard.com/companies/start-ups/aktoria-raises-6-million-to-scale-real-world-data-collection-for-robots-126121501330_1.html",
+      "published": "2026-12-15T14:18:42+00:00",
+      "rss_summary": "The Accel-backed teleoperation startup, which claims to be profitable less than six months after its founding, will expand its Noida facility and scale data collection globally",
+      "hinglish_title": "Robotics Teleoperation Startup Aktoria Ne Jutaye $6 Million, Noida Facility Ka Hoga Vistar",
+      "explanation": "Accel-backed teleoperation startup Aktoria ne robot data collection badhane ke liye 6 million dollars ka fund raise kiya hai. Company ne shuru hone ke 6 mahine ke andar profitable hone ka dawa kiya hai. Is funding se company apni Noida facility badhayegi aur globally real-world data collection scale karegi."
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "HDFC Bank appoints Anshula Kant, two others as new independent directors",
+      "link": "https://www.business-standard.com/companies/people/hdfc-bank-appoints-anshula-kant-two-others-as-new-independent-directors-126121501307_1.html",
+      "published": "2026-12-15T14:08:31+00:00",
+      "rss_summary": "The appointments come ahead of the completion of the tenures of existing independent directors Sandeep Parekh and M D Ranganath in January and are subject to shareholders' approval",
+      "hinglish_title": "HDFC Bank Me Anshula Kant Samet Teen Naye Independent Directors Huye Niyukt",
+      "explanation": "HDFC Bank ne Anshula Kant aur do anya logo ko naye independent directors ke roop me appoint kiya hai. Ye appointments existing directors Sandeep Parekh aur M D Ranganath ka tenure January me pura hone se pehle huye hain. Ye naye appointments ab shareholders ke approval par depend karenge."
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "Carrier targets $1 billion India revenue by 2030, bets on data centre boom",
+      "link": "https://www.business-standard.com/companies/news/carrier-targets-1-billion-india-revenue-by-2030-bets-on-data-centre-boom-126121501285_1.html",
+      "published": "2026-12-15T14:01:08+00:00",
+      "rss_summary": "Carrier expects to achieve its India revenue target ahead of schedule, driven by rising demand from data centres, commercial real estate and investments in local manufacturing",
+      "hinglish_title": "Carrier 2030 Tak India Me $1 Billion Revenue Ka Rakhta Hai Target",
+      "explanation": "Carrier ne saal 2030 tak India se 1 billion dollar revenue hasil karne ka lakshya rakha hai aur company ise samay se pehle pura karne ki ummeed kar rahi hai. Data centres aur commercial real estate ki badhti demand se company ko bada fayda ho raha hai. Iske sath hi company local manufacturing me bhi investment badha rahi hai."
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "Corporate bond issuances set to surge in Q4 as firms seek cheaper funds",
+      "link": "https://www.business-standard.com/finance/news/corporate-bond-issuances-set-to-surge-in-q4-as-firms-seek-cheaper-funds-126121501250_1.html",
+      "published": "2026-12-15T13:44:30+00:00",
+      "rss_summary": "Corporate bond issuances could exceed ₹1 trillion a month between December and March as banks, NBFCs, PSUs and companies tap the debt market for relatively cheaper funding",
+      "hinglish_title": "Q4 Me Corporate Bond Issuances Me Aayegi Tezi, Har Mahine ₹1 Trillion Se Zyada Ka Anuman",
+      "explanation": "December se March ke beech corporate bond issuances har mahine 1 trillion rupees se zyada ho sakte hain. Sasti funding pane ke liye banks, NBFCs, PSUs aur private companies debt market ka rukh kar rahi hain. Companies fourth quarter me funding costs kam karne par dhyan de rahi hain."
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "Maruti Suzuki announces fifth car price hike since May amid rising costs",
+      "link": "https://www.business-standard.com/companies/news/maruti-suzuki-announces-fifth-car-price-hike-since-may-amid-rising-costs-126121501233_1.html",
+      "published": "2026-12-15T13:37:35+00:00",
+      "rss_summary": "Maruti Suzuki will raise prices of select car models by up to ₹30,000 from January 2027, citing sustained cost pressures and the need to pass on part of the burden to customers",
+      "hinglish_title": "Maruti Suzuki Ne Car Prices Me Badhotri Ka Kiya Ailan, January 2027 Se Badhenge Daam",
+      "explanation": "Maruti Suzuki ne select car models ki keemato me 30,000 rupees tak ki badhotri karne ka ailan kiya hai. May ke baad se company ki taraf se ye paanchvi price hike hai. Company ke mutabik lagatar badh rahe cost pressure ke chalte iska kuch hissa customers par daalna pad raha hai."
     }
   ]
 }
