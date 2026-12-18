@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-18T16:38:03.214434+00:00",
+  "updated": "2026-12-18T20:51:04.790734+00:00",
   "items": [
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "Lentra plans AI platform for banks, eyes expansion into overseas markets",
+      "link": "https://www.business-standard.com/companies/news/lentra-plans-ai-platform-for-banks-eyes-expansion-into-overseas-markets-126121801499_1.html",
+      "published": "2026-12-18T18:13:45+00:00",
+      "rss_summary": "Lentra's upcoming AI platform will help lenders improve credit risk management and customer interactions, with the company planning overseas expansion in one to two years.",
+      "hinglish_title": "Lentra banks ke liye AI platform karega launch, overseas expansion par nazar",
+      "explanation": "Lentra ek naya AI platform laane ki planning kar raha hai jo banks aur lenders ko credit risk management behtar karne mein madad karega. Is platform ke zariye customer interactions ko bhi sudhara ja sakega. Sath hi company agle ek se do saal mein overseas markets mein expand karne ka plan bana rahi hai."
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "RBI board approves KYC, AML and customer service norms for external review",
+      "link": "https://www.business-standard.com/finance/news/rbi-board-approves-kyc-aml-and-customer-service-norms-for-external-review-126121801498_1.html",
+      "published": "2026-12-18T18:10:52+00:00",
+      "rss_summary": "At its 626th meeting in Shillong, the RBI board approved KYC and AML regulations, the Depositor Education and Awareness Fund Scheme and customer service norms for external review",
+      "hinglish_title": "RBI board ne KYC, AML aur customer service rules ke external review ko di manzoori",
+      "explanation": "RBI board ki 626th meeting Shillong mein aayojit hui. Is meeting mein KYC aur AML regulations ke external review ko approve kiya gaya. Sath hi Depositor Education and Awareness Fund Scheme aur customer service norms ko bhi review ke liye manzoori mili hai."
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "Are you making these MF portfolio mistakes? A year-end review can help",
+      "link": "https://www.business-standard.com/finance/personal-finance/are-you-making-these-mf-portfolio-mistakes-a-year-end-review-can-help-126121801442_1.html",
+      "published": "2026-12-18T17:16:32+00:00",
+      "rss_summary": "A year-end MF portfolio review can help investors assess progress towards financial goals, identify underperformers and overlap, and make necessary allocation changes",
+      "hinglish_title": "Mutual Fund portfolio ka year-end review: Galatiyan sudharne ka sahi mauka",
+      "explanation": "Mutual fund portfolio ka saal ke aakhir mein review karna investors ke liye faaydemand sabit ho sakta hai. Isse investors apne financial goals ki progress track kar sakte hain. Sath hi underperforming funds, portfolio overlap pehchanne aur zaroori asset allocation badalne mein bhi madad milti hai."
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Sebi mandates regulatory nods for financial ads with celebrities",
+      "link": "https://www.business-standard.com/markets/news/sebi-mandates-regulatory-nods-for-financial-ads-with-celebrities-126121801432_1.html",
+      "published": "2026-12-18T17:04:19+00:00",
+      "rss_summary": "Sebi's common advertisement code will require prior approval for celebrity-led financial ads and mandate standard risk warnings and disclaimers across regulated entities",
+      "hinglish_title": "Sebi ka naya niyam: Celebrities wale financial ads ke liye leni hogi regulatory approval",
+      "explanation": "Sebi ne financial ads ko lekar naye common advertisement code ke rules tay kiye hain. Ab celebrity-led financial advertisements ke liye pehle se regulatory approval lena zaroori hoga. Iske alawa regulated entities ke sabhi ads mein standard risk warnings aur disclaimers lagana bhi mandatory kar diya gaya hai."
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "Kotak Mahindra Bank gets RBI nod to buy up to 9.99% in IndusInd Bank",
+      "link": "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html",
+      "published": "2026-12-18T16:27:29+00:00",
+      "rss_summary": "The RBI's approval is valid for one year, with Kotak Mahindra Bank required to seek fresh regulatory approval if its holding falls below 5 per cent and it seeks to raise it again",
+      "hinglish_title": "Kotak Mahindra Bank ko IndusInd Bank mein 9.99% tak stake lene ke liye RBI ki mili manzoori",
+      "explanation": "Kotak Mahindra Bank ko IndusInd Bank mein 9.99% tak hissedari khareedne ke liye RBI se approval mil gaya hai. RBI ki yeh permission ek saal ke liye valid rahegi. Agar bank ki holding 5% se kam hoti hai aur woh ise dubara badhana chahta hai, toh use dobara nayi regulatory approval leni hogi."
+    },
     {
       "category": "Markets",
       "source": "Business Standard Markets",
@@ -8,18 +58,18 @@
       "link": "https://www.business-standard.com/markets/ipo/svatantra-microfin-ipo-subscribed-2-31-times-as-qibs-lead-investor-demand-126121801321_1.html",
       "published": "2026-12-18T15:47:18+00:00",
       "rss_summary": "Svatantra Microfin's ₹2,115 crore IPO received bids for 330.4 million shares against 142.8 million shares on offer, with the institutional portion subscribed 5.06 times",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Svatantra Microfin ka IPO 2.31 guna bhara, QIBs ne dikhaya sabse zyada interest",
+      "explanation": "Svatantra Microfin ke ₹2,115 crore ke IPO ko overall 2.31 times subscription mila hai. Offer par rakhe gaye 142.8 million shares ke mukable 330.4 million shares ke liye bids aayi hain. Isme institutional investors yaani QIB portion ko 5.06 times subscribe kiya gaya."
     },
     {
       "category": "Markets",
       "source": "Google News India Markets",
       "title": "Sensex, Nifty Close Slightly Higher Amid Volatile Trading - INDIA New England News",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGNnYnd2RFpEejVCNmQ3WTc3YUFvLVBpOTM5b2QzajBoSkwyTWdDeWxYS1JfWkxLVEwwZlRvSGV4SlIzQUJVU1hpRW9TSEoxM042LUJoSjZlX0tRNnJLQ1Y0TmhDdGYwWXY0YkFzcDRRendvUk0yYlZCVlU2dnBQMGttQVR3SWQ5S3pidXV3?oc=5",
-      "published": "2026-12-18T15:10:15+00:00",
+      "published": "2026-12-18T14:59:44+00:00",
       "rss_summary": "Sensex, Nifty Close Slightly Higher Amid Volatile Trading &nbsp;&nbsp; INDIA New England News",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Volatile trading ke beech Sensex aur Nifty thodi badhat ke sath band",
+      "explanation": "Bhartiya share market mein utaar-chadhaav bhare session ke baad Sensex aur Nifty halke gains ke sath band huye. Available report mein iske alawa zyada details share nahi ki gayi hain. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Companies",
@@ -28,8 +78,8 @@
       "link": "https://www.business-standard.com/companies/news/teradyne-robotics-opens-bengaluru-r-d-centre-as-india-s-robot-demand-rises-126121801251_1.html",
       "published": "2026-12-18T14:56:52+00:00",
       "rss_summary": "The centre houses more than 25 engineers working on physical AI, perception, simulation and robotics software, and offers application, training and technical support services",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Teradyne Robotics ne Bengaluru mein shuru kiya naya R&D centre",
+      "explanation": "India mein robots ki badhti demand ke beech Teradyne Robotics ne Bengaluru mein apna R&D centre open kiya hai. Is centre mein 25 se zyada engineers physical AI, perception, simulation aur robotics software par kaam kar rahe hain. Sath hi yeh centre application, training aur technical support services bhi provide karega."
     },
     {
       "category": "Markets",
@@ -38,8 +88,8 @@
       "link": "https://www.business-standard.com/markets/news/bse-shares-surge-over-9-as-brokerages-raise-targets-after-fee-hike-126121800733_1.html",
       "published": "2026-12-18T14:55:50+00:00",
       "rss_summary": "Brokerages raise earnings estimates after exchange aligns options fees with NSE",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Options fees hike ke baad brokerages ne badhaye targets, BSE ke shares 9% se zyada uchhle",
+      "explanation": "BSE ke shares mein trading ke dauran 9% se zyada ki tezi dekhi gayi. Exchange ne apne options fees ko NSE ke barabar align kar diya hai. Is kadam ke baad kai brokerages ne BSE ke earnings estimates aur targets ko badha diya hai."
     },
     {
       "category": "Economy",
@@ -48,18 +98,18 @@
       "link": "https://www.business-standard.com/finance/news/rbi-to-conduct-1-trillion-28-day-vrr-auction-on-monday-amid-liquidity-gap-126121801239_1.html",
       "published": "2026-12-18T14:53:42+00:00",
       "rss_summary": "Net liquidity in the banking system was in a deficit of ₹3.06 trillion on Thursday, the latest data from the RBI showed",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Liquidity deficit ke beech RBI Monday ko karega ₹1 trillion ka 28-day VRR auction",
+      "explanation": "RBI banking system mein liquidity shortfall ko door karne ke liye Monday ko ₹1 trillion ka 28-day Variable Repo Rate (VRR) auction aayojit karega. RBI ke latest data ke mutabiq, Thursday ko banking system mein net liquidity deficit ₹3.06 trillion tak pahunch gaya tha."
     },
     {
       "category": "Economy",
       "source": "Business Standard Finance",
-      "title": "MPC minutes: Resilient growth, broadening price pressures drove 50 bps hike",
+      "title": "RBI MPC minutes: Broadening price pressures underpinned 50 bps hike",
       "link": "https://www.business-standard.com/finance/news/mpc-minutes-resilient-growth-broadening-price-pressures-drove-50-bps-hike-126121801226_1.html",
-      "published": "2026-12-18T14:46:05+00:00",
+      "published": "2026-12-18T14:46:01+00:00",
       "rss_summary": "Five of the six MPC members backed a 50 bps repo rate hike in December as inflation breached the RBI's upper tolerance limit, price pressures widened and growth remained resilient",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "RBI MPC minutes: Mehngai badhne ke chalte lagbhag sabhi members ne kiya tha 50 bps repo hike ka samarthan",
+      "explanation": "RBI Monetary Policy Committee (MPC) ki minutes ke mutabiq, December mein chhah mein se paanch members ne 50 bps repo rate hike ke paksh mein vote kiya tha. Yeh faisla tab liya gaya jab retail inflation RBI ke upper tolerance limit ko paar kar gaya tha. Sath hi price pressures widen ho rahe the, jabki economic growth majboot bani hui thi."
     },
     {
       "category": "Markets",
@@ -68,8 +118,18 @@
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSlAzbmNFcWk3OEVXdGlPTHNjMDFyUXFrMFU1SUpGc2pRN1gzS2RYNWtmenN2RVp6Q01fcHZLbmZkeGp5eTRMend5Q0UtbEJCbENnb3FrRmVCOVBRS1B0ZlRjcEpLLUZoMWVvYi12TmhUbFdyNDBwUlZ1VVd6NmhlVFJyZw?oc=5",
       "published": "2026-12-18T14:39:21+00:00",
       "rss_summary": "F&O Buildup Report Dec 18: 103 Long Signals, BSE Jumps 9.21% as Solar Stocks Slide &nbsp;&nbsp; NiftyTrader",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "F&O Buildup Report: BSE 9.21% uchhla, solar stocks mein dekhi gayi girawat",
+      "explanation": "18 December ke F&O Buildup report ke mutabiq market mein 103 long signals generate huye. Is dauran BSE ke stock mein 9.21% ka bada jump dekhne ko mila, jabki solar stocks mein bikwali rahi. Zyada details ke liye original report dekhein."
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Indian stock market: Sensex, Nifty snap 2-week winning streak as crude prices rise; can 2026 returns turn positive? - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPd19Nb1NzQzRCSGp3c2RMS3VjSTMzNzhQZU5QSHFuXzhBNDVIV0pZUml3M1ljX3FFaThrMGFJeDNQWUJQRmYzWDljdU5rR25NcTJULVVaZHMwSDZ3SDdtQTNlcnFfemN4STJOVjhiUlNFQ2RXMl9VVzYzWEhWX3pTeWFBNUhlMVFNc2puRURBbW5kcG1DckUzdlVKd003ejR3ZGo2d0QyOHpWRnM3MzNzeWV4cXYxNDRPeEdmc2RYRkswbzU5TDRlc0lCY09sV3gyUm8taWhHcHZ3MXpGZHRnU3FKMEpGdFhQVHBDeC1KX3o4ckVHZzMwQ2VhcFdkWEZYNldrdVpueGtNd1JWRkHSAZMCQVVfeXFMTmwtclJINFRUNkNpWG9TaVVlX0FXTzhTaHAySHJHcU1CYVZuUlJWXzd2ZjcwSy11dTV5QngtSWZfbHZwMVFtSjE4aXc5VmY3VnloR2hwWkRWYVJ1YkdrS1kySVAweUhOUEhnN2xnaGVSNkVtN0JuNkxKcDc3R0ktNF8wWWQ1QTVCUnpZSU8zWTRRNV9xeV9KSDF0TDcyd2dmRnIzWWdYbHIzVjdYSnN6aVRzUkJROVpWcnNCUDE5MlE1UkdLTHV2dWNkNmVzTEVFSFJwV2tnYkdSM1RIOTdFbXU4QUVRYXhndWlJWXFPR3JlVW1OT1V2S3hpZUVHcnNUeVZyQXU4cEVxNE1oWlZCSW5ab1E?oc=5",
+      "published": "2026-12-18T14:33:09+00:00",
+      "rss_summary": "Indian stock market: Sensex, Nifty snap 2-week winning streak as crude prices rise; can 2026 returns turn positive? &nbsp;&nbsp; Livemint",
+      "hinglish_title": "Crude prices badhne se Sensex aur Nifty ka 2-week winning streak toota",
+      "explanation": "Crude oil ki prices mein tezi ke chalte Indian stock market ke pramukh indices Sensex aur Nifty ka do hafte ka continuous winning streak toot gaya. Market ke 2026 performance aur recovery par analysts nazar rakhe huye hain. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Companies",
@@ -78,8 +138,8 @@
       "link": "https://www.business-standard.com/companies/start-ups/savitar-raises-45-million-eyes-india-workforce-expansion-to-up-to-1-000-126121801191_1.html",
       "published": "2026-12-18T14:29:42+00:00",
       "rss_summary": "The AI company for the energy and utilities sector, which serves five of the top 10 US utility operators, will continue to evaluate options, including access to Indian capital markets",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "AI company Savitar ne jutaye $45 million, India mein 1,000 logon ko hire karne ka plan",
+      "explanation": "Energy aur utilities sector ki AI firm Savitar ne funding round mein $45 million raise kiye hain. Company top 10 US utility operators mein se paanch ko apni services provide karti hai. Savitar ab India mein apna workforce badha kar 1,000 employees tak karne par kaam kar rahi hai aur Indian capital markets mein entry ke options bhi dekh rahi hai."
     },
     {
       "category": "Companies",
@@ -88,38 +148,8 @@
       "link": "https://www.business-standard.com/companies/news/tech-mahindra-overtakes-wipro-in-market-capitalisation-at-1-88-trillion-126121801158_1.html",
       "published": "2026-12-18T14:11:21+00:00",
       "rss_summary": "Tech Mahindra's market capitalisation reached ₹1.88 trillion against Wipro's ₹1.85 trillion amid improved financial performance under the leadership of CEO Mohit Joshi",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "Sebi board to take up FPI relief, SME IPO reforms, fund-use norms on Dec 22",
-      "link": "https://www.business-standard.com/markets/news/sebi-board-to-take-up-fpi-relief-sme-ipo-reforms-fund-use-norms-on-dec-22-126121801126_1.html",
-      "published": "2026-12-18T13:56:38+00:00",
-      "rss_summary": "Sebi may ease disclosure requirements for foreign investors, overhaul SME listing norms, tighten monitoring of issue proceeds and strengthen governance norms for market institutions",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Stock Market Prediction for Monday: Rebound Holds, 21 Dec 2026 - Univest",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZZTdUQmRkZXZUeDhWQURUY1BDTHI3ZGtCOGdKQ3FwbXAyR19uZ21JYk9OOGRjREs3ZlpxVGJNX0lJQ2w1Y0J6aHg0OFhXVThJLTYtRm9lMEdZOGdlZ052cjgwd3hETDlPSDFaMHhleG5fTmdW?oc=5",
-      "published": "2026-12-18T13:49:56+00:00",
-      "rss_summary": "Stock Market Prediction for Monday: Rebound Holds, 21 Dec 2026 &nbsp;&nbsp; Univest",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Stock Market Highlights: Markets end flat; Sensex rises 68 points, Nifty at 25,728.55 - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNMzFmZWh6QXlXcnN3emVubDA3S1FOY182bG1Yc2FBYkwxM1hpZ2FhZG5LZ2JFR1NBRWZoSlB5N2g3YVZJNFVsQUN2VFhCTWhsbDdmMFp3Tm9zdnY2dHFPdnRUTGtwYlExYmh1MFA0cnNiZ3dyRXpXT25ZSHgzQmVKZ0xpUXh6eUh4SWk1dk15elRiVEd3QVFKZHEtem1EbkhRejc0Zm0zWDdjWHJTMHBvTmJTZW83bE00UXhGWFlxQ0szaGRMOS02U3ZQUnA3T0hWeFlWOTdKM0ZYdWhkQ29ncFZfbl9uWnJYcmVRdUlqTWZJT1MtOER6Y1NWQk5RRFRWTlA3eEFKRUZoR2R6RTh0emZ4Q1hpRk1sWjRGTThTckxrYTJjaUZvY2MwYlV2ci1LNXAtRnN30gG7AkFVX3lxTE0zdGZ2ZHBsNlJrcXRabmlaRDdpVkkyeDZkT1dTYWQyR2FDUUEtb1gtMXMzblZkeDl3NVZ3MkUweDBJNnRyZXdQcHlhbk05Umh5cUM0WE1fTVRtMGFpLW5PSzBJSWlFd05NRmtnZ1NEdVpnQWdqb3lrYUpocHlWY3hQRkk4cmJ2TDZLSm9fTFJaOVpOUVAwZEVMMXBrZHhpWTRqZ2FfZGEtMG15cmVpdXJxdDNoU1QxWDlic2l4NnQtVVFKSjVHUlprNmVLNVZCbkVvMV9zODRYQW8yaHRSV3dDd1JLekxFdHhwdWxOanpDOEpxdUkybFRHbFRaZTFzYXE5SlMtOFItVlRQbXcyWG1HVVNCMVNlZlZxRFpKNW5iTWVyS0RCd0pOSVR0WkxCNlliLVFVRVBpbVhiRQ?oc=5",
-      "published": "2026-12-18T13:46:41+00:00",
-      "rss_summary": "Stock Market Highlights: Markets end flat; Sensex rises 68 points, Nifty at 25,728.55 &nbsp;&nbsp; The Times of India",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Tech Mahindra ne Market Cap mein Wipro ko pachhada, valuation ₹1.88 trillion par",
+      "explanation": "Tech Mahindra market capitalisation ke mamle mein Wipro se aage nikal gaya hai. Tech Mahindra ka market cap ₹1.88 trillion tak pahunch gaya, jabki Wipro ka market cap ₹1.85 trillion raha. Yeh growth CEO Mohit Joshi ke leadership ke dauran behtar financial performance ke baad dekhne ko mili hai."
     },
     {
       "category": "Companies",
@@ -128,8 +158,8 @@
       "link": "https://www.business-standard.com/companies/news/cashfree-denies-acquisition-talks-says-it-is-focused-on-raising-capital-126121801071_1.html",
       "published": "2026-12-18T13:34:17+00:00",
       "rss_summary": "Cashfree, last valued at $700 million in February 2025, said it had not signed any term sheet or exclusivity agreement and was on track to record Rs 1,500 crore in FY27 revenue",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Cashfree ne acquisition ki khabron ko kharij kiya, capital raise par hai poora focus",
+      "explanation": "Fintech platform Cashfree ne company bikne ya kisi acquisition talks ki reports ka saaf inkar kiya hai. Company ka kehna hai ki usne koi term sheet ya exclusivity deal sign nahi ki hai aur uska poora dhyan capital raise karne par hai. Cashfree ne bataya ki woh FY27 mein Rs 1,500 crore revenue hasil karne ke track par hai."
     },
     {
       "category": "Economy",
@@ -138,8 +168,8 @@
       "link": "https://www.business-standard.com/finance/insurance/insurance-awareness-ownership-gap-health-term-home-insurance-policybazaar-report-126121801065_1.html",
       "published": "2026-12-18T13:28:05+00:00",
       "rss_summary": "While 87.9 per cent of respondents were aware of health insurance, only 20.3 per cent owned a policy, with the gap between awareness and ownership even wider in term insurance",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Policybazaar report: Health insurance ki jaankari hone ke baad bhi kam log khareed rahe policy",
+      "explanation": "Policybazaar ki nayi report ke anusar, 87.9% log health insurance ke baare mein jaante hain, lekin sirf 20.3% logon ke paas hi policy hai. Report mein yeh bhi bataya gaya hai ki awareness aur ownership ka yeh gap term insurance ke mamle mein aur bhi zyada bada hai."
     },
     {
       "category": "Companies",
@@ -148,8 +178,8 @@
       "link": "https://www.business-standard.com/companies/quarterly-results/cred-narrows-fy26-operating-loss-to-159-cr-revenue-rises-to-2-846-cr-126121801056_1.html",
       "published": "2026-12-18T13:24:32+00:00",
       "rss_summary": "Cred's consolidated operating revenue rose 4.1 per cent in FY26, while its monthly transacting users grew 11.1 per cent to 14 million and payment value crossed ₹9 trillion",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Cred ka operating loss ghatkar ₹159 crore hua, revenue badhkar ₹2,846 crore par pahuncha",
+      "explanation": "FY26 mein Cred ka consolidated operating revenue 4.1% badhkar ₹2,846 crore par pahunch gaya. Sath hi company ka operating loss kam hokar ₹159 crore reh gaya hai. Cred ke monthly transacting users 11.1% badhkar 14 million ho gaye aur iska total payment value ₹9 trillion ko paar kar gaya."
     },
     {
       "category": "Companies",
@@ -158,8 +188,8 @@
       "link": "https://www.business-standard.com/companies/news/govt-to-take-up-corporate-laws-amendment-bill-during-the-winter-session-126121801046_1.html",
       "published": "2026-12-18T13:19:50+00:00",
       "rss_summary": "The proposed amendments aim to improve ease of doing business, facilitate faster mergers, strengthen financial reporting standards and reduce the burden on company law tribunals",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Govt Winter Session mein layegi Corporate Laws Amendment Bill",
+      "explanation": "Government aane wale Winter Session ke dauran Corporate Laws Amendment Bill pesh karne ki taiyari kar rahi hai. Is bill ka maksad ease of doing business ko badhava dena aur mergers ki process ko tez banana hai. Sath hi isse financial reporting standards mazboot honge aur company law tribunals par bojh kam hoga."
     },
     {
       "category": "Companies",
@@ -168,18 +198,8 @@
       "link": "https://www.business-standard.com/companies/news/lupin-to-sell-brazilian-subsidiary-medquimica-to-biolab-after-11-years-126121801039_1.html",
       "published": "2026-12-18T13:15:16+00:00",
       "rss_summary": "Lupin will retain its presence in Brazil through a new local affiliate focused on speciality medicines and differentiated therapies; financial terms of the deal were not disclosed",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Companies",
-      "source": "Business Standard Companies",
-      "title": "TVS family feud: HC records pledge to keep nearly 1.19K shares intact",
-      "link": "https://www.business-standard.com/companies/news/tvs-family-feud-madras-hc-to-examine-impact-of-interim-asset-transfers-126121800994_1.html",
-      "published": "2026-12-18T12:56:30+00:00",
-      "rss_summary": "Says Lakshmi must establish prima facie basis for claiming shares as joint family property",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Lupin 11 saal baad apni Brazilian subsidiary MedQuímica ko Biolab ko bechega",
+      "explanation": "Pharma company Lupin ne apni Brazil-based subsidiary MedQuímica ko Biolab ko bechne ka faisla kiya hai. Lupin is subsidiary ko 11 saal baad sell kar raha hai, halanki deal ki financial terms disclose nahi ki gayi hain. Lupin Brazil mein ek nayi local affiliate ke zariye speciality medicines aur differentiated therapies par kaam jari rakhega."
     },
     {
       "category": "Economy",
@@ -188,8 +208,18 @@
       "link": "https://www.business-standard.com/finance/news/rate-cut-off-the-table-for-now-monetary-policy-has-no-preset-path-rbi-126121800972_1.html",
       "published": "2026-12-18T12:39:05+00:00",
       "rss_summary": "RBI Governor Sanjay Malhotra says rate cuts are off the table for now, but monetary policy will remain data-dependent amid uncertainty.",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Filhal interest rate cut ka plan nahi, policy data-dependent rahegi: RBI Governor Malhotra",
+      "explanation": "RBI Governor Sanjay Malhotra ne kaha hai ki filhal rate cuts ka koi plan nahi hai aur na hi koi preset path tay hai. Unhone spasht kiya ki uncertainty ke mahaul mein aane wali monetary policy poori tarah se incoming data par depend karegi. Zyada details ke liye original report dekhein."
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Sensex, Nifty Witness Sharp Closing Auction Volatility as Sensex Swings 780 Points on 18 December - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcmNrejM1ZER6S19nMV9TMlJnZ2drYXVxV2NBeHRsQl82SncwV3c1N1FMektUUGFfZTRGSkhDVG1hN0RLUjJmUHNCUVlBZktMeTFYSlJtc09tWUxYZ1ZkdExZb2h1UVNTQ1Jub1dpVHdoTEpOZFBQNXJJWERlaFRFeVhybHotczFZZnY2LU1uM3ctSzRhM2Rla3c3eDVVZGJYb040Wklnd0MtWjRXWUxMOGllS2hUNDVNcjVyNmt0T0lIeWlLdFVzXzJ1QTg0LVpUSFZEQlpB?oc=5",
+      "published": "2026-12-18T12:33:09+00:00",
+      "rss_summary": "Sensex, Nifty Witness Sharp Closing Auction Volatility as Sensex Swings 780 Points on 18 December &nbsp;&nbsp; Kotak Neo",
+      "hinglish_title": "18 December ko closing auction mein bhaari volatility, Sensex 780 points swing hua",
+      "explanation": "Indian stock markets mein 18 December ko sharp volatility dekhne ko mili jisme Sensex kareeb 780 points tak swing hua. Closing auction ke dauran Nifty aur Sensex dono mein tez utaar-chadhaav darj kiya gaya. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Economy",
@@ -198,8 +228,18 @@
       "link": "https://www.business-standard.com/finance/news/gen-z-outperforms-millennials-on-repayments-but-small-loans-show-stress-126121800946_1.html",
       "published": "2026-12-18T12:28:48+00:00",
       "rss_summary": "Small-ticket personal loan delinquency among Gen Z borrowers stood at 7.4 per cent in June 2026, more than double the 3.2 per cent recorded among millennials of the same age in June 2019",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Gen Z ne repayments mein millennials ko pachhada, par chhote personal loans mein badha stress",
+      "explanation": "Naye report ke mutabiq Gen Z borrowers overall loan repayments mein millennials se aage nikal rahe hain. Lekin small-ticket personal loans mein Gen Z ka delinquency rate June 2026 mein 7.4% par pahunch gaya. Yeh June 2019 mein isi umar ke millennials ke 3.2% default rate ke mukable do guna se bhi zyada hai."
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Sun Pharma and Cipla Shares Jump Over 4.5% Each as India-US Trade Deal Eases Pharma Tariff Concerns - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUk9DRmdWZENrTDdWSVpBM0JHOG5HVVgwaGdNVHdBWkFwc0Y0V2J3anVmbFJmcFk2NEgzZ0tjUEtkd3hrUm5aSExXdzU3QXN5dmhnVTFjbHE0VWt4eVBXZzBuX1lsdnVMTGl3QjJpbThNUkFzYnpaXzVISUJQQXdrUlVsS0tqTXFDS1F5MlE5X0dRQ1AxYU9IUXdIM1pEcTllTWJGMGpHSW5VdmVNMUJ1Y0Y0TnRtRlViYkpsSWJVT01BdG5MU1JyLVBuM2ZmRFNOOE5yNzVmcHk3YTV2VEE?oc=5",
+      "published": "2026-12-18T12:22:25+00:00",
+      "rss_summary": "Sun Pharma and Cipla Shares Jump Over 4.5% Each as India-US Trade Deal Eases Pharma Tariff Concerns &nbsp;&nbsp; Kotak Neo",
+      "hinglish_title": "India-US Trade Deal se pharma tariff ki chinta door, Sun Pharma aur Cipla 4.5% se zyada chadhe",
+      "explanation": "India aur US ke beech trade deal ki khabron ke baad pharma exports par tariff lagne ki chinta kam ho gayi hai. Is positive sentiment ke chalte Sun Pharma aur Cipla ke shares mein 4.5% se zyada ka uchhal dekha gaya. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Economy",
@@ -208,8 +248,18 @@
       "link": "https://www.business-standard.com/finance/news/rbi-conducting-due-diligence-on-idbi-bank-s-potential-buyer-fairfax-126121800822_1.html",
       "published": "2026-12-18T12:04:04+00:00",
       "rss_summary": "The Reserve Bank of India (RBI) is conducting due diligence on Canada's Fairfax Financial Holdings' subsidiary, the potential buyer of 60.72 per cent stake in IDBI Bank, an official said on Friday. The official did not specify a timeline for completion of the process, saying the government does not set any deadline for RBI. In October, the Union Cabinet had approved the sale of a 60.72 per cent stake in IDBI Bank to a subsidiary of Fairfax Financial Holdings for Rs 52,878 crore. The government is selling 30.48 per cent stake to raise about Rs 26,500 crore, while the remaining proceeds would go to Life Insurance Corp of India which is selling 30.24 per cent stake in IDBI Bank Ltd. The transaction needs approval from the Reserve Bank of India (RBI), which will conduct a \"fit and proper\" assessment, as well as the Competition Commission of India (CCI) and other statutory authorities. Fairfax would have to present its credentials to the RBI and submit a roadmap for meeting the ...",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "IDBI Bank stake sale: Potential buyer Fairfax par RBI kar raha hai due diligence",
+      "explanation": "Reserve Bank of India (RBI) Canada ki Fairfax Financial Holdings ki subsidiary par due diligence kar raha hai, jo IDBI Bank mein 60.72% stake khareedne ki daud mein hai. Ek sarkari official ne bataya ki is process ke liye koi specific deadline set nahi ki gayi hai. Cabinet ne is stake sale ko pehle hi approve kar diya tha jisme government 30.48% aur LIC 30.24% hissedari bech rahi hai."
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Sensex, Nifty Stage Strong Recovery to End in Positive Territory; Market Capitalisation Rises Rs. 1.36 Lakh Crore - Hindusthan Samachar English",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeWFOSW5VOXpCUGJXN2xIN3FpblFfaDhxWmplOGRIeWpMQzYyT0lPVUtWV25SR2lJdW1FcXJsenptNXo0SWpHNEFLR185dHZaLVhIb0pOUVlOcVVUSzA2UV9RZ3BvZV9OTnFrN01YbW5jM0lCS3pNUUgxZUR3MTkxUndPeDk5dw?oc=5",
+      "published": "2026-12-18T11:57:01+00:00",
+      "rss_summary": "Sensex, Nifty Stage Strong Recovery to End in Positive Territory; Market Capitalisation Rises Rs. 1.36 Lakh Crore &nbsp;&nbsp; Hindusthan Samachar English",
+      "hinglish_title": "Market mein zabardast recovery: Sensex aur Nifty green mein band, M-Cap ₹1.36 lakh crore badha",
+      "explanation": "Sensex aur Nifty ne nichle levels se shaandaar recovery karte huye trading session ko positive territory mein close kiya. Is pullback ke dauran investors ki market wealth yaani overall market capitalisation ₹1.36 lakh crore badh gayi. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Markets",
@@ -218,8 +268,8 @@
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPblVoTnFtemZDLU5MczhaQV9kd3dsUGRhYnFGZlhoV0VST05DZmdTSFdCemxYNUppa0YzZnJKcFMxbkNweW05d3Jlc25NYlpBMmlrTURpNkc1U2RvU3RqSzFvNlpjdEg4SDVRNUNuQm5pa19Db1ZIX2FHWDcxbDBsS1JsUDROMlJzLW1Lamc2cEtYVXlJVEEzWENRRFg0WnowcEtqMXlnT1Zfd1h3dy1XUUp2bUMwSEpJOGhJWDdCd1UzQWg4YWlaQmQxNDFMQW90UjBlNTdSSUpQenByR0VsN2VRWdIB6AFBVV95cUxPbU9HZ1NpUzZmbFFBd1NLbGNQb21wNjY0Q2lLcHNaQ1I4TDllNk14S1E1QjlyTTZTV0RaWVNQcm4zV0NVdGtSNkNoZ09yYXVjNnJCMXN3ZnU0OEt1X19LTmRzMUZSNDgtU0RiNXlYWld1aU5jWkloSW1nbTd4dDNXU25PNl9NcnAxNUs0cVpMb3piSDBiM29ZWXcyaDZvY2FWeVBsQXZZVFhxOTBGUlBYNTBMbmtud0JIdkdncWdKSnZrRXRRV2RiU3ZEc1pTQTN3b09Sdk4tanpmRnh0WDJCYUJpX21nZVZi?oc=5",
       "published": "2026-12-18T11:52:02+00:00",
       "rss_summary": "Stock Market Outlook 2027: Sensex at 1 Lakh, Nifty at 30,000; ICICI Direct Bets On Midcaps, Smallcaps &nbsp;&nbsp; ETV Bharat",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Stock Market Outlook 2027: Sensex 1 lakh aur Nifty 30,000 tak pahunchne ka anuman",
+      "explanation": "ICICI Direct ke 2027 stock market outlook ke mutabiq Sensex 1,00,000 aur Nifty 30,000 ka level chhu sakte hain. Brokerage house ne midcap aur smallcap stocks par bada bharosa jataya hai. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Markets",
@@ -228,8 +278,8 @@
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTzFZcHltcWdta2h2VncydklQakUtZGVXTHlSUEpkTWRtemtyMXphT0FkaE1fdVBXSGJfMl9INnhRVUp3VGpsYXY0QXV5Nl8tREVuSlBPV2VUOW1aZ014ejRDR3U5ZUVqenJpY1kzdTVSQWZpMEFvVG5LSHhBUW1nVGFTRUFybWgzaF9GQWVWNlpfY09aMW84Wnp2UEtGMHpRcVJvQUtTQ3V4NTFwWXRUdmxsc01YY1FRaGktMVp5X0FFbWpURWlBT9IB1gFBVV95cUxPak5PbzhXZmNHNWtyRUJ1NEtocUowSzl3MlZ0M2tfNjBSaUNadWtSaUwwQlZ1bG5XUkF6WEtqWnlmdzBuNW9LLXFkMkJGdi13NGQwNDVYRUpXbmVwelI5am5vLXY5TEZKbXRLTnhQR1M5UmJYbGkwNlR1MUUxNkRXRzlSRUFPVnpzcER5M0dmeElBVE5wanBnRUY5UzVmcHBta0lGekN4NFZKdERrS1g5LXJKR2lHR1BGTm1nS0FwWFFta0dsdzJKQTgtNDFKVXFoSDhIU3d3?oc=5",
       "published": "2026-12-18T11:43:47+00:00",
       "rss_summary": "PSU Banks and Pharma stocks help markets end higher recovering early losses &nbsp;&nbsp; The New Indian Express",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "PSU Banks aur Pharma stocks ke sahare market ne ki shuruati girawat se recovery",
+      "explanation": "Shuruati daur mein aayi girawat ke baad Indian markets ne achhi recovery dikhayi aur badhat ke sath band huye. Is recovery mein PSU banks aur pharmaceutical shares ka bada yogdan raha jinhone market ko pull kiya. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Markets",
@@ -238,8 +288,8 @@
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdE5VMlZydkFnX0tIRHp2dTlNUWJKQTQwYW5yZGtsalFFNUVrRHBvZUJsdEdJZ3dpcFBQb1FyMjhqOWtEcTZZeFNfd2JiWi1rbFhLZ2ZIRGhLREJQdG1hMUV3Q3g1MnFsTzlocmlrT3lmUWZEWjBPUGRMRDBjR2R4UWw4cHpzRzQzc1p3Ym4xTlEyUjFpYU5rZWVlVzNwdXlaN0o1aXNqQnZNMlFzYTJqODAtcEpNSVh5ZXZJLU1vc2lDYy1Z0gHKAUFVX3lxTE1TU3N3QklTdHhJUjdTOVMtbVdzMkdTZDNFODhtNmdEQmZlUFp6Skl2dHoxU2ZlQzRQUnVlXzQtTVR6cEFRQkp0MlBfVUh3Z3NNNFliN09PUDJyazItTXhSZEdXcTZwbGJfelpfdE03Yi1YdGNmSGpCSHE5elIzc1FtSjhUWGZVeHFTSW1vZThFRHc5STBPb0VUbDFDa2NQZjNON2ZobDVfX25vVDkxVUlmX21DNW5vbGxoVE5SMk5VQWgwWnMwOWFkc2c?oc=5",
       "published": "2026-12-18T11:29:51+00:00",
       "rss_summary": "Nifty, Sensex extend flat run: Why PSU banks, pharma stocks bucked the trend &nbsp;&nbsp; The Week",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Flat market ke dauran bhi PSU banks aur pharma stocks mein rahi zabardast rally",
+      "explanation": "Nifty aur Sensex flat trend ke dauran range-bound trade karte dikhe, lekin PSU banking aur pharma sectors ne alag raftaar pakdi. In dono sectors ne broader trend ke ulat jaakar bazi maari. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Markets",
@@ -248,8 +298,8 @@
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMW5lVEE4MjZYT0R0SlVaZGE3ZnNwUzI5VFNVQ0NJSjMyRDludzNMTTZuaThzYjVGTkhYai1yakRCS05sTTE3VnVuOHBlT3QtM1BVOFBMZnlaeFNkN1A2VHlHQndWSF9kdDdWTE15TXJRU0lha3ZpZWp0WDRWY1lvcjZqLVRVeXUzbUY3UEtobw?oc=5",
       "published": "2026-12-18T11:25:22+00:00",
       "rss_summary": "Share Market Today: Nifty May Open Higher on Monday &nbsp;&nbsp; HDFC Sky",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Share Market Today: Monday ko Nifty ki higher opening ki umeed",
+      "explanation": "HDFC Sky ki market report ke mutabiq Nifty Monday ke trading session mein badhat ke sath khul sakta hai. Report mein aane wale session ke liye positive indicators ka zikr hai. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Markets",
@@ -258,8 +308,8 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZkotamF0NjQzZ25tSm1hY3ByaFFQSHBFeGxId2ZteGVRbUhmeEhucFF5OXgwRzFDQ0s2cHByM0ROVGRLNkZSUWpHT29RUlE1ZU1EZEl4MFp4SDh1VXRoT2xTckQ3OW5hOExmbWI1Rk92S0lJVW4zeGlwc1FsZ0VQY204OFRjU2M5aEVwX1AwdTBxOEtMc3ZsTk91a3lvRVdVUEhsYWdmWWxsenJ0RzRhVk56NNIBuAFBVV95cUxPNGZFc1NQT1dvVTJ1WHRXOVFMSWk1cEplQmpEUDJXSU1KcU56U29VUXpWN1JwTm9lekZ2RjBueWdaQXUtNTY4d3lNc3M1cldNNjVBOUJjc2RLbE5mTURSUkc3R1UwNnczSWF3Z29WZjVrdnpBLVhpZjFNYTZFUTFJU1VFUU85Q0NWVmlPb1Q0TG41azZKMFZic01DTlFTS2llcm5ZUTVLeC1UTFNiLVItMHg2eUJ6aHlv?oc=5",
       "published": "2026-12-18T11:21:14+00:00",
       "rss_summary": "Indian Stock Markets Edge Higher on PSU Banks, Healthcare, FIIs &nbsp;&nbsp; Rediff Money",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "PSU Banks, Healthcare aur FII inflows ke dam par stock market mein halki tezi",
+      "explanation": "Indian stock markets mein PSU bank aur healthcare sector ke stocks mein khareedari dekhne ko mili. Foreign Institutional Investors (FIIs) ki support ke chalte indices mein positive move darj kiya gaya. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Markets",
@@ -268,8 +318,8 @@
       "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNE94LURJV3RKSy10OG12Nm85bHJISEV2OFIxYjVwUEV6Zm1pYlhvdHYxVDZGdkRBWXRMUHJhRUp2RDJ0UGsxRGZEN2dSOTlvdjBrYVFRbm52eVV4aHI1QW94U2NHVWxSMnQ3OUROcXVldU9FYXpfN2tiS2N1bkExMWVhVTF4NF92ZHdBSm41R3B0WkZnU2xaellMV25RelBvUC1qTTBrNGJDcWpNdElMZVdTSkctSHZZRHZRd2UtTEdCRENQYnpFN3NUTy05YkFIcldNeTVLNW1VWWQ5YklhNmhGRjNJeHF3NnZBUFp4X0hmUllJX1lIOFhhX0liZkw1X1gwQ19nczlKM2hzeV9ZY0JR0gGXAkFVX3lxTFBFUVpZdFRxRWtKZE9WVHV5c2tJZ2k3bkRobmtLeXZubmktRFhfMkdKbFZMRGJWRlRhSTI5bWZpMHp4bHRXdm91OWJreDdibmVoWmlFbWNTdG9kamZTNVdkWlI2WFNLZUFGTEpWbXptVGM4VEwzdm0tcGN3Y3UwSV9CaHJDaFplM3R2T1VBelIwQjZpb2JxQUZtb1FlMk5XOHFFLUdSWUxKQlMwLWRscXNvOGQwU24zQzNiRkVWNFc2VVdQclQydkVRYVFUNG1aclNzVGVTZzBza1VKbjMwU2JGZEJ0RkNBSURXTm8wSWZ1czZjaE1VNUJFNDZjU05VamlfU016UGE3RVRoQlg2OGxKTk1kejNuUQ?oc=5",
       "published": "2026-12-18T11:12:17+00:00",
       "rss_summary": "Sensex prediction: 1,00,000 by 2027? Top stocks to buy; ICICI Direct sees earnings recovery driving next leg of rally &nbsp;&nbsp; Livemint",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Sensex 2027 tak 1,00,000 pahunch sakta hai: ICICI Direct ko earnings recovery ki umeed",
+      "explanation": "ICICI Direct ka manna hai ki Sensex 2027 tak 1,00,000 ke psychological mark ko touch kar sakta hai. Brokerage report ke mutabiq market ki agli rally earnings growth mein aane wali recovery par depend karegi. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Markets",
@@ -278,38 +328,18 @@
       "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNZHlBMEt6R2VQWHp2MEhMYmVVanZTNDA2ejR3QUk2SzFYeXJFZmswR0JJN3AyTWViajZpcmh3VkpSeTZCRGViT1F2cEhwdUlmbk9saDZOLVBlZ3VXWW5FcVZ3c1kyYjItRnliVnN4Zm42YmR3ejhJNVV4bXU5T0xlSUNWV3NHTGlhdTNJRVkxWU9XNVUxRS1zaWcxX05XUXNxVTFTQ044OWdFMW1DdHJuMHNmTW9uVjhDUnhTYzNCSTM5TjRKdU0yb05acEFuT0xVQVQ5Znh0Mzd6bmw2UkhZTHlUeFREYmxPa1FRUkZqZ3VfQ2wxSXF5ajltclpHWEFVNDdHSkN3Z1dfTVpWSzhWdVhn0gHaAUFVX3lxTE1nOWFyNGQ0N3lKMXpvUDgybF9HTU9BQ0RLLXpWbUJROGxqN041aTgxQnJzUGNfSHluZmhlcUs0bGRHLXNjZTBpVFFiNm5pcGlJVkcxNEN2VGN6V0tOZVVBTUZlNmhmT1hxb1h5SEZmQm5CZjM4RUI4dXZ0MExPLXdCZFQ3ZXc5T25PR1BuLTVhaDVxOFREdm00WlRkNkdHaUwyWnY1MVN3U3pUOEFwNnBMZnZ1RFJidG54OUN6ZTZpNTRCTFZpZU9zallkOHc3ZzRwaUV6Y3pTSjFR?oc=5",
       "published": "2026-12-18T11:09:13+00:00",
       "rss_summary": "Sensex, Nifty end marginally higher; PSU bank, pharma stocks lead sectoral gains &nbsp;&nbsp; bfsi.economictimes.indiatimes.com",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "Indian crypto exchanges remain positive even as Bitcoin falls 50% this year",
-      "link": "https://www.business-standard.com/markets/cryptocurrency/indian-crypto-exchanges-remain-positive-even-as-bitcoin-falls-50-this-year-126121800670_1.html",
-      "published": "2026-12-18T11:07:22+00:00",
-      "rss_summary": "Bitcoin fell nearly 14 per cent on December 3, touching about $50,800, and slid to about $40,900 on December 5, its lowest since January 2024",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Sensex aur Nifty halki badhat par band, PSU banks aur pharma shares rahe top gainers",
+      "explanation": "Market ke benchmark indices Sensex aur Nifty marginally higher level par close huye. Sectoral front par PSU banks aur pharma counters mein sabse zyada tezi dekhne ko mili, jisse market ko support mila. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Markets",
       "source": "Google News India Markets",
-      "title": "Top Traded by Value Today 18-Dec-2026: BSE Leads Activity - Multibagg AI",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tSXZIVndMTDR5ZlZxZ1ZHb2NScGFiWUNWclZlbUhnd1hzcE45U1p1ZW8wZ1otVUE2bXk0RHNxUzFUck5jaGhwUkx0djlvR2g1dV8tTVV4UTJfeFY4bmJPTnoyYWlyRGEwbG9TTFd3OXp6ZmZuZ3hodGs5QQ?oc=5",
-      "published": "2026-12-18T11:02:39+00:00",
-      "rss_summary": "Top Traded by Value Today 18-Dec-2026: BSE Leads Activity &nbsp;&nbsp; Multibagg AI",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Top Gainers Today 18-Dec-2026: BSE Leads Indian Rally - Multibagg AI",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT1ZmOVBUcDJMQ2laOFFHZ01UMnlTMHpuSjhNS1QxZkRSTWZGYmU1aGNRU3NoV3B5Y09MRmlObmtzSXlfVTV4dkdpR3ZhSmRBZ1ZsTjRTUF8wbW9ITWh1dkNjZkc5bDdJbkpOa3ZmZGNPb3RZWTlKTk1COExjblpoNzRoSXgzWDl4?oc=5",
-      "published": "2026-12-18T11:01:21+00:00",
-      "rss_summary": "Top Gainers Today 18-Dec-2026: BSE Leads Indian Rally &nbsp;&nbsp; Multibagg AI",
-      "hinglish_title": "",
-      "explanation": ""
+      "title": "Closing Bell, 18 December 2026: BSE Sensex and Nifty 50 End in the Positive Territory After a Volatile Session - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVlBaNGw5eFc0dS1zdm1XZVlRbDg4am9oN0RGZm1BeHVwaGtvbHRyQV9mM0pyMHhJWXUySGNqTkhXM0Y3LXRhQUt1T1FkWXZlejNuUTJEXzMtdWJOV1VIWTRhUlhmVzhvc05UbGgxdGZ6MWthalhXeW56ZndMSFNiRnRWSHZKb1pyRmtpVUE3V1U3cENUbmlqNWVlbXNpV2ZsWlczZGhCMWs5NHZmSDJTM3YyMVFIWFR1bkNmUmp5Y09yUEJ2NWliM01hSTdiSGwtQlJEWVZMNW9IR0h3eGFlSFhuLWVpZw?oc=5",
+      "published": "2026-12-18T11:08:04+00:00",
+      "rss_summary": "Closing Bell, 18 December 2026: BSE Sensex and Nifty 50 End in the Positive Territory After a Volatile Session &nbsp;&nbsp; Kotak Neo",
+      "hinglish_title": "Closing Bell 18 December: Volatile session ke baad Sensex aur Nifty 50 positive zone mein band",
+      "explanation": "18 December 2026 ko trading ke dauran kaafi utaar-chadhaav raha, lekin aakhirkar BSE Sensex aur Nifty 50 green mark mein band hone mein safal rahe. Intraday volatility ke baad buyers ne market ko sambhala. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Markets",
@@ -318,18 +348,8 @@
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN0twNm50X080d29jWkJZcFotM0lJbHlUTmVhbWJpNU5VNTBPblFkYm1JcjU1YXZzRDQ0SHZDdFZ1MmkxYlpycU5MSmdBY3BNYjUxdmszaGdBRU1tdXdmTGlua0doNjBuMXZ2OWV2T1ZfbGx4X3JJWU8tbHhLclotbHFJeTRvQQ?oc=5",
       "published": "2026-12-18T11:00:30+00:00",
       "rss_summary": "Nifty rises 0.27% as Sensex adds 68 points in muted trade &nbsp;&nbsp; Multibagg AI",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Closing Bell: Nifty above 25,700, Sensex flat; PSU Bank, pharma gains, realty drags - Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQTEZLRmNDdnkzUVhRcFNnM0NxcG1vd0lkdlVDYm5udGZjX2dUWDI5aXRINjBVQUNSYkZjNThHZ2pHYUE3MkItWVBCT01RNGM0dmRWeEZ3VXJiNTQxOFZLcnRGU0VJTmdfNkJBbFZLWnVMTjBkM0F3a3F2NUM0UDYxeHMtQy1kTk1ERlh1QWVlOXAtbGtiZFA4X2NObmpoTldOUXBDZmRCdFFLM25tZnAxT3RoMWlwLWhNVmhWdHN4Q1VWLTVSeUYzUU5qakh0UEw5THJnMTdXZGE5dnhaeXdzYlVjdThBSnJMWURZd0hHTFZLRERZVjNyemNHQVROSXJ2ZVJBZXRncWVoSWpaVFZ6d3pmUUs4WUN2REliWktZUjdZVnR1Y1pfWGY0MFEwdlHSAbQCQVVfeXFMUEU1SzhsdmNqLTRpR3FGT1pXdW9zNnRnRVd1RUVuOWNmM0MtWlZuWDQ0YjlkZTlvMlR3RVFEZThxWWFPLUVFbWFWTUFPS2ZldU8wRVlRTXJzTWx6QVZES25hVnMwWkNLUlYwTXJMZFdfa21QcVdZYnJRZUk0YzVFTksyUl92bTBGRGFTalRmR0E1UEpYbm5HQ0lDSU5GMDNGOEVESUNteDlDQ0N1V084R3V1X0dRbmFYMndEenV3Q2NqazR4Vy1TQ1F0NUFaMFVLcldoZ1hKTWpLbFNJa0VzZzRMY2h2MV9jUG5LYXFaS1BxWnF4MktJc1NEWkI1NkN1aDJJS0hFcW9hRmpuN2tUTjJ1d3VySEtUZEIxME5PWjFYeVVSWHR4MW11MnFOVGl4SUN2NEU?oc=5",
-      "published": "2026-12-18T10:57:38+00:00",
-      "rss_summary": "Closing Bell: Nifty above 25,700, Sensex flat; PSU Bank, pharma gains, realty drags &nbsp;&nbsp; Moneycontrol.com",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Muted trading ke beech Nifty 0.27% chadha, Sensex mein 68 points ki badhat",
+      "explanation": "Dheemi aur shaant trading ke dauran Nifty index 0.27% ki tezi ke sath band hua. Wahi BSE Sensex mein lagbhag 68 points ka izafa darj kiya gaya. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Markets",
@@ -338,8 +358,8 @@
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTWlmSVZEV0EySl9jeWdsb1dMTl9DR3llZE9TNTJfMlpWVnU4QU1UZmZUci1xOWRHdmRpOGRRWmF5a0ZOeFZnUEVIYWRnNHlFUXhPZWwwc2VpcjlsbjM2b1M3QXduZURpRlJZSXNfVFJxX1dpamZMRVo0VzBXSDNWd1lfVUFZbzRGR2o2MmFscnNQaDVoNngxLXBlSWZwWndoaFZabHRXbFRxOUhDUU1qTXpBcEtYUEVHY1QxbDBicUNLNV9aOG5QVTVJUQ?oc=5",
       "published": "2026-12-18T10:52:24+00:00",
       "rss_summary": "Sensex Gains 68 Points, Nifty Closes Above 25,700 &nbsp;&nbsp; HDFC Sky",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Sensex 68 points chadha, Nifty 25,700 ke upar band hone mein kamyab",
+      "explanation": "Trading session ke ant mein Sensex 68 points ki badhat ke sath band hua. Nifty 50 index bhi apni position mazboot karte huye 25,700 ke ahem mark ke upar close hua. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Markets",
@@ -348,8 +368,8 @@
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQUhqRnF1ck1VLXI3NUoyektJTHRiLTZkSFBNR1VvWlNJQ2dhd0JhYW4xMlo5ODhRdkltbVctNUZpWXVqRElIUndyVVI2WVhZMl9hb3lCREtnblZTYjNPUGhUY1pGV3huYmxWQTMwd2JOVEFTSDJlVlBySDhOOTJfVUEtUHBWcjJ3bkJSOEdlS3FXeUxnMEx4VEhWZUFQamxCNEtoWVBKQkhUNzZHanRWNFBXNDhrUEluOGVaekFJX3NIOG9mYm00WGxVaktiOFd0?oc=5",
       "published": "2026-12-18T10:51:10+00:00",
       "rss_summary": "Closing Bell: Nifty 50 Gains 68 Points, Sensex Rises 68 Points; PSU Bank Stocks Rally 3.13% &nbsp;&nbsp; Dalal Street Investment Journal",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Closing Bell: Nifty aur Sensex 68 points upar, PSU Bank stocks 3.13% daude",
+      "explanation": "Market closing par Sensex aur Nifty dono lagbhag 68 points ki tezi ke sath band huye. Is dauran Nifty PSU Bank index mein shaandaar rally dekhi gayi aur yeh sector 3.13% chadha. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Markets",
@@ -358,18 +378,8 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQanlJY21ySkhwUzhZMkI4UmRPM1BfaFRWamd5dEVKbzRWT2p5WkJjRU9KOW14ZTFRSU5FTk9keFVxU242VHZmRjgzdW0wbml3Mnd0ZUJfZWNHNE1XUEVsdkk1Nzl5eld4SVJxaGFTc1oyRDhMM1ZNcXN2WVhscER6dVpYRmtSZTdGVkJnWWhYeVF1ODlqcjZkaE5YNWlOQ2pwR2Nmd01wbDjSAa4BQVVfeXFMUHRYRDM3NjJXejJ3dy1zVE9RbjVfNTZBcDlnTVcwQnZaNWlCTlJ4dlo4b2p5UlZjWElwcWJWWm94NG9wa1lOUE9FYl9jMmcwTTZhZVV6N2VnTzlqYkQyM2JaR3R6Y3hYZWhhWXppbGhUdEhsYzMwcW9wSDZFSjQ5RnlKUG5oVXpoeW1BMV8tbGxUWEZyX2tQUjhTWGJwVEVycUMwblpfanpiMTNqOU1n?oc=5",
       "published": "2026-12-18T10:51:06+00:00",
       "rss_summary": "Indian Markets Rise: Sensex, Nifty Up on PSU Banks, FIIs &nbsp;&nbsp; Rediff Money",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Markets end higher on buying in PSU banks, healthcare stocks, FII inflows - The Hans India",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdzBiS1M1TjAzTHNZaUc5akVKeXdwQUZlTHNmMUllaE5VZ25iQnB1UXlrU0xFVGdVQXJ3VW02SThoZndWT3hoUG9ZdHktdGtUQmczdkljUDFscDRXN0ZYanhDTjBMSGtsZS1mTnR6b0xHcHRfelJmdE85WGtZN2Znb1JMcWlOT0l0anM3eDNqQ21SMHRaLWNVN1hqWF9oakQwN1ljYnVkRERSeFp5ci1LVXVqdWxTVFRx0gG-AUFVX3lxTE44WnNHeVRieExTal96QUVYbW9iTnVBYTlxVjhESkljeHpxZGNheG4zQkhXYjB0ZzdnZTdyUUQyZXJKOEZjZ2dDSF9Kckxvb1cwWTE0Q2J4WlVaVTM0V29FdGtwR0ZNdkplTnZFTDBJQ2pSMEpkbkRqSElaOThrRkg2ZUpXNmlUU3VCOExUbmxGRkp4cG93ZWQxdnBjSU1yR1JHUzFZcjdHdlA0R1NpazY0MW5RWXVzUHBEeUw3Rmc?oc=5",
-      "published": "2026-12-18T10:50:01+00:00",
-      "rss_summary": "Markets end higher on buying in PSU banks, healthcare stocks, FII inflows &nbsp;&nbsp; The Hans India",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "PSU Banks aur FII buying se Sensex aur Nifty mein aayi tezi",
+      "explanation": "Indian stock markets mein PSU bank stocks aur FII inflows ke chalte positive momentum dekhne ko mila. Dono indices Sensex aur Nifty badhat banate huye green mark mein band huye. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Markets",
@@ -377,29 +387,19 @@
       "title": "Stock Market Today Updates: Sensex, Nifty close marginally firmer; BSE ends over 9% firmer - BusinessLine",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVnBZRnlDeDBwWS1TUWVKTEUtUGZQMmdqLTBwMGowWFVxU2RmNnR5Skdpd2M5d19FdkdoejU3S2c4NmV3blZTdzZJVjlSeTdDMFZCZnM5c2JLNHpYZ0tvNHFJbDRuTS00ZC12M0ZLT3JsMGJCQ09pVzhXb3ZDZG9STFFpSUVfSkl6U1VUc3k4aFN5NDNobnJGZHpaeUtWekg4aGdGZEYyZjZrWmd0ZXA2bHl4TEVLZVpEMWk1Z1BjaTJHQU1iTi1B0gHOAUFVX3lxTE0xWFcydE1qVHRzOThVa2F5T3NwM05IXzhsc3l2akhNY0ZNb2Z2RG5fejI0Z2dvUmg4WHBQTTBsMEozcTA5R2c1NTNvdW93dXg0M192eVpFU2Zic29ZUldOR2E4OXdrTzZTd0hucFMzZW5vOUNpWnBSamV0VUsyeFpGX19jNVFZc2NUdEtHRmpXTUhYQWZIT2oySHVXby1vTW9ELWVEaWh1OVZCNFdNbGtJV085NWs5YkVlZ2NjOEZKcEV6MzhpM1c4NkxuaTZB?oc=5",
       "published": "2026-12-18T10:48:30+00:00",
-      "rss_summary": "Stock Market Today Updates: Sensex, Nifty close marginally firmer; BSE ends over 9% firmer &nbsp;&nbsp; BusinessLine",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Stock Market Highlights: Sensex Ends Marginally Higher, Nifty 50 At 25,729; Broader Indices Outperform - NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQZUVnMFhpUDlHeGliS3BTMF9hc19mdU5Jb2dWV3pXb19QaUpRZ3VMNFJxYXNacGpsNHVSa05veGdiUnNqWE5UTGdNMFNBVmVCSkl6VUlhdHN4bW9qRHlHVUMwVndjRzY4NmM2ZG9mc1lIMW10TXQtd3pCRHAwRU93TFhaLXQtR2VaUW9rQ2poczNkaXhEc1NXNUZaWWtSai1LUUxMZjkxU2ZfS3RUM3hBS0Q0UmhGSjhBNzVKcmZlTVM1a0wyYmw3SFljWFJPajRqOS1UM0JGQV9IclZkQktoMkdURlZYVGhMMTVDcG9saVNpTEhKckNYTjBxanpsWjZGX2xYRm9FTzNUcTU4NGNmTmZFV3A3VllrSk1sRFhud9IBpwJBVV95cUxNWFJ3SXdZY3N5bzJCRXJIYWRDUnlVSklxd1I1b3czeUp6bXhEZURzdGtXQTR4YWNDODJqVTBJMlFBNnpETVRnUEhFZlR6bDduODBsM1A1NzlMdXh6aVRPaXZaT2hHMlEyenJoYngzQ2VocXJySkhqTndUUGpmdGUtX21sakc3MGFVaHVEYWxveXNveGNweHpyYVhxak9oUFZOcHNGdjJyMEpCQUkxWlRlNDNsa3BVSW5Zc05saURiRmxzVzR1dExDTDZQQm9MaU10QWp1dHRJYVRYUUEtbk9STFVNN25rRlZtNE9CZFNCaGlyY1NoOC1NZ0Z6VVFuVWtYNmdCblU0clFYck16ZUQ2czlnVmUxb3JEV3BVT01JSDZvaEZVX1E0?oc=5",
-      "published": "2026-12-18T10:41:15+00:00",
-      "rss_summary": "Stock Market Highlights: Sensex Ends Marginally Higher, Nifty 50 At 25,729; Broader Indices Outperform &nbsp;&nbsp; NDTV Profit",
-      "hinglish_title": "",
-      "explanation": ""
+      "rss_summary": "Stock Market Today Updates: Sensex, Nifty close marginally firmer; BSE ends over 9% firmer &nbsp;&nbsp; BusinessLine Closing Bell: Nifty above 25,700, Sensex flat; PSU Bank, pharma gains, realty drags &nbsp;&nbsp; Moneycontrol.com Sensex Today | Stock Market Highlights: Sensex, Nifty end nearly flat after sharp recovery from day's lows; financials lead gains &nbsp;&nbsp; CNBC TV18 Stock Market Highlights: Markets end flat; Sensex rises 68 points, Nifty at 25,728.55 &nbsp;&nbsp; The Times of India Stock market outlook today, 18 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues &nbsp;&nbsp; Livemint Stock Market Close: Sensex ends flat, up 68 pts; Nifty at 25,729; Nifty PSU bank top sectoral gainer &nbsp;&nbsp; Business Standard Stock Market Highlights: Sensex Ends Marginally Higher, Nifty 50 At 25,729; Broader Indices Outperform &nbsp;&nbsp; NDTV Profit Sensex Today | Stock Market Highlights: Nifty reclaims 25,700; BSE surges 9%, PSU banks rally &nbsp;&nbsp; CNBC TV18 Stock Market Today Highlights: Sensex, Nifty end flat after trimming losses on banking support; FMCG, Pharma end in green &nbsp;&nbsp; BusinessLine",
+      "hinglish_title": "Sensex aur Nifty flat band, Nifty 25,729 par; BSE share 9% se zyada ucchla",
+      "explanation": "Bhartiya share market din ke nichle levels se sharp recovery ke baad flat band hua, jisme Sensex 68 points badha aur Nifty 25,729 ke level par raha. Is session mein PSU banks aur pharma stocks mein mazbooti rahi jabki realty stocks mein dabav dekha gaya. Wahi fees badhane ke baad BSE ka stock 9% se zyada uper band hua."
     },
     {
       "category": "Markets",
       "source": "Google News India Markets",
       "title": "Sensex Today Ends 68 Points Higher | Nifty Above 25,700 | BSE Up 9% - Equitymaster",
-      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOM3l0N2I1MEd5bmRTdm9ncTNlOTZxNkhZd2JZLWxPaDd1Sk1aX3lHcUx4ZnVHVGlmMDdEZHl0M3JQaWwydmMtVzhuRFRYYzV6ZldtbzZUcjE1c0FVa0I2ZEo0QzRCYkNCQlNqZkdHRVJuWnRTTE9sVmJRaXJ5REVJeFRtN0otY0FtUFdRWmllVFBvM0plSEdQZFNfOW5BcTZGY0F3enNrdmV2cUlNM1N0NXB3R0hrZmxjOXNicHVkWlZZTnF5MTN5dkw2dFhxcXdWUGhBNGFfa0dPVXVfcTcyNWl4RUxQSW12WUVxTVR1bXRXLUloTnNuNnAtWnVZRUd3N252VHZRZ1dYTjVpQ1dJbnFjbHVZMjJWc3ZJN3Q0M2JxV19zdHc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM3ozelVvRzl3VFFtSW5TU19EUjhHYnRuU3BpX21FWG5vWnJQSHlMeFlBa1NzUTNTLXYzd0pNYkVadDJQV2lrVWZaZDRaMmpJajhBVlRlMkowRWc3WmdWLUlsUjVFWFZPLVYwem1ybTdxRU5aLVRKblNjWm55dkJjbWk0LXBMMFRuWkwxOGhMNTZZOTRJX1lHLTlRRTVrTUNnbEFSRlpPdTcxWmZrSUJXWjU2TWFtZUw0SUFXdWY0SXJlUQ?oc=5",
       "published": "2026-12-18T10:37:05+00:00",
       "rss_summary": "Sensex Today Ends 68 Points Higher | Nifty Above 25,700 | BSE Up 9% &nbsp;&nbsp; Equitymaster",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Sensex 68 points badh kar band, Nifty 25,700 ke paar aur BSE share 9% upar",
+      "explanation": "Closing session mein Sensex lagbhag 68 points ki badhat ke sath band hua aur Nifty 25,700 ke level ke upar tika raha. Sath hi BSE ke shares mein lagbhag 9% ki zabardast tezi darj ki gayi. Zyada details ke liye original report dekhein."
     }
   ]
 }
