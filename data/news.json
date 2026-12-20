@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-20T17:46:33.648867+00:00",
+  "updated": "2026-12-20T21:12:48.893065+00:00",
   "items": [
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "Cyber fraud at Bank of Maharashtra exposes weak links in security",
+      "link": "https://www.business-standard.com/companies/news/cyber-fraud-at-bank-of-maharashtra-exposes-weak-links-in-security-126122000326_1.html",
+      "published": "2026-12-20T17:44:01+00:00",
+      "rss_summary": "A cyberattack on Bank of Maharashtra involving the alleged siphoning of Rs 92.54 crore from institutional accounts has exposed potential vulnerabilities in the digital safeguards banks rely on to authenticate transactions and prevent unauthorised fund transfers. The fraud, which took place between December 14 and 17, allegedly involved manipulation of the state-owned lender's one-time password (OTP) authentication mechanism and its maker-checker system, a dual-control arrangement designed to ensure that financial transactions, initiated by one authorised person, are independently verified and approved by another. Instead of relying solely on conventional methods such as phishing or tricking customers into sharing OTPs, the attackers allegedly exploited weaknesses in the bank's internet banking infrastructure to circumvent security controls, according to police. The incident resulted in 1,113 transactions involving Rs 92,54,71,502 being routed to beneficiary accounts across 57 banks,",
+      "hinglish_title": "Bank of Maharashtra mein cyber fraud, institutional accounts se 92.54 crore rupaye gayab",
+      "explanation": "Bank of Maharashtra ke institutional accounts se cyberattack ke zariye lagbhag 92.54 crore rupaye nikalne ka mamla samne aaya hai. Yeh fraud 14 se 17 December ke beech bank ke OTP authentication aur maker-checker system mein kami ka fayda utha kar kiya gaya. Police ke mutabiq, attackers ne internet banking infrastructure ki kamzoriyon ka use karke security controls ko bypass kiya. Is dauran kul 1,113 transactions ke zariye 57 alag-alag banks ke beneficiary accounts mein paise transfer kiye gaye."
+    },
     {
       "category": "Markets",
       "source": "Google News India Markets",
@@ -8,8 +18,8 @@
       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQeUFmWUhURGFicUtHWW1ud2JONTdxNFZucDU0Q2xubWpJSWh0S3VKRHFwRW83aEtPblhGU1RWYnNQdXdQVUJzTmxTYVdRak1IeVJrUkdLeF9OU0ttTm5uRE9WM0Z0S3dITDFObjkzenNiSXZHWVlRWnVYWm94dloyTDBiVTBLS2xwWEZLMGlxVGxOWE9fcVlCOEUyRVFORWQ0R1BhVElkYXpZTldzVkREcV9KVF8tVndlTDVxOHBtQ1FnYmt3dk1TTVVNYnJpc29vWV9IbnNJRGh2Vm94ZzhSQXgxb1BxVURGMWlBb0x2b0pHaHdodG5YMmlBMGJ2STVQRlNyY1NZUWxnaWd5Ylo00gGUAkFVX3lxTFAxR20xMnFuSGVfd2VjcGROdVg2b1otUVBFdlhoek5leEJKTm9yWm1Pcy01MHp2RTBKQkU2djQzSnhDZ01RNmw3b0FfaTNTY0FldnY5TG52M0ZfcjVPUi1ZbF8wOHU1dGxJdGxTc3kwa1BUdzBOZHVIUXNBbGNqQV84WXZKV1lBNkxiU3BPdFg5cjFfd3M3R09TRXVuaUpfNGFDaHJvUG5INDNqdFo4WWVFUTFab01lVjVyeUhvclZPSTc3YUVGSEhMemI5MzZyV1drNk1CU0pPNi0zaHBwU01sZXNjODdsdDhVdWdfUlhmM2RJaTJ0SnF2LXIzeDZGUERqQjByUWFpellYSW9nNnE2NkJ4bw?oc=5",
       "published": "2026-12-20T14:26:56+00:00",
       "rss_summary": "Top 3 stocks to buy on Mon, Dec 21: Stock market expert recommends Poly Medicure, ACI and Union Bank shares - Targets &nbsp;&nbsp; Livemint",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Stock Market Expert ne Monday ke liye suggest kiye Poly Medicure, ACI aur Union Bank ke shares",
+      "explanation": "Livemint ki report ke mutabiq, stock market expert ne Monday, Dec 21 ke liye Poly Medicure, ACI aur Union Bank ke shares recommend kiye hain. Is report mein in stocks ke targets ke bare mein bataya gaya hai. Summary mein iske alawa targets ya reasons ki aur koi information nahi di gayi hai. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Markets",
@@ -18,18 +28,8 @@
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQjhHdEh2TmhrS1NINzJqTVNncS0yLVZuVGlDS0xha0U1RlB1YzFQdzJ6X21wd2dhdENvajBfdVRoaTNBQTNSTl84RFVueHdYOHNrZkJFT2JGRzhuUTJ2YWFDSDYyc0h6YTVZXzhYZlMxZDdRN01lbkQ0VVZfeXBiU1UwN0JXMktONTNibFZMUVkxUFRacnJPX1RKa0xXTTBseWlOOWFzd0tvVmRpTjNLSkVkeTJRNVY2OW8zdzVJTHpwa29RbFZabjEtdULSAdIBQVVfeXFMTnNYVUVZSlY0ZkdNSUpXVHQwVllvMHB3ei02Tlh1WUFHaGNJU2huUTl5Ujh5S25ISEFtZVVBc2lqd0NDT3Y2ZTR6NzJNTG8xckthZGhkMDZ2Mi1aWG53RUNiWlJUbVBtMEVaZU9MLVBPX1hKYVFrM2ZqNU44UlVWelRla0RxOHZoR3pyUGRfRWhuLUV0bk53OU14bHVKU2prVHVaVVlkb0U3cTc1VDZXTFVSM3NGbnNsTlhUVktFNGNGYmFqeG9PcmUyLXZHNUdyVVdn?oc=5",
       "published": "2026-12-20T13:13:49+00:00",
       "rss_summary": "Year-ender: Sensex, Nifty stage record recovery as FIIs return to Indian markets in 2026 &nbsp;&nbsp; The Hans India",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Economy",
-      "source": "Business Standard Finance",
-      "title": "Banks step up CD borrowings despite rising costs as liquidity tightens",
-      "link": "https://www.business-standard.com/finance/news/banks-step-up-cd-borrowings-despite-rising-costs-as-liquidity-tightens-126122000538_1.html",
-      "published": "2026-12-20T12:44:53+00:00",
-      "rss_summary": "Banks raised ₹88,229 crore through certificates of deposit in the fortnight ended December 15, up nearly 47 per cent YoY, as borrowing costs rose and liquidity tightened",
-      "hinglish_title": "Tight Liquidity Ke Beech Banks Ne CD Borrowing Badhayi",
-      "explanation": "December 15 ko khatam huye fortnight mein banks ne certificates of deposit (CD) ke zariye ₹88,229 crore raise kiye. Borrowing cost badhne aur market mein liquidity tight hone ke bavajood yeh aakda pichle saal ke mukable lagbhag 47 percent badha hai. Zyada details ke liye original report dekhein."
+      "hinglish_title": "FIIs ki wapsi se Sensex aur Nifty mein record recovery",
+      "explanation": "The Hans India ke year-ender report ke anusar, Indian markets mein FIIs ki wapsi hone se Sensex aur Nifty ne record recovery darj ki hai. Yeh recovery saal 2026 ke dauran dekhne ko mili hai. Di gayi summary mein iske alawa aur figures ya details available nahi hain. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Markets",
@@ -58,8 +58,8 @@
       "link": "https://www.business-standard.com/companies/news/vedanta-chairman-announces-1-trn-bihar-investment-plan-backs-ipl-team-126122000522_1.html",
       "published": "2026-12-20T12:32:43+00:00",
       "rss_summary": "Vedanta plans to invest up to ₹1 lakh crore in a Bihar manufacturing facility and explore critical mineral reserves, while also backing a proposed IPL team for the state.",
-      "hinglish_title": "",
-      "explanation": ""
+      "hinglish_title": "Vedanta Group Bihar mein karega 1 lakh crore rupaye ka bada investment",
+      "explanation": "Vedanta Group ke chairman ne Bihar ke liye lagbhag ₹1 lakh crore (₹1 trillion) ke investment plan ka ailan kiya hai. Is plan ke tehat company Bihar mein manufacturing facility lagane aur critical mineral reserves explore karne par kaam karegi. Iske sath hi, Vedanta ne Bihar ke liye ek proposed IPL team ko bhi support karne ki baat kahi hai."
     },
     {
       "category": "Markets",
@@ -234,16 +234,6 @@
     {
       "category": "Markets",
       "source": "Google News India Markets",
-      "title": "Dividends, stock split & bonus issue: GAIL among 3 stocks turning ex-record date this Christmas week. Do y - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOR3pZN2JKSkdqUjBUMld6VjV0dUEwT2Y1bkxuOThTV3EzY0dlZUJ2aWFRX0liSHlMYTR1SWFLSjg0X0lncy0tS1N2NlJlNEtxWEhjVnZGWDJ6N2dUM1FiNTNkS2s1Smdrb3RUazBNZC0zM2J1dnJ1UTQwRWJZTkJmSlIyYmdYV2RrWjJUc09XbkUxOUJDRmxveTlZWTR5aHZoUGR2TUM0YmtTazhrNkh5d0JQSnc3YVV6VnE4QmFNX0dFSVFmMXdPS1JBQ0Y2RzlHNHlTNjFDX3dDNnNQYjFzZkJzUUhvSTdyMUMzX0lqQjJPRHcwdmVYeFRseDFZMGhtd0hSbVVub25LT1Eyb2g1blJtVdIBmAJBVV95cUxNZ0cxaDBjNGpOUURCLUdnTGpqbFJKY2Y0SFBwX0xVMEh2dHpScmtqZXZLcDJQTzl0bFppOFJOM19uXzF2RTRob2VROW1TZzBqMGctN0I4WXBoc1V2QnRuRTRzWUROV2R1Y1dvVFV1MzZBX1RYUU5mTnd2YzBUNzRZMGhVTGxEY0Zsd1NCbVZqdmF2N1lDVk81ek5jdXAxQXVyQ1lFaFFsYmxxbi1PODVyVGZNNjBKdlFTeEdBZk9fMi1DY19jN1JPc2ExNDA5WU1uR1FQMG5CYUZwTUpWdjZoUUJoWUhobVpON3dybzJTY1ZsR2lWVVBjTXp4WThldjFqcktUeDN5dmh4cVFkUTEwX0lGSjVGNUhC?oc=5",
-      "published": "2026-12-20T04:50:48+00:00",
-      "rss_summary": "Dividends, stock split & bonus issue: GAIL among 3 stocks turning ex-record date this Christmas week. Do y &nbsp;&nbsp; The Economic Times",
-      "hinglish_title": "Christmas Week Me GAIL Samet 3 Stocks Ki Hogi Ex-Record Date",
-      "explanation": "Is Christmas week mein dividend, stock split aur bonus issue ke chalte GAIL samet teen stocks ex-record date par trade karenge. Halanki, summary mein teeno stocks aur unke corporate actions ki puri detail nahi di gayi hai. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
       "title": "Sensex surges 1,109 points, Nifty closes above 22,700 as IT stocks lead market recovery - DD News",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQU5lZUF0cDJFdWtHTGRiN1JDak1IMnNiMnJXVmdlaHJ0ODRSSDVWcDk2SlMydTNFTDhvWmJLOFFMZnM3Mkd2R1RvSnBxeFJzV2tjZEJfYnhHbDhwRk0yNWNMajZBcjZValVMZ2NydlRMQ3pvTDg4bXByV3RfNGhlM19Gd19NWEtsOFJaUlhZZ2FObS1qNG1uTGJwYmp4a0pROExJaF83NThLUURnTHRj?oc=5",
       "published": "2026-12-20T04:15:25+00:00",
@@ -400,6 +390,16 @@
       "rss_summary": "Quick-commerce platforms, auto-parts makers expanding into aerospace and precision-engineering companies are attracting overseas funds as investors look beyond traditional IT and consumer stocks",
       "hinglish_title": "Foreign Investors Ka 'New India' Par Focus, AI Ke Aage Naye Sectors Ki Khoj",
       "explanation": "Foreign investors ab traditional IT aur consumer stocks se aage badhkar naye sectors mein vishwas jata rahe hain. Quick-commerce platforms aur aerospace sector mein enter karne wali auto-parts companies foreign funds ko attract kar rahi hain. Saath hi precision-engineering companies par bhi videshi niveshak daav laga rahe hain."
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Fake startup CITA Lab linked to record $6.3 billion Binance crypto heist",
+      "link": "https://www.business-standard.com/markets/cryptocurrency/fake-startup-cita-lab-linked-to-record-6-3-billion-binance-crypto-heist-126121900091_1.html",
+      "published": "2026-12-19T03:19:17+00:00",
+      "rss_summary": "The FBI identified CITA Lab as a front for North Korea's TraderTraitor hacking group, which allegedly tricked a Binance engineer into downloading malware through a fake job interview",
+      "hinglish_title": "Fake Startup CITA Lab Ka $6.3 Billion Ke Binance Crypto Heist Se Judav",
+      "explanation": "FBI ne fake startup CITA Lab ko North Korea ke TraderTraitor hacking group ka ek front bataya hai. Yeh group ek record $6.3 billion ke Binance crypto heist se juda hua paya gaya hai. Allegedly inhone ek fake job interview ke zariye Binance ke ek engineer se malware download karwaya tha."
     }
   ]
 }
