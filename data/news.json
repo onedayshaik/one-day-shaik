@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T21:12:48.893065+00:00",
+  "updated": "2026-12-21T00:25:02.773299+00:00",
   "items": [
     {
       "category": "Companies",
@@ -60,6 +60,16 @@
       "rss_summary": "Vedanta plans to invest up to ₹1 lakh crore in a Bihar manufacturing facility and explore critical mineral reserves, while also backing a proposed IPL team for the state.",
       "hinglish_title": "Vedanta Group Bihar mein karega 1 lakh crore rupaye ka bada investment",
       "explanation": "Vedanta Group ke chairman ne Bihar ke liye lagbhag ₹1 lakh crore (₹1 trillion) ke investment plan ka ailan kiya hai. Is plan ke tehat company Bihar mein manufacturing facility lagane aur critical mineral reserves explore karne par kaam karegi. Iske sath hi, Vedanta ne Bihar ke liye ek proposed IPL team ko bhi support karne ki baat kahi hai."
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Oil, FII trading activity, US GDP, inflation data key stock market drivers next week: Analysts - OrissaPOST",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbEYwYzRqV0ZudFFVbDJTY3pTejhPTDJMdTRkeldKNDNtb0VpTG5HSWYzWGNzZVo3d3RiTmx5TXVLMFpHcVlFTXhTWFN4dVNPYkNtOXVuM014MmhTWk5FNm5OTnRvTHlpY1hYRmdOUFZOa3ZrWlVsWGdYZEJmZEhRRzRQVlhLZlh6dndtWWtVWkp4cjZlNmlMOWdndkFETHNYUUZDSlhIb1B2WHV2c0lYc25vT3RTbWUzV2fSAboBQVVfeXFMT2xGMGM0aldGbnRRVWwyU2N6U3o4T0wyTHU0ZHpXSjQzbW9FaUxuR0lmM1hjc2VaN3d0Yk5seU11SzBaR3FZRU14U1hTeHVTT2JDbTl1bjNNeDJoU1pORTZuTk50b0x5aWNYWEZnTlBWTmt2a1pVbFhnWGRCZmRIUUc0UFZYS2ZYenZ3bVlrVVpKeHI2ZTZpTDlnZ3ZBRExzWFFGQ0pYSG9Qdlh1dnNJWHNub090U21lM1dn?oc=5",
+      "published": "2026-12-20T11:41:27+00:00",
+      "rss_summary": "Oil, FII trading activity, US GDP, inflation data key stock market drivers next week: Analysts &nbsp;&nbsp; OrissaPOST",
+      "hinglish_title": "",
+      "explanation": ""
     },
     {
       "category": "Markets",
@@ -390,16 +400,6 @@
       "rss_summary": "Quick-commerce platforms, auto-parts makers expanding into aerospace and precision-engineering companies are attracting overseas funds as investors look beyond traditional IT and consumer stocks",
       "hinglish_title": "Foreign Investors Ka 'New India' Par Focus, AI Ke Aage Naye Sectors Ki Khoj",
       "explanation": "Foreign investors ab traditional IT aur consumer stocks se aage badhkar naye sectors mein vishwas jata rahe hain. Quick-commerce platforms aur aerospace sector mein enter karne wali auto-parts companies foreign funds ko attract kar rahi hain. Saath hi precision-engineering companies par bhi videshi niveshak daav laga rahe hain."
-    },
-    {
-      "category": "Markets",
-      "source": "Business Standard Markets",
-      "title": "Fake startup CITA Lab linked to record $6.3 billion Binance crypto heist",
-      "link": "https://www.business-standard.com/markets/cryptocurrency/fake-startup-cita-lab-linked-to-record-6-3-billion-binance-crypto-heist-126121900091_1.html",
-      "published": "2026-12-19T03:19:17+00:00",
-      "rss_summary": "The FBI identified CITA Lab as a front for North Korea's TraderTraitor hacking group, which allegedly tricked a Binance engineer into downloading malware through a fake job interview",
-      "hinglish_title": "Fake Startup CITA Lab Ka $6.3 Billion Ke Binance Crypto Heist Se Judav",
-      "explanation": "FBI ne fake startup CITA Lab ko North Korea ke TraderTraitor hacking group ka ek front bataya hai. Yeh group ek record $6.3 billion ke Binance crypto heist se juda hua paya gaya hai. Allegedly inhone ek fake job interview ke zariye Binance ke ek engineer se malware download karwaya tha."
     }
   ]
 }
