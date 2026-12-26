@@ -1,26 +1,6 @@
 {
-  "updated": "2026-12-26T01:29:28.650271+00:00",
+  "updated": "2026-12-26T07:45:47.091053+00:00",
   "items": [
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Your Weekend Brew: Sensex stumbles, FIIs up shorts & 6 stocks debut - The Financial Express",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY1BVWUVvaTc0RVBKT05XQm9qdFFrZzZNY3Q0M050dkRGc09MeXNFUlRVSjJ3WHE1eks2M0VCWWNQdzRUa2FvdGgyZGdyN0I3V0lKa2xnQXV6QnNZaG4wTE1nSGM1Tmk5Y1J4WW14YXFXZVVlTTdJNFpic3RlOGZCVWRreE9XTnpuZGdxUDBvWE9XYkoxSmY0dy1seG5hWk01RFNLNE5xSEdNYzFqZVFfQWtYR25aT2fSAb4BQVVfeXFMTmF5RzVwa2xZSzdIM3RrWGp6WGdVM3AwZk1pQnlISzNoblhZc0NIYktBQ3RUbUVLRXV4Ykk4dE9GOGxiMUR4bkljNmNmVnVGR3NsTFBhUVhTLXNPcmlSSFpBUkZmVmtjYmJfZjlyNGNDTWpxRmFqQXR2a21SZDZxY0Z3Z012X25raDd5ZFhtTGFFeWJacmI4cTdPQUk0ZV9HVUVYUzRuZzBxc19JRUtFNERTMlhiVGZsdFY4dHRzdw?oc=5",
-      "published": "2026-12-26T00:30:00+00:00",
-      "rss_summary": "Your Weekend Brew: Sensex stumbles, FIIs up shorts & 6 stocks debut &nbsp;&nbsp; The Financial Express",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Is Stock Market Open Today? BSE, NSE Closed on Christmas, 25 December; Check When Trading Will Resume - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPeHdsQU9tblZ4WTBITkZyZW5zdkhvbTJLRzdpcENuVXUzUTV4MU9rN0p3ZE54bTVRZFBOa0VWV1huZ2NRUl80ak9reThxdEc0UWRfODFCQVQ2cnRjVGtzUUdMd2liRVFUMjZ4YnZLZF84M0k?oc=5",
-      "published": "2026-12-25T17:33:53+00:00",
-      "rss_summary": "Is Stock Market Open Today? BSE, NSE Closed on Christmas, 25 December; Check When Trading Will Resume &nbsp;&nbsp; Kotak Neo",
-      "hinglish_title": "",
-      "explanation": ""
-    },
     {
       "category": "Markets",
       "source": "Business Standard Markets",
@@ -52,42 +32,12 @@
       "explanation": ""
     },
     {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "BSE Sensex falls 786 points to 82,179 on weekly expiry - Multibagg AI",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcmxBZ25NcG02UnBKRU1WZ3hjdkVnSlVjVlRpUkZvdE1kZWxNMVU0RWdud3QxbjhpbThENU9XODRxN1c1MG1JbFBOMXBfYnoxbUxQTkJpa1MtV1R4NG1kbDllS1VjUzRMSmhUQ1FSRVRzd0pEZ2NOMVV1UTJXM1k1cA?oc=5",
-      "published": "2026-12-25T16:00:37+00:00",
-      "rss_summary": "BSE Sensex falls 786 points to 82,179 on weekly expiry &nbsp;&nbsp; Multibagg AI",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list - Livemint",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQU0JKYURxM2h3UmdUTC1NMmo1Z0djZU1HZ2J0bzdES0ZWbnhRZlVjOGtSVWFEMzRBVmFaNnI4WDFoNVdnRUg0dHRhaGEwM2tHdG1MMkFXdXR6V0psLWZYRGNDajVBTHpWOGxPV0taWkNjOGZWckUxUEpWQWNuX2hXMjNHRHQwckcwQ3J6VWc2UkhFOXVhWFVDU2FOckEtN01MUUMtT2RSeTc1SEM4Ql9acEFLY3hhVHg1Z2RKZlBUaHRjT0RyRW10OFlYS1VKS2tkczlYNTdBT2xIUkVtMm5rSE50ekNOM3NIcXN1MWdmNy01aG1TM0pnVmdFNkNHc05qbEFpVEFZTGhORzZwUUpLNGhia9IBmAJBVV95cUxPa0tQMmstZk40b0VFTlNvQl9fbnpRQVRKZUZTYUxPS2NkTmR0bEdyRUE1RlpFRlhUSWQzb1gzVE9MV1UyREVudGlmRVlMTk51TW9PdC1fNVRsT3U2Z3o3TkdQaEhCT2x4SmNvSW9LREZtQ1ItMEJoc3Y4NjhCN1JlcUJ4V20tTEZtNnU3VzM5U0lrd19iY2Nfdm1RWnlwRC1oUmVrVHl1RVpjcmJoTjNqMVV1M0tpd0pKcnhJWWtMQXJVSWRVZ2NubURYLU0xS0ZWa2tUdmZPY0k0OG1ZZnNoeDdmWEZjSE1TN3dhRVNDWW9pVk5sSUl6Vk5WVjczUUNSTWNyY1EzTkpmX2ZnTHd1Y2VQUGZUS003?oc=5",
-      "published": "2026-12-25T14:45:06+00:00",
-      "rss_summary": "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list &nbsp;&nbsp; Livemint",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
       "category": "Economy",
       "source": "Business Standard Finance",
       "title": "India's forex reserves fall $1.17 billion to $700.87 billion: RBI data",
       "link": "https://www.business-standard.com/finance/news/india-s-forex-reserves-fall-1-17-billion-to-700-87-billion-rbi-data-126122500570_1.html",
       "published": "2026-12-25T12:48:50+00:00",
       "rss_summary": "India's foreign currency assets rose by $920 million to $584.63 billion, while gold reserves declined by $2.09 billion to $93.29 billion in the week ended December 18",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "BSE SENSEX Closed for Christmas at 82,179.20 After 1.8% Weekly Loss - BBN Times",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTFBPM2Q2czdmT2hnMER5N1RiY2xTZFhKSEFYNEZjNWJJSS11TFJaaG0zLUNIS2NTUll3Q1UyS0lHNGtkamRfOEE3TTZ5WHgyMGJpczZVZnJrRndvWGV3Qmh1cnB0QUtHSlVyZmI5U1MwTjd1RUw0SlZUTnhHNGFyLW1kVnRvLXNmdDFwMThGcFhLdFhoSHdSV0NYSkdSRXh5NkNn?oc=5",
-      "published": "2026-12-25T12:39:07+00:00",
-      "rss_summary": "BSE SENSEX Closed for Christmas at 82,179.20 After 1.8% Weekly Loss &nbsp;&nbsp; BBN Times",
       "hinglish_title": "",
       "explanation": ""
     },
@@ -132,42 +82,12 @@
       "explanation": ""
     },
     {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Indian Stock Market Ends Lower as Nifty Falls 0.96% Dec 24 - Multibagg AI",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOE1TMTEyREhTcXRmLVl3WnZ0RWRvaEpJbVBZWXFwSDU5cjE0LUwzSWJiaGlzSXpNSkpOXzRzYmY0azhpRkI0Q09EZlpzV2V6ZGJtRmU4ZkNZWnAzTzVVWFpfY19UT25SUXdwOGRMNm5VLWh1U2w5RTZkM2tyMW8tSFhHemRBZHM?oc=5",
-      "published": "2026-12-25T11:01:10+00:00",
-      "rss_summary": "Indian Stock Market Ends Lower as Nifty Falls 0.96% Dec 24 &nbsp;&nbsp; Multibagg AI",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Stock Market Today: Nifty Falls 0.96%, Sensex Drops 786 Points - Multibagg AI",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQekRzRHZXYS02aEVxWTFaNVdLUXZXY04xLXhHZVIxQTZxUEJiV05ud0JMWGJCY1NaYmN1alhaMGZETUlXUnVuUHRpYmZZVUN0WHNrQ09FQnhEdG9FTmFyZElhMUlzdUplcml2bnh5WjZSMDB3Q2lUNEhXR3pvUlpPdVJGaHpEOVdp?oc=5",
-      "published": "2026-12-25T11:00:26+00:00",
-      "rss_summary": "Stock Market Today: Nifty Falls 0.96%, Sensex Drops 786 Points &nbsp;&nbsp; Multibagg AI",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
       "category": "Economy",
       "source": "Business Standard Finance",
       "title": "India's 2026 travel trends: Comfort, flexibility and insurance matter more",
       "link": "https://www.business-standard.com/finance/personal-finance/india-s-2026-travel-trends-comfort-flexibility-and-insurance-matter-more-126122500418_1.html",
       "published": "2026-12-25T10:22:30+00:00",
       "rss_summary": "More than 60% of domestic travellers chose AC buses, while 70% of overseas insurance buyers opted for $250,000 medical cover",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Nifty and Sensex in 2026: Major Market Events That Shaped D-Street - Outlook Money",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaGp5N2UzNUJFMHJ4QUhNMEN5QXpTR2NwS0xVaFVkWE4zWGRfZVVmYTZIUXRSN19TRlV4YVd0VkVMUTJZOGYtd1laWXN2RklIU0ZjQWdocVFhRU8xUS01eldMck9lakZDd0hvREtYZ2gwRHEwdkI0ZExnYVRDNHFvLWF5QUNNQ3U4UWgtYUFlN0NzOG9UcjJqMU9XZGlkb3JucTFV0gGwAUFVX3lxTFByWXNLR1puMURkV1pIYVZSSk9IcW1mRTZsNExvdDlfeDU3Z0hOZ2lDYl81R1A5dlBHdEhvcDlSS1owQlMzQ3ZyX2xBSUZleGZtWXh5Nm9OTEprcTU2MHVOUGctZkFjLWFzWHdWM1BjRG9vT3pvX3RXd2FWeTlqVi1iUHE5S3REM2hLdzRrMEtuaGlWRUZPejRxOG91QWZsTnJQTEtqVExGRU9MYmZveXc0?oc=5",
-      "published": "2026-12-25T10:13:23+00:00",
-      "rss_summary": "Nifty and Sensex in 2026: Major Market Events That Shaped D-Street &nbsp;&nbsp; Outlook Money",
       "hinglish_title": "",
       "explanation": ""
     },
@@ -272,16 +192,6 @@
       "explanation": ""
     },
     {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Stock market traders will lose 9 holidays in 2027 to weekends. Here’s what you'll miss and what you'll get - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPYWk4Q1hWa2E1VDFjZVNkMk1odktQTjM0a3FnR2ozblo0TnVXTER4eHFLNkE2cFdxeDVUR1Q2UHk0U2ZIU1NNRzl2SkphM0FNTnk1akZSaFA3dzRWbFVESFVFV29iVGhqdHZhS05ZQzJlYjdRbTlGaFBMc3IzRkhYVWFRU2phOThFY0wzalktSW9wbkxSRWdhXzd1RzhoSDEwWXdTSmxubWR1R290X2hYWmZsLXhYbW1RY1ZEekdfMVpxdFFOM3daTlpfX2V4OUJCUDZ1UHd1QkRjVU9rczczcWlYODktbnVBMWl4Y1VxLWZpdjNJU2JUc2twU01kdktTZlFCNENHRdIBjAJBVV95cUxOQkdCYXR3U3dRb3QtaWF2bTVoTzR5TkZaOVVtSTJ6Y2FjTEt4d0J4cXgwd2xENVJzb1dyR01POGN4emlpUWt2eTVyVTdCQzVKNnRLN3V4dnE4TlJHRjRubzFWaE5xZGdJbEZoX1BTa19SNFkzcDdMQU8waUk3TTVfNElHWC1vNlZlTlplamlBMDZ5TkVtZUZSWGtCa1lWOXFEU2xoZlhUNUxiYU1uNWx5ZUM3N2QtejBCVzdhcUkwclMzZFZwWG1Zc2pzMlB5N2RmaHdQanJuRjJoQ1FnejNEbHBqRF83aXFoX2xvUW82c1dUbnlYOE95X04ybkpBaVRhVF9kZUM0QUlyeTVv?oc=5",
-      "published": "2026-12-25T06:19:52+00:00",
-      "rss_summary": "Stock market traders will lose 9 holidays in 2027 to weekends. Here’s what you'll miss and what you'll get &nbsp;&nbsp; The Economic Times",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
       "category": "Companies",
       "source": "Business Standard Companies",
       "title": "SpiceJet faces fresh trouble as AAI asks airline to vacate airport offices",
@@ -292,42 +202,12 @@
       "explanation": ""
     },
     {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Indian stock markets to remain closed for Christmas - Telangana Today",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxNVNlWl9sb3dIT3hqNGwxVmhzR05FVkFfblhFc0cxVGxIcFlielg0OUZSaFdDbi1raDZjREMxNkRNcWhIbVM0R2VMSFd6Wm05blUzaDEtdnpvMG9Tal9uRmNIaGgydw?oc=5",
-      "published": "2026-12-25T05:07:22+00:00",
-      "rss_summary": "Indian stock markets to remain closed for Christmas &nbsp;&nbsp; Telangana Today",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Multibagger rewards: 93 stocks more than double in 2026 even as Sensex, Nifty struggle to swing into green - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNWVVOZFFaVTZOQ0xrM0VJajVwb2h3WnJQb2RkdGpvaU0xRG5lWUhDeUV2ODRkaFh3Y3hObWZ2R0V0T0tDNmZOR2RiZnhXY2x5d0xMNVBnYmo4LUdXeXoxbENRbUlfNlZ6d1NPVDc1dFRtYlJjY0lBY21ZQzNsVlhwdld0OVVPd0I4NkJLQVdkQzYxdU1YRk1Scl9VSmM4Wjd0MDhVMlpqbFdrSmVPRXBCeDBZWFIyZ0U4Zk5STGdpOFhWQnFpUkRtNW1ZWEJzcTg5RE1VeGhJTEN0eXN2Uk9zeHlNUFQzeGlxdUkzNzZfekpIUmMtX2dLdWowVkVsUUNRekRBU3lTQXRFOGVRdUYycTlGLWtJZTNSRGFMbHluWndkaWpV0gGqAkFVX3lxTFA3aHNKaXBMYktZSVRrZmVybkhXeHZ2Y21aQ2twUTVhM3JGeG8taFBnTk5kVWRmcW9EM3BHWlE0RV9pVkZudlVxR1pCRV9JV01TeUxfWDJBOEhMRENfRFRZNUk4WFRUSC1KT2NMVE5tOFBydll5NTVxc3hqd3h6R1F6WGRiRmRGdjFCTHBDaU8xTldBNVhBZXZkZWNMeXZCZVhsdmhUcGd1bjVaR2V0RVAweVlfcUVMQ25TVE04US1DV005SjVoYm1RYUFySUhud2pqYWxJQWxZUjBrQzVNTm1obURoUHQySE5seFlBTk5FeTBTMXlqU1hZeTFfUUkzRDVKRTlqdHpJQ2c5aUFJZUY3X0gxMW1fcUJlVHV1cGNMUDItR3R2VFNSdGc?oc=5",
-      "published": "2026-12-25T04:49:29+00:00",
-      "rss_summary": "Multibagger rewards: 93 stocks more than double in 2026 even as Sensex, Nifty struggle to swing into green &nbsp;&nbsp; The Economic Times",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
       "category": "Economy",
       "source": "Business Standard Finance",
       "title": "Failed UPI, card payments? RBI mandates ₹100 daily compensation for delays",
       "link": "https://www.business-standard.com/finance/news/new-rbi-rules-100-daily-compensation-delayed-digital-payment-reversals-126122500111_1.html",
       "published": "2026-12-25T04:11:23+00:00",
       "rss_summary": "RBI has set deadlines for reversing failed digital payments. If banks delay refunds beyond these limits, customers will get ₹100 a day as compensation, without having to file a complaint",
-      "hinglish_title": "",
-      "explanation": ""
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Indian Stock Markets To Remain Closed For Christmas | Business - Ommcom News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZC1UQ0UwUDBfbUlTWVVpRXVwcEh4LWp2MnhoT1ZmSnRUWFdjNzJIVWtGSUpPNzd6R25PZjBzcklFWEdTZWVzb2dkb1M0T29GZkNlWjdMeWFjb3pCVTd1X1N5TjhiRlpzVllfR0FJVjY1V1h2YXZpc2Q4OWIxTDZhY2M5Zlp1czhRNERoZWlDTkNoNjg?oc=5",
-      "published": "2026-12-25T03:55:47+00:00",
-      "rss_summary": "Indian Stock Markets To Remain Closed For Christmas | Business &nbsp;&nbsp; Ommcom News",
       "hinglish_title": "",
       "explanation": ""
     },
@@ -343,63 +223,183 @@
     },
     {
       "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Domestic stock, commodity markets shut for Christmas; trading to resume on December 28 - ANI News",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWmw5SGlac3hVMjNVNGpBdEkzMk5FTHRQOHJ6QXp1QWdMNGh2V19NTjlvaWRRZk52aHNHWE1jTldsc2NJQnE4d25sR1REanloc0R4S3gxdllRZmJPNlZPaHhwQ2xQMHhPSVlNR25BLXZ3VkFVdkV1VmV6RERneGduZTRJMWF0eFF0MlFqVDZxU1VFTGZYZ1ZjR2hteW9fZW5fbDBqN0N6R1Q3U29iZ3NfUE1aSFZ6REgxU0lPeVdkd2IyNHV3bWNvVmJOeWdlRFo1Tnc?oc=5",
-      "published": "2026-12-25T03:25:00+00:00",
-      "rss_summary": "Domestic stock, commodity markets shut for Christmas; trading to resume on December 28 &nbsp;&nbsp; ANI News",
-      "hinglish_title": "",
-      "explanation": ""
+      "source": "Business Standard Markets",
+      "title": "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas?",
+      "link": "https://www.business-standard.com/markets/news/stock-market-holiday-are-nse-bse-closed-on-december-25-for-christmas-126122400596_1.html",
+      "published": "2026-12-25T01:47:19+00:00",
+      "rss_summary": "Trading will remain suspended across the Bombay Stock Exchange and the National Stock Exchange for the entire day.",
+      "hinglish_title": "Christmas Par Band Rahenge NSE Aur BSE, Pura Din Nahi Hogi Trading",
+      "explanation": "Christmas ke mauke par December 25 ko stock market band rahega. Bombay Stock Exchange aur National Stock Exchange par pure din ke liye trading suspended rahegi. Is dauran equity aur derivatives kisi bhi segment me koi karobaar nahi hoga."
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "Former bureaucrat seeks details of RIL's ₹16,371 cr settlement with Centre",
+      "link": "https://www.business-standard.com/companies/news/former-bureaucrat-seeks-details-of-ril-s-16-371-cr-settlement-with-centre-126122500014_1.html",
+      "published": "2026-12-24T18:52:51+00:00",
+      "rss_summary": "Former Union Power Secretary EAS Sarma seeks disclosure of the December 10 settlement, saying Parliament and the public must know its terms.",
+      "hinglish_title": "EAS Sarma Ne RIL Aur Kendra Ke ₹16,371 Crore Ke Settlement Par Maangi Details",
+      "explanation": "Former Union Power Secretary EAS Sarma ne Reliance Industries Limited aur Centre ke beech hue 16,371 crore rupees ke settlement ko public karne ki maang ki hai. Unka kehna hai ki 10 December ko hue is agreement ki terms Parliament aur janta ke saamne aani chahiye. Sarma ke mutabiq is tarah ke samjhaute me transparency hona zaroori hai."
     },
     {
       "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Indices decline for a second week amid profit-booking - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObmQ5QkRzcU5JYkN3Vkpoa2NKZ3N5emo0RE5LejBNX1JxdHpvY1Q1aXMzRHoxSzdyWkQ1d2NrYzIwY2R3bWJoYWM3VGlnWlExSmhJVmZRbGJBWUFHanZsNXkxOVJ0YlJZQlhfb0VOcWxxM1BJRnFiNWxHbmtzWHpIa0R3d3BUOG1tVGlVQVlsNm9RZklTWmYzZjJxS25WLVRwTWxfMVhhWTRISDJjVjNpemRkam1hbndveU9VV1JPRnRIamlsYkHSAcsBQVVfeXFMTmxMUXljZnZRX1JWTExEbUlDbWNtc29QWTdndXJ3WXBqV3dSTWk0bmxCMWIyMnlNMkNCOXphREplWnhxTkFrSG5ROTlNdkREQ2dGYTY3aGV6cjExenJzckxDc0w5d1JkcGxTMTA0RVZlV0UxS0sxM3JVWUdmOExSdHF6NDJlWkUxWkdDRzVaTGI0cC14Q0RFZHU2M2k0VDZRM3prdkJkZDVzRnM1OWJQTGhwOHBGYWhaRzRpNG5jbWxvRk12UFUwNWsza00?oc=5",
-      "published": "2026-12-25T03:22:31+00:00",
-      "rss_summary": "Indices decline for a second week amid profit-booking &nbsp;&nbsp; The Economic Times",
-      "hinglish_title": "",
-      "explanation": ""
+      "source": "Business Standard Markets",
+      "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
+      "link": "https://www.business-standard.com/markets/news/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-126122401277_1.html",
+      "published": "2026-12-24T18:23:13+00:00",
+      "rss_summary": "Global stocks rose on Christmas Eve after the US and China extended their trade truce, while sticky US inflation and expectations of higher interest rates supported the dollar.",
+      "hinglish_title": "US-China Trade Truce Se Global Markets Me Uchaal, Dollar Bhi Raha Mazboot",
+      "explanation": "Christmas Eve par global stock markets me tezi dekhne ko mili kyunki US aur China ne apna trade truce aage badha diya hai. Wahin America me inflation bane rehne aur higher interest rates ki ummeedon ne dollar ko support kiya. In global developments ka asar duniya bhar ke financial markets par dikha."
     },
     {
       "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "NSE, BSE holiday today: Is the Indian stock market closed for Christmas 2026? - India Today",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWUhiNW1iOVJZVkZGOXpfNDZYZFY3eW03MXdWTXYyTzZ4UlVwNVhPYVFGMUwwOW01SU80TURidTYwWDlRT0tpVE0yOWFDN3FpUDAyclBZSXVRZGpZWlQxSHBXeE9ENUp0X1Vjem90U0w5UzE3N01tb3VxdmxHaDlTOVYzYU1iaVJHdXJsdEZDRnpWWEZXcEhucjVxRnRCcHhrNUx5NndZVG1CLUNIamM5bktlVU1wdndKX2NXRmNVRnRsVThPWFo4aE9nX0lKTHEyWFU5dG5fOUVHd9IB3wFBVV95cUxNYjNRbmpvOFd6djRVZkRzZ1FSUmhZb0d0LXIzQkxta3ktbVJSSGtxTVZEU0lMQnZja3piVnVYLUU4YjVnbjVwQVVQMUJ6MUdiRmlmYzRIYnQwWVNRYTUwZkJPQ3J0Ulgza2ZDQmhYQ1c2YmR4bk50enBOOVp5empPODBZZ3NIX1ByQUpnQS1ZQ2lCVXI4N1RWTDhUWUJDdm1PUVI5XzB0Q1NuTmFmWUlFbHVsNTNFeXdjS2piajNvRGQtWFNwM1BKdjdyRWNkaERFV2JLRkpCQXVqMnBZSEFB?oc=5",
-      "published": "2026-12-25T03:12:16+00:00",
-      "rss_summary": "NSE, BSE holiday today: Is the Indian stock market closed for Christmas 2026? &nbsp;&nbsp; India Today",
-      "hinglish_title": "",
-      "explanation": ""
+      "source": "Business Standard Markets",
+      "title": "Markets fall nearly 2% this week as global cues sour investor sentiment",
+      "link": "https://www.business-standard.com/markets/news/markets-fall-nearly-2-this-week-as-global-cues-sour-investor-sentiment-126122401462_1.html",
+      "published": "2026-12-24T18:17:38+00:00",
+      "rss_summary": "Sensex and Nifty fell nearly 1% on Thursday, taking weekly losses to around 1.8%, as concerns over tighter US monetary policy and oil-price volatility weighed on investor sentiment.",
+      "hinglish_title": "Global Cues Se Fisla Bazaar, Is Hafte Sensex Aur Nifty Lagbhag 2% Toote",
+      "explanation": "Thursday ko Sensex aur Nifty lagbhag 1% gir gaye, jisse pure hafte ka loss badhkar lagbhag 1.8% par pahunch gaya. US ki tight monetary policy aur crude oil prices me utaar-chadhav ne investor sentiment ko prabhavit kiya. Inhi global factors ki wajah se Indian market par heavy selling dekhne ko mili."
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "OMCs face ₹1.4 trn funding need in FY27; debt may rise:CareEdge",
+      "link": "https://www.business-standard.com/companies/news/omcs-face-1-4-trn-funding-need-in-fy27-debt-may-rise-careedge-126122401365_1.html",
+      "published": "2026-12-24T16:38:21+00:00",
+      "rss_summary": "Higher inventory costs and sustained capital expenditure are expected to strain cash flows, despite healthy refining margins, with additional borrowings likely to bridge the funding gap.",
+      "hinglish_title": "FY27 Me OMCs Ko Padegi ₹1.4 Trillion Ki Funding Zaroorat, Karz Badhne Ka Khatra",
+      "explanation": "CareEdge ke mutabiq Oil Marketing Companies ko FY27 me 1.4 trillion rupees ki funding zaroorat ka samna karna pad sakta hai. High inventory costs aur lagatar chal rahe capital expenditure ki wajah se cash flows par dabav aane ki ummeed hai. Halanki refining margins healthy hain, fir bhi funding gap ko pura karne ke liye companies ko aur borrowings karni pad sakti hain."
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "Swan Defence bags ₹750 crore order to build four ships for Wilson ASA",
+      "link": "https://www.business-standard.com/companies/news/swan-defence-bags-750-crore-order-to-build-four-ships-for-wilson-asa-126122401285_1.html",
+      "published": "2026-12-24T15:40:04+00:00",
+      "rss_summary": "The Pipavav-based shipyard will construct four 9,000-DWT dry cargo vessels using Conoship International's design, with the first delivery scheduled within 27 months",
+      "hinglish_title": "Swan Defence Ko Mila ₹750 Crore Ka Order, Wilson ASA Ke Liye Banayegi 4 Ships",
+      "explanation": "Swan Defence ko Wilson ASA ke liye char ships banane ka 750 crore rupees ka order mila hai. Pipavav me sthit ye shipyard Conoship International ke design par aadharit char 9,000-DWT dry cargo vessels banayegi. Is contract ke tehat pehle vessel ki delivery 27 months ke bheetar honi tay hai."
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "Money supply growth has weaker impact on inflation since FIT: RBI bulletin",
+      "link": "https://www.business-standard.com/finance/news/money-supply-growth-has-weaker-impact-on-inflation-since-fit-rbi-bulletin-126122401216_1.html",
+      "published": "2026-12-24T15:01:36+00:00",
+      "rss_summary": "A report in the RBI's monthly bulletin says the long-term coefficient linking money growth and consumer price inflation fell from 1.005 before FIT to 0.032 after its adoption.",
+      "hinglish_title": "Flexible Inflation Targeting Ke Baad Money Supply Ka Inflation Par Asar Hua Kam: RBI",
+      "explanation": "RBI ke monthly bulletin ki ek report me bataya gaya hai ki Flexible Inflation Targeting apnane ke baad money growth ka inflation par asar kaafi kamjor ho gaya hai. Data ke mutabiq money growth aur consumer price inflation ko jodne wala long-term coefficient FIT se pehle 1.005 tha, jo ab ghat kar 0.032 reh gaya hai. Isse pata chalta hai ki naye policy framework ke baad inflation dynamics badle hain."
     },
     {
       "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "FPIs have bought back over half of earlier sales in 2 months - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa3Y3dWtQeENlRERTNFBiZERYNXJOSEJCdmRyWlFCalhHcU51Q2hNeEJNSDhZS3p0cjVwTWRHRVVJaE5tYVBVU21UeDRJVWN6YS15Sm12NlFNNnBQR2VQR1pTUnRNSlFhT3NLN25nb0NDRVpGQVk0aEQ4MF8yc19qeVVxRDZ2Zlh6eTBobEYwSHphQWZZRzUzSjVSQ3ltSkhXRmJfTi0yeGM2b3NJclFHd0hfZEd3azl3d0JVNmxSWklteXNUZmNMNUVPVTZPeEnSAdQBQVVfeXFMTWdyT1ZTZDRSQVdOSWtNSnFGR05OU2NxcXY0OXE0bVJWM3BUM2FaSkotZUduOFpuUEtwdi15aWNWazFQcTg4NDA1TDVXVThvLXlNWVFrVEtiOWc5TDc2QnpkUFpSRGYzNm1aa0hQbW5oZ25pMTlPTWx2ZGlielJSV09YdzB6eUt2RVRaV1ZSeU9BQmlIaHQ3WFZYbzhYbnVjelpUdmcxbV9MVkVyVjg4X3Z6UDExdkNLeHQxYUFRMnhQQjJrRWpzSXNXNFF6S09ld3A2TUU?oc=5",
-      "published": "2026-12-25T02:57:47+00:00",
-      "rss_summary": "FPIs have bought back over half of earlier sales in 2 months &nbsp;&nbsp; The Economic Times",
-      "hinglish_title": "",
-      "explanation": ""
+      "source": "Business Standard Markets",
+      "title": "Yes Bank shares jump nearly 7% as SMFG keeps door open to higher stake",
+      "link": "https://www.business-standard.com/markets/news/yes-bank-shares-jump-nearly-7-as-smfg-keeps-door-open-to-higher-stake-126122401174_1.html",
+      "published": "2026-12-24T14:43:45+00:00",
+      "rss_summary": "Yes Bank shares outperformed a weak broader market after Japan's Sumitomo Mitsui Financial Group indicated it was open to raising its current 25 per cent stake in the lender.",
+      "hinglish_title": "Yes Bank Ke Share Lagbhag 7% Upar, SMFG Badha Sakti Hai Apni Hissedari",
+      "explanation": "Kamzor market ke bawajood Yes Bank ke shares me lagbhag 7% ka zordar uchaal aaya. Ye tezi tab dekhi gayi jab Japan ke Sumitomo Mitsui Financial Group ne bank me apni maujuda 25% stake badhane ka vikalp khula rakha. Is sanket ke baad investors ne Yes Bank ke stock me achhi khareedari ki."
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "From Japani balm to pickleball: What India shopped for on Flipkart in 2026",
+      "link": "https://www.business-standard.com/companies/news/from-japani-balm-to-pickleball-what-india-shopped-for-on-flipkart-in-2026-126122401162_1.html",
+      "published": "2026-12-24T14:35:17+00:00",
+      "rss_summary": "Smaller cities led seller growth and AI-assisted shopping on Flipkart in 2026, while Gen Z accounted for nearly 40 per cent of quick-commerce shoppers on its Minutes platform.",
+      "hinglish_title": "Flipkart Par 2026 Me Chhote Shehron Aur AI Shopping Ka Raha Dabdaba",
+      "explanation": "Flipkart ke saal 2026 ke shopping trends ke mutabiq chhote shehron ne seller growth aur AI-assisted shopping me lead kiya. Wahin company ke quick-commerce platform Minutes par lagbhag 40% shoppers Gen Z category ke the. Is dauran platform par Japani balm se lekar pickleball tak kai alag-alag products ki demand dekhi gayi."
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "Lok Sabha passes 3 GST Bills to remove arrest powers, raise prosecution bar",
+      "link": "https://www.business-standard.com/finance/news/lok-sabha-passes-3-gst-bills-to-remove-arrest-powers-raise-prosecution-bar-126122401150_1.html",
+      "published": "2026-12-24T14:32:47+00:00",
+      "rss_summary": "Amendments propose raising the prosecution threshold from Rs 1 crore to Rs 5 crore, settling disputes below Rs 10,000 and providing relief to taxpayers.",
+      "hinglish_title": "Lok Sabha Me Pass Hue 3 GST Bills, Arrest Powers Hatengi Aur Badhegi Limit",
+      "explanation": "Lok Sabha ne teen GST Amendment Bills pass kar diye hain jinka maqsad arrest powers ko hatana hai. In amendments ke tehat prosecution threshold ko 1 crore rupees se badhakar 5 crore rupees karne ka prastav hai. Sath hi 10,000 rupees se kam ke disputes ko settle karke taxpayers ko rahat dene ka intezam kiya gaya hai."
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "SBI raises Rs 10,000 crore through 10-year infra bonds at 7.86% coupon",
+      "link": "https://www.business-standard.com/industry/banking/sbi-raises-rs-10-000-crore-through-10-year-infra-bonds-at-7-86-coupon-126122401130_1.html",
+      "published": "2026-12-24T14:20:45+00:00",
+      "rss_summary": "PFC raises Rs 1,915 crore through 20-year bonds at 8.13%; banks have mobilised Rs 22,000 crore through infrastructure bonds so far in FY27.",
+      "hinglish_title": "SBI Ne 10-Year Infra Bonds Se Jutaye ₹10,000 Crore, PFC Ne Bhi Raise Kiye Funds",
+      "explanation": "State Bank of India ne 7.86% coupon rate par 10-year infrastructure bonds issue karke 10,000 crore rupees raise kiye hain. Wahin PFC ne 8.13% rate par 20-year bonds ke zariye 1,915 crore rupees jutaye hain. Report ke anusaar banks FY27 me ab tak infra bonds ke madhyam se kul 22,000 crore rupees mobilise kar chuke hain."
+    },
+    {
+      "category": "Companies",
+      "source": "Business Standard Companies",
+      "title": "TVS family feud spills into boardroom as Sundaram-Clayton director quits",
+      "link": "https://www.business-standard.com/companies/news/tvs-family-feud-spills-into-boardroom-as-sundaram-clayton-director-quits-126122401124_1.html",
+      "published": "2026-12-24T14:17:23+00:00",
+      "rss_summary": "R Anandakrishnan, who spent over three decades with the TVS Group, cites differences with promoters, subdued business performance and the exit of senior executives.",
+      "hinglish_title": "Sundaram-Clayton Ke Director R Anandakrishnan Ne Diya Istifa, TVS Group Me Matbhed",
+      "explanation": "TVS Group ke sath teen dashakon se zyada waqt bitane ke baad R Anandakrishnan ne Sundaram-Clayton ke director pad se resignation de diya hai. Unhone is faisle ki wajah promoters ke sath differences aur business performance ka kamzor hona bataya hai. Saath hi senior executives ke company chhodne ki baat bhi samne aayi hai."
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "Faceless income-tax assessment gone wrong? Know your rights and remedies",
+      "link": "https://www.business-standard.com/finance/personal-finance/faceless-income-tax-assessment-gone-wrong-know-your-rights-and-remedies-126122401120_1.html",
+      "published": "2026-12-24T14:11:57+00:00",
+      "rss_summary": "Taxpayers can seek deadline extensions, request video hearings and challenge erroneous orders, but must preserve portal acknowledgements and submit replies within the original deadline.",
+      "hinglish_title": "Faceless Income-Tax Assessment Me Pareshani? Jaaniye Taxpayers Ke Rights Aur Remedies",
+      "explanation": "Agar faceless income-tax assessment me koi gadbadi ho toh taxpayers deadline extension maang sakte hain aur video hearing ki appeal kar sakte hain. Erroneous orders ko aage challenge karne ka vikalp bhi uplabdh hai. Taxpayers ko dhyan rakhna hoga ki portal acknowledgements ko sambhal kar rakhein aur tay deadline ke bheetar replies jama karein."
     },
     {
       "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Is Stock Market Open Or Closed Today, December 25, For Christmas? Check BSE, NSE Holiday List - News18",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbzhkWTE4YWtibV8yVjJLeDNoc1NySG11alJTTjFhTG9MWWwzUEpFSmFqTFV6MEpydU5PSGVJMlRfdnpVYmpLajhNNWJPTzlfU2RRNVVKYjkyQ0VaYkJrSGx0M2hpUXJNeE5ZWHc3enB3MjM4QWpWVDB2TXF4N3N1c1FfaVNuQVdMZXdxUEoxeUZDcE1lMjd2NFpmTkt0aHNFZC03b0U0dDM5MGtkNlo3dm50S3JUWFJDR01LU2xMSXNMeHU4MGt5Ni1TS0tOZnJlcTVMQTJVQU8wVDTSAeABQVVfeXFMUHRGZUM5TGJSS2NuRW52eGFLSVUwWEl3YkQwbnllVVdyazA0blNWWlNUWGJwdzRoczdSbFE4WUlSN056bTZKU25jUGtOZ3RnX3JiR012ZllKdTNjSGEzc2hyaWtRRGNMcnZvYzM4bG52bXdmVXAzdVlPV1htLVcwN3BNY1V4dHBNWE5mWGpQNENfbFVNTjJrSHRMYWhBWkp6a0RlcndULU9td1JQRnBubHlUd0c1S25mdG5uR1lUY0NyVWRVOG9aTXZuU1U1VG0wSWVwTG1SYklOYmJZWDZNSkc?oc=5",
-      "published": "2026-12-25T02:53:46+00:00",
-      "rss_summary": "Is Stock Market Open Or Closed Today, December 25, For Christmas? Check BSE, NSE Holiday List &nbsp;&nbsp; News18",
-      "hinglish_title": "",
-      "explanation": ""
+      "source": "Business Standard Markets",
+      "title": "Sebi proposes tighter curbs on insider trading across all UPSI events",
+      "link": "https://www.business-standard.com/markets/news/sebi-proposes-tighter-curbs-on-insider-trading-across-all-upsi-events-126122401049_1.html",
+      "published": "2026-12-24T13:36:39+00:00",
+      "rss_summary": "The proposal seeks to extend automated trading window closures beyond quarterly results, with a phased rollout covering listed companies from April 2027",
+      "hinglish_title": "SEBI Ka Insider Trading Par Naya Proposal, Sabhi UPSI Events Par Lagengi Sakhtiyan",
+      "explanation": "SEBI ne insider trading par kadi nazar rakhne ke liye ek naya proposal pesh kiya hai jisme sabhi UPSI events ko cover karne ki baat kahi gayi hai. Iske tehat automated trading window band karne ka niyam quarterly results ke aage bhi lagu hoga. Is naye framework ko April 2027 se listed companies ke liye phased manner me rollout karne ki yojana hai."
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "Lok Sabha refers Banking Bill to Parliament's standing committee on finance",
+      "link": "https://www.business-standard.com/finance/news/lok-sabha-refers-banking-bill-to-parliament-s-standing-committee-on-finance-126122401017_1.html",
+      "published": "2026-12-24T13:20:39+00:00",
+      "rss_summary": "The proposed legislation seeks to raise the foreign investment ceiling in public sector banks to 49% from 20%, while retaining the 10% cap on individual voting rights",
+      "hinglish_title": "Lok Sabha Ne Banking Bill Ko Parliament Ki Finance Standing Committee Ke Paas Bheja",
+      "explanation": "Lok Sabha ne naye Banking Bill ko Parliament ki standing committee on finance ke review ke liye bhej diya hai. Is proposed bill me public sector banks ke andar foreign investment limit ko 20% se badhakar 49% karne ka prastav hai. Halanki isme individual voting rights par maujuda 10% ki cap ko barkarar rakha gaya hai."
+    },
+    {
+      "category": "Economy",
+      "source": "Business Standard Finance",
+      "title": "Check the best deductibles for senior citizens' health insurance",
+      "link": "https://www.business-standard.com/finance/personal-finance/senior-citizens-health-insurance-deductibles-premium-savings-no-claim-bonus-126122401002_1.html",
+      "published": "2026-12-24T13:10:05+00:00",
+      "rss_summary": "A deductible in health insurance can help senior citizens lower premiums, preserve no-claim bonuses and use insurance more efficiently for major treatments.",
+      "hinglish_title": "Senior Citizens Ke Health Insurance Me Deductible Ke Fayde Aur Upay",
+      "explanation": "Health insurance me sahi deductible chunne se senior citizens ke policy premiums kam ho sakte hain. Ye option unhe no-claim bonuses surakshit rakhne me madad karta hai. Iski madad se major treatments ke dauran insurance cover ka zyada behtar aur efficient istemaal kiya ja sakta hai."
     },
     {
       "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Stock market today: Check if NSE, BSE are open or shut for Christmas, December 25 - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNV2xqZWxKekV3T3gyVGRoOERZU0lnYm9rUXhOcElxSG9MV2d5eW9LUDhiRVpSSnNzdkRQcm5ZSkI1eGFLMktad184UF9XMThMZjQ2eDZPNUNTNy15SlllODZaVWFwNFhlejdGSXhzR0ZEOXB4bWR6REhTeDNEUTdDVm9IdENibXNFWm9PeXlQQm5DX2VBSm9mS1VreWZTSGZDZWJ3Wnl0VTNialFYMFBCRFJuXzkyUEo3UDN4SWNBQnFnUzM2U0FwUnZPaURUcjZnd21DYm8wNWtEM2taRlVLaHV4OHZLTkZ2R2x0MjNSLXJONWFRSFM00gH8AUFVX3lxTFBGWUxUMkZCcy12OWxRVUtaeTJFSGhRd0drM2Jfa25PQlBuaGVHaVN6VlRUbXFxNXVaYmsyZDdYaFJlRDFVdVFiX3JWWVdzQXpaekx4QWt4a2hJZGNzLW41QlJHNXVVMVB6emdncGxJME5GeXVyQTFma1A1ZDI2Sm1Scko4WXhjZlVrWlR4YWJmV2JDM01GdTg3d29HUjYtb3RGSkhXSEZLRmRUcWlrYzJ1VEY2c0tqLXQ4d1JlRG11b2xrb2dIekVUdVhPeE9lbVI5VGlWTWRMeTVTbkw2SXI3N3JiS2lkQTJab25sTTZTSHIxS1ZkOHJOZ1JTZw?oc=5",
-      "published": "2026-12-25T02:40:00+00:00",
-      "rss_summary": "Stock market today: Check if NSE, BSE are open or shut for Christmas, December 25 &nbsp;&nbsp; The Times of India",
-      "hinglish_title": "",
-      "explanation": ""
+      "source": "Business Standard Markets",
+      "title": "Carlsberg India shares debut at 19.8% premium, close 18.5% higher",
+      "link": "https://www.business-standard.com/markets/news/carlsberg-india-shares-debut-at-19-8-premium-close-18-5-higher-126122400982_1.html",
+      "published": "2026-12-24T13:00:19+00:00",
+      "rss_summary": "The shares opened at Rs 509 against the IPO price of Rs 425 and closed at Rs 503.8, while HDFC Securities initiated coverage with a 'Buy' rating",
+      "hinglish_title": "Carlsberg India Ke Share 19.8% Premium Par Hue List, HDFC Securities Ne Di Buy Rating",
+      "explanation": "Carlsberg India ke shares ne stock market me 19.8% premium ke sath majboot shuruat ki. Ye stock Rs 425 ke IPO price ke muqable Rs 509 par open hua aur Rs 503.8 par close hua, jo 18.5% ki badhat hai. Is listing ke baad broker firm HDFC Securities ne share par 'Buy' rating ke sath coverage shuru kar di hai."
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Govt invites applications for technical member post at SAT in Mumbai",
+      "link": "https://www.business-standard.com/markets/news/govt-invites-applications-for-technical-member-post-at-sat-in-mumbai-126122400861_1.html",
+      "published": "2026-12-24T12:10:37+00:00",
+      "rss_summary": "Applicants must have 25 years of financial sector experience or have served as an Additional Secretary; the appointment will be for five years or until 67 years of age",
+      "hinglish_title": "Mumbai SAT Me Technical Member Post Ke Liye Sarkar Ne Mangwaye Applications",
+      "explanation": "Central government ne Mumbai me Securities Appellate Tribunal me technical member pad ke liye aavedan aamantrit kiye hain. Aavedak ke paas financial sector me 25 saal ka anubhav hona chahiye ya unhone Additional Secretary ke roop me sewa di ho. Ye niyukti paanch saal ke karyakal ya fir 67 saal ki umar tak ke liye hogi."
     }
   ]
 }
