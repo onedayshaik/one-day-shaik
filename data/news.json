@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T20:53:33.200615+00:00",
+  "updated": "2026-12-28T00:41:39.802898+00:00",
   "items": [
     {
       "category": "Companies",
@@ -10,6 +10,16 @@
       "rss_summary": "The lender said its operations and digital banking services remained unaffected, as several banks and financial institutions reported cyber security incidents in recent weeks",
       "hinglish_title": "Axis Bank par cyber attack ka asar nahi, services bilkul normal",
       "explanation": "Axis Bank ne ek cyber security incident ki report di hai. Bank ne saaf kiya hai ki uske operations aur digital banking services par koi asar nahi pada hai aur sab smoothly chal raha hai. Haal ke hafton mein kayi Indian banks aur financial institutions ne aisi cyber security ghatnaon ki jankari di hai."
+    },
+    {
+      "category": "Markets",
+      "source": "Google News India Markets",
+      "title": "Trade Setup For Dec 28: Bulls On Back Foot As Nifty Faces Heat Below 25,400; Check Key Levels - NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc3FTWktzU0gwaVctRXNYWVVmdThpUE1FMFVRTXB6ZXNwMXVFS0d5Q1BPdW5sRXVoWlJvcF9Ca1MyVXo5eGpJVm10TTRJcDJ6aUFNX1A2VlRUZi1PUV9xdE0wMTloTHJtS0xvVzZVYjZSQXhwc3F3NmJ6QWxGbXhmeHRvdTF2X1JBMWlfQVpzb0RXOVQwZE9lVEdWbnZCX2ZTOG1TcGpJWkZ4YUZMTjlpV040SThrRVNWYXJTaG9aRTZmaHNGSjBNMS1vRFZVbGZt0gHYAUFVX3lxTFBYV2tfRHNKRHF2T04ybmI2b2tudDJYLU52SXRQTXZtWkxQTW9pN1I4N2Z6S0tTeE90YzF5c25WeDVXLV81VElNQjVsNlJHb3JkN1dOekloVE1pWFdCUkEzTU5odml0Y2ZoMUh4QllSNHk2RFQ0ODRQS01KMkViUnRlZkJGbTZySVg3ZXdZbVNxcVhXQndKX2tiZk0tVUc1clRHZVJ2dmptLWk4dUVWcnhDc3MwbVRHdms4SXNCa0RfMzg3VDRKaHU4Tzd6UmRiSUMyUmpiUUxydw?oc=5",
+      "published": "2026-12-27T17:53:27+00:00",
+      "rss_summary": "Trade Setup For Dec 28: Bulls On Back Foot As Nifty Faces Heat Below 25,400; Check Key Levels &nbsp;&nbsp; NDTV Profit",
+      "hinglish_title": "",
+      "explanation": ""
     },
     {
       "category": "Companies",
@@ -70,16 +80,6 @@
       "rss_summary": "Stock Markets This Week: Oil Prices, Foreign Investors' Trading Activity, IIP Data Likely Drivers, Say Analysts &nbsp;&nbsp; NDTV Profit",
       "hinglish_title": "Stock market triggers: Oil prices, FII activity aur IIP data par focus",
       "explanation": "Analysts ke mutabiq is hafte stock market ki chal crude oil prices aur IIP data par nirbhar karegi. Iske sath hi foreign investors ki trading activity par bhi market ka dhyan rahega. Ye sabhi factors aane wale dino mein index ko guide karenge. Zyada details ke liye original report dekhein."
-    },
-    {
-      "category": "Markets",
-      "source": "Google News India Markets",
-      "title": "Stock market outlook: Bond yields, rupee movement, FII flows among key factors - tennews.in",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd0JRN01KMW93M1VUc1IzYXBwdWFPSEt1N0tkcVFvSlpPbk1Wb2VOV3ZQQnE3cEptTjg0ZTdTUnRYaEtPZ0RhUGg0ekRKVmczT0xnSGJidkd5OFhmSUlJaXFtYWhUYmpKOHl1bnAxZGN3VHI1eHpyUzZ3ck5jaGRWWGcwemFpWEhXSEFKQ3hvdFFIaVVMWFpZc0psRQ?oc=5",
-      "published": "2026-12-27T08:46:18+00:00",
-      "rss_summary": "Stock market outlook: Bond yields, rupee movement, FII flows among key factors &nbsp;&nbsp; tennews.in",
-      "hinglish_title": "Market outlook: Bond yields, rupee aur FII flows rahenge ahem",
-      "explanation": "Stock market ke aane wale outlook ke liye bond yields aur Indian rupee ki movement kafi mahatvapurna hain. Sath hi foreign institutional investors (FII) ke fund flows par bhi nazar rahegi. Ye sabhi ahem factors market ki disha tay karenge. Zyada details ke liye original report dekhein."
     },
     {
       "category": "Markets",
@@ -190,6 +190,16 @@
       "rss_summary": "Still waiting for Santa! Will Sensex, Nifty enter 2027 in the green? 5 factors to drive market action this &nbsp;&nbsp; The Economic Times",
       "hinglish_title": "Sensex-Nifty ka 2027 entry plan: Ye 5 factors karenge market guide",
       "explanation": "Market participants dekh rahe hain ki kya Sensex aur Nifty naye saal 2027 mein green mark ke sath entry karenge. Is hafte market action ko govern karne wale 5 bade triggers par investors ki nazar hai. Zyada details ke liye original report dekhein."
+    },
+    {
+      "category": "Markets",
+      "source": "Business Standard Markets",
+      "title": "Coinbase hit by hack as attackers steal 'small amount' of corporate cash",
+      "link": "https://www.business-standard.com/world-news/coinbase-hit-by-hack-as-attackers-steal-small-amount-of-corporate-cash-126122700094_1.html",
+      "published": "2026-12-27T03:29:12+00:00",
+      "rss_summary": "A 'small amount' of corporate cash was taken in the hack reported on Dec. 25 and the exploit has been fixed, Jeff Lunglhofer, the cryptocurrency exchange's chief security officer, said",
+      "hinglish_title": "",
+      "explanation": ""
     },
     {
       "category": "Companies",
@@ -390,16 +400,6 @@
       "rss_summary": "The 294.67-acre Xpanse campus will help Skyroot scale up production of its Vikram series to 40 rockets a year across its campuses and develop reusable launch vehicles",
       "hinglish_title": "Skyroot banayegi ₹400 crore ka campus, saal mein 40 rockets banane ka plan",
       "explanation": "Spacetech startup Skyroot Tirupati mein Rs 400 crore ki lagat se apna 294.67-acre ka naya 'Xpanse' campus banayegi. Is campus ke banne se company apne Vikram series ke rockets ka production badha kar saal mein 40 rockets tak le jayegi. Sath hi, ye facility reusable launch vehicles develop karne mein bhi madad karegi."
-    },
-    {
-      "category": "Economy",
-      "source": "Business Standard Finance",
-      "title": "Gold price fall raises risks for NBFCs with exposure to gold loans",
-      "link": "https://www.business-standard.com/finance/news/gold-price-fall-raises-risks-for-nbfcs-with-exposure-to-gold-loans-126122500555_1.html",
-      "published": "2026-12-25T12:33:39+00:00",
-      "rss_summary": "Gold prices have fallen 25% from their January peak, raising LTV ratios on outstanding loans and increasing asset risks for gold-focused NBFCs, Moody's Ratings says",
-      "hinglish_title": "Gold prices mein 25% girawat se gold loan NBFCs ke liye badha risk: Moody's",
-      "explanation": "Moody's Ratings ne bataya hai ki January ke peak se gold prices mein 25 percent ki badi girawat aayi hai. Is price drop se gold loan dene wali NBFCs ke outstanding loans par LTV ratios badh gaye hain. Is badlaav ke karan gold-focused finance companies ke liye asset quality ka risk kafi badh gaya hai."
     }
   ]
 }
